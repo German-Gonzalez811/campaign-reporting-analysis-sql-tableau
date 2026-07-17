@@ -1,7 +1,7 @@
 # Campaign Reporting Analysis- Skin Disease Medicine
 
 ## 1. Project Overview
-This project analyzed a digital campaign reporting dataset for a shin disease. The analysis was developed using 2 main data sources: RFI/DCM data and Google Analytics data.
+This project analyzed a digital campaign reporting dataset for a skin disease. The analysis was developed using 2 main data sources: RFI/DCM data and Google Analytics data.
 
 The RFI/DCM dataset was used to evaluate media delivery performance through metrics such as impressions, clicks, campaign sources, creatives, and device information.
 
