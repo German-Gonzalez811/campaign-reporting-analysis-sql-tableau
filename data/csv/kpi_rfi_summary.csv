@@ -1,0 +1,356 @@
+report_month,source_site,device_type,rfi_record_status,source_match_result,total_impressions,total_clicks,ctr_percentage
+2021-06-01,"Aptus Health",Mobile,Valid,"Matched with ga",7288505,2613,0.04
+2021-08-01,"Aptus Health",Mobile,Valid,"Matched with ga",5497978,4970,0.09
+2021-09-01,Emodo,Mobile,Valid,"Matched with ga",2688072,2629,0.10
+2021-09-01,"Aptus Health",Mobile,Valid,"Matched with ga",6494972,4686,0.07
+2021-10-01,Emodo,Mobile,Valid,"Matched with ga",2459308,3245,0.13
+2021-10-01,Facebook,Desktop,Valid,"Matched with ga",2327008,27112,1.17
+2021-10-01,Zeta,Mobile,Valid,"Matched with ga",1705978,2332,0.14
+2021-09-01,Facebook,Desktop,Valid,"Matched with ga",1569317,20931,1.33
+2021-07-01,"Aptus Health",Mobile,Valid,"Matched with ga",3194507,2756,0.09
+2021-09-01,Zeta,Mobile,Valid,"Matched with ga",1074930,1453,0.14
+2021-10-01,"Media IQ",Mobile,Valid,"Matched with ga",2854818,2841,0.10
+2021-01-01,Zeta,Unknown,Valid,"Matched with ga",2635597,1683,0.06
+2021-04-01,Facebook,Unknown,Valid,"Matched with ga",1348193,15650,1.16
+2021-01-01,Facebook,Unknown,Valid,"Matched with ga",1105652,18477,1.67
+2021-05-01,Facebook,Mobile,Valid,"Matched with ga",1081351,10413,0.96
+2021-01-01,"Media IQ",Unknown,Valid,"Matched with ga",1236036,1117,0.09
+2021-05-01,Facebook,Desktop,Valid,"Matched with ga",851212,9248,1.09
+2021-05-01,"Aptus Health",Mobile,Valid,"Matched with ga",2730427,1981,0.07
+2021-08-01,Facebook,Desktop,Valid,"Matched with ga",1165990,14070,1.21
+2021-06-01,Facebook,Tablet,Valid,"Matched with ga",726883,8537,1.17
+2021-03-01,"Media IQ",Unknown,Valid,"Matched with ga",1521687,903,0.06
+2021-09-01,"Media IQ",Mobile,Valid,"Matched with ga",1939136,1790,0.09
+2021-03-01,Zeta,Unknown,Valid,"Matched with ga",2165631,1233,0.06
+2021-02-01,"Media IQ",Unknown,Valid,"Matched with ga",1339920,885,0.07
+2021-10-01,Emodo,Tablet,Valid,"Matched with ga",1727800,3159,0.18
+2021-05-01,"Media IQ",Mobile,Valid,"Matched with ga",992800,806,0.08
+2021-06-01,"Media IQ",Mobile,Valid,"Matched with ga",971855,769,0.08
+2021-02-01,Zeta,Unknown,Valid,"Matched with ga",2304098,776,0.03
+2021-05-01,Zeta,Mobile,Valid,"Matched with ga",608471,1152,0.19
+2021-06-01,Zeta,Mobile,Valid,"Matched with ga",731094,1231,0.17
+2021-03-01,Facebook,Unknown,Valid,"Matched with ga",847806,12246,1.44
+2021-04-01,"Media IQ",Unknown,Valid,"Matched with ga",1172020,679,0.06
+2021-07-01,"Media IQ",Mobile,Valid,"Matched with ga",738215,625,0.08
+2021-08-01,"Media IQ",Mobile,Valid,"Matched with ga",711306,574,0.08
+2021-01-01,Swoop,Unknown,Valid,"Matched with ga",740368,1155,0.16
+2021-07-01,Facebook,Desktop,Valid,"Matched with ga",790431,11167,1.41
+2021-02-01,Facebook,Unknown,Valid,"Matched with ga",916546,14021,1.53
+2021-06-01,Zeta,Desktop,Valid,"Matched with ga",1350345,333,0.02
+2021-02-01,Swoop,Unknown,Valid,"Matched with ga",737801,1037,0.14
+2021-08-01,Zeta,Mobile,Valid,"Matched with ga",555063,848,0.15
+2021-07-01,Zeta,Mobile,Valid,"Matched with ga",555553,1011,0.18
+2021-09-01,Zeta,Desktop,Valid,"Matched with ga",1273683,335,0.03
+2021-06-01,Facebook,Mobile,Valid,"Matched with ga",384944,3631,0.94
+2021-04-01,Swoop,Unknown,Valid,"Matched with ga",839786,943,0.11
+2021-07-01,Facebook,Mobile,Valid,"Matched with ga",299673,3129,1.04
+2021-09-01,Emodo,Tablet,Valid,"Matched with ga",848220,1190,0.14
+2021-09-01,Medicx,Mobile,Valid,"Matched with ga",678098,530,0.08
+2021-04-01,Zeta,Unknown,Valid,"Matched with ga",1872630,1033,0.06
+2021-10-01,Zeta,Desktop,Valid,"Matched with ga",1127587,353,0.03
+2021-03-01,Swoop,Unknown,Valid,"Matched with ga",770875,1141,0.15
+2021-06-01,Medicx,Mobile,Valid,"Matched with ga",617520,499,0.08
+2021-07-01,Zeta,Desktop,Valid,"Matched with ga",934837,309,0.03
+2021-05-01,Zeta,Desktop,Valid,"Matched with ga",1318392,389,0.03
+2021-10-01,"Media IQ",Desktop,Valid,"Matched with ga",1235047,334,0.03
+2021-05-01,Medicx,Mobile,Valid,"Matched with ga",654636,591,0.09
+2021-10-01,Medicx,Mobile,Valid,"Matched with ga",874886,919,0.11
+2021-04-01,Medicx,Unknown,Valid,"Matched with ga",1055579,751,0.07
+2021-03-01,Medicx,Unknown,Valid,"Matched with ga",945323,577,0.06
+2021-08-01,Zeta,Desktop,Valid,"Matched with ga",975886,245,0.03
+2021-04-01,WebMD,Unknown,Valid,"Matched with ga",777501,795,0.10
+2021-02-01,Medicx,Unknown,Valid,"Matched with ga",900376,752,0.08
+2021-10-01,Emodo,Desktop,Valid,"Matched with ga",355474,637,0.18
+2021-03-01,WebMD,Unknown,Valid,"Matched with ga",813004,839,0.10
+2021-09-01,Emodo,Desktop,Valid,"Matched with ga",596709,259,0.04
+2021-06-01,Facebook,Desktop,Valid,"Matched with ga",143489,1717,1.20
+2021-01-01,WebMD,Unknown,Valid,"Matched with ga",709332,1015,0.14
+2021-09-01,WebMD,Mobile,Valid,"Matched with ga",267547,186,0.07
+2021-09-01,Facebook,Mobile,Valid,"Matched with ga",135325,1153,0.85
+2021-08-01,Swoop,Mobile,Valid,"Matched with ga",417125,650,0.16
+2021-01-01,Medicx,Unknown,Valid,"Matched with ga",889824,994,0.11
+2021-02-01,WebMD,Unknown,Valid,"Matched with ga",732491,974,0.13
+2021-07-01,Medicx,Mobile,Valid,"Matched with ga",394341,387,0.10
+2021-05-01,Swoop,Mobile,Valid,"Matched with ga",487974,609,0.12
+2021-07-01,Swoop,Mobile,Valid,"Matched with ga",389985,625,0.16
+2021-05-01,WebMD,Mobile,Valid,"Matched with ga",368714,548,0.15
+2021-10-01,Zeta,Tablet,Valid,"Matched with ga",133796,137,0.10
+2021-06-01,Swoop,Mobile,Valid,"Matched with ga",428580,704,0.16
+2021-06-01,Medicx,Desktop,Valid,"Matched with ga",412086,142,0.03
+2021-10-01,"Media IQ",Tablet,Valid,"Matched with ga",368994,454,0.12
+2021-06-01,WebMD,Mobile,Valid,"Matched with ga",324891,482,0.15
+2021-09-01,"Media IQ",Tablet,Valid,"Matched with ga",281859,313,0.11
+2021-07-01,WebMD,Mobile,Valid,"Matched with ga",322855,351,0.11
+2021-07-01,Facebook,Tablet,Valid,"Matched with ga",76402,848,1.11
+2021-05-01,Medicx,Desktop,Valid,"Matched with ga",414529,152,0.04
+2021-08-01,Medicx,Mobile,Valid,"Matched with ga",383620,389,0.10
+2021-02-01,Sharecare,Unknown,Valid,"Matched with ga",165780,367,0.22
+2021-10-01,WebMD,Mobile,Valid,"Matched with ga",342848,312,0.09
+2021-09-01,Swoop,Mobile,Valid,"Matched with ga",156089,251,0.16
+2021-08-01,WebMD,Mobile,Valid,"Matched with ga",281848,353,0.13
+2021-09-01,"Media IQ",Desktop,Valid,"Matched with ga",444370,153,0.03
+2021-09-01,Zeta,Tablet,Valid,"Matched with ga",69115,72,0.10
+2021-03-01,Sharecare,Unknown,Valid,"Matched with ga",160356,265,0.17
+2021-04-01,Sharecare,Unknown,Valid,"Matched with ga",166175,301,0.18
+2021-01-01,Sharecare,Unknown,Valid,"Matched with ga",137022,305,0.22
+2021-06-01,"Aptus Health",Tablet,Valid,"Matched with ga",121858,32,0.03
+2021-09-01,WebMD,Desktop,Valid,"Matched with ga",299072,118,0.04
+2021-06-01,Swoop,Desktop,Valid,"Matched with ga",156793,138,0.09
+2021-10-01,WebMD,Desktop,Valid,"Matched with ga",290075,123,0.04
+2021-08-01,Sharecare,Mobile,Valid,"Matched with ga",58540,115,0.20
+2021-06-01,WebMD,Desktop,Valid,"Matched with ga",421047,202,0.05
+2021-05-01,"Media IQ",Tablet,Valid,"Matched with ga",127357,137,0.11
+2021-08-01,WebMD,Desktop,Valid,"Matched with ga",315908,148,0.05
+2021-05-01,Swoop,Tablet,Valid,"Matched with ga",118377,281,0.24
+2021-09-01,"Skin Disease News Today",Mobile,Valid,"rfi only",87193,442,0.51
+2021-06-01,"Media IQ",Tablet,Valid,"Matched with ga",116054,127,0.11
+2021-10-01,Medicx,Desktop,Valid,"Matched with ga",380774,289,0.08
+2021-07-01,WebMD,Desktop,Valid,"Matched with ga",306091,156,0.05
+2021-10-01,Swoop,Mobile,Valid,"Matched with ga",71793,136,0.19
+2021-08-01,"Aptus Health",Tablet,Valid,"Matched with ga",100090,85,0.08
+2021-06-01,Swoop,Tablet,Valid,"Matched with ga",95970,210,0.22
+2021-05-01,WebMD,Desktop,Valid,"Matched with ga",374070,192,0.05
+2021-10-01,Sharecare,Mobile,Valid,"Matched with ga",51834,110,0.21
+2021-09-01,Medicx,Desktop,Valid,"Matched with ga",361336,299,0.08
+2021-05-01,Swoop,Desktop,Valid,"Matched with ga",108201,162,0.15
+2021-08-01,Medicx,Desktop,Valid,"Matched with ga",250213,165,0.07
+2021-05-01,Sharecare,Mobile,Valid,"Matched with ga",68302,132,0.19
+2021-07-01,Swoop,Desktop,Valid,"Matched with ga",95846,74,0.08
+2021-05-01,"Media IQ",Desktop,Valid,"Matched with ga",302149,82,0.03
+2021-08-01,Swoop,Tablet,Valid,"Matched with ga",85463,209,0.24
+2021-07-01,Swoop,Tablet,Valid,"Matched with ga",83489,208,0.25
+2021-07-01,"Media IQ",Tablet,Valid,"Matched with ga",79938,124,0.16
+2021-09-01,"Skin Disease News Today",Desktop,Valid,"rfi only",53874,80,0.15
+2021-09-01,"Aptus Health",Tablet,Valid,"Matched with ga",94825,67,0.07
+2021-10-01,Healthline,Mobile,Valid,"Matched with ga",82923,62,0.07
+2021-06-01,"Media IQ",Desktop,Valid,"Matched with ga",197712,63,0.03
+2021-03-01,"Skin Disease News Today",Unknown,Valid,"rfi only",69795,250,0.36
+2021-09-01,Sharecare,Mobile,Valid,"Matched with ga",43655,94,0.22
+2021-08-01,"Media IQ",Tablet,Valid,"Matched with ga",84233,129,0.15
+2021-04-01,"Skin Disease News Today",Unknown,Valid,"rfi only",73267,230,0.31
+2021-10-01,"Skin Disease News Today",Mobile,Valid,"rfi only",52951,309,0.58
+2021-06-01,Zeta,Tablet,Valid,"Matched with ga",42294,54,0.13
+2021-06-01,Sharecare,Tablet,Valid,"Matched with ga",50589,120,0.24
+2021-08-01,"Media IQ",Desktop,Valid,"Matched with ga",230490,95,0.04
+2021-02-01,"Skin Disease News Today",Unknown,Valid,"rfi only",64162,253,0.39
+2021-06-01,Sharecare,Desktop,Valid,"Matched with ga",77800,97,0.12
+2021-08-01,Zeta,Tablet,Valid,"Matched with ga",39367,48,0.12
+2021-07-01,"Aptus Health",Tablet,Valid,"Matched with ga",67745,44,0.06
+2021-07-01,Medicx,Desktop,Valid,"Matched with ga",193259,113,0.06
+2021-07-01,Sharecare,Mobile,Valid,"Matched with ga",42050,67,0.16
+2021-07-01,Zeta,Tablet,Valid,"Matched with ga",33090,50,0.15
+2021-07-01,"Media IQ",Desktop,Valid,"Matched with ga",167910,61,0.04
+2021-05-01,Zeta,Tablet,Valid,"Matched with ga",27320,38,0.14
+2021-10-01,"Skin Disease News Today",Desktop,Valid,"rfi only",49636,85,0.17
+2021-08-01,Swoop,Desktop,Valid,"Matched with ga",75754,75,0.10
+2021-01-01,"Skin Disease News Today",Unknown,Valid,"rfi only",87567,182,0.21
+2021-10-01,Adtheorent,Desktop,Valid,"Matched with ga",75623,80,0.11
+2021-06-01,Sharecare,Mobile,Valid,"Matched with ga",49443,92,0.19
+2021-10-01,Adtheorent,Mobile,Valid,"Matched with ga",36707,43,0.12
+2021-05-01,"Remedy Health",Mobile,Valid,"Matched with ga",64169,199,0.31
+2021-05-01,Sharecare,Desktop,Valid,"Matched with ga",82651,54,0.07
+2021-06-01,"Skin Disease News Today",Desktop,Valid,"rfi only",37312,54,0.14
+2021-01-01,"Health Union",Unknown,Valid,"Matched with ga",56041,348,0.62
+2021-09-01,Swoop,Tablet,Valid,"Matched with ga",51647,126,0.24
+2021-09-01,Swoop,Desktop,Valid,"Matched with ga",38263,65,0.17
+2021-05-01,"Skin Disease News Today",Mobile,Valid,"rfi only",32844,126,0.38
+2021-08-01,Sharecare,Tablet,Valid,"Matched with ga",25109,63,0.25
+2021-07-01,"Skin Disease News Today",Desktop,Valid,"rfi only",29813,42,0.14
+2021-06-01,"Remedy Health",Mobile,Valid,"Matched with ga",44795,127,0.28
+2021-10-01,Sharecare,Tablet,Valid,"Matched with ga",33336,82,0.25
+2021-09-01,"Remedy Health",Desktop,Valid,"Matched with ga",41710,39,0.09
+2021-07-01,"Remedy Health",Mobile,Valid,"Matched with ga",45591,147,0.32
+2021-10-01,Healthline,Desktop,Valid,"Matched with ga",21486,10,0.05
+2021-09-01,Sharecare,Tablet,Valid,"Matched with ga",24312,51,0.21
+2021-09-01,"Remedy Health",Mobile,Valid,"Matched with ga",31681,135,0.43
+2021-07-01,Sharecare,Desktop,Valid,"Matched with ga",44955,70,0.16
+2021-07-01,Sharecare,Tablet,Valid,"Matched with ga",27040,55,0.20
+2021-03-01,"Health Union",Unknown,Valid,"Matched with ga",39112,239,0.61
+2021-06-01,"Remedy Health",Desktop,Valid,"Matched with ga",59563,59,0.10
+2021-05-01,"Aptus Health",Tablet,Valid,"Matched with ga",47206,37,0.08
+2021-03-01,GoodRx,Unknown,Valid,"Matched with ga",24884,18,0.07
+2021-06-01,"Skin Disease News Today",Mobile,Valid,"rfi only",18794,104,0.55
+2021-04-01,"Health Union",Unknown,Valid,"Matched with ga",41811,209,0.50
+2021-08-01,"Remedy Health",Desktop,Valid,"Matched with ga",47782,52,0.11
+2021-05-01,WebMD,Tablet,Valid,"Matched with ga",48674,79,0.16
+2021-02-01,"Health Union",Unknown,Valid,"Matched with ga",36421,225,0.62
+2021-08-01,"Remedy Health",Mobile,Valid,"Matched with ga",34873,176,0.50
+2021-10-01,WebMD,Tablet,Valid,"Matched with ga",26917,34,0.13
+2021-10-01,"Remedy Health",Mobile,Valid,"Matched with ga",35551,86,0.24
+2021-07-01,"Remedy Health",Desktop,Valid,"Matched with ga",47974,45,0.09
+2021-06-01,WebMD,Tablet,Valid,"Matched with ga",50739,51,0.10
+2021-09-01,Sharecare,Desktop,Valid,"Matched with ga",37107,90,0.24
+2021-05-01,"Remedy Health",Desktop,Valid,"Matched with ga",44241,45,0.10
+2021-10-01,"Remedy Health",Desktop,Valid,"Matched with ga",41187,24,0.06
+2021-07-01,"Health Union",Mobile,Valid,"Matched with ga",22911,152,0.66
+2021-08-01,"Health Union",Mobile,Valid,"Matched with ga",22459,128,0.57
+2021-04-01,GoodRx,Unknown,Valid,"Matched with ga",20479,21,0.10
+2021-10-01,GoodRx,Desktop,Valid,"Matched with ga",18645,23,0.12
+2021-10-01,Sharecare,Desktop,Valid,"Matched with ga",34227,66,0.19
+2021-07-01,"Skin Disease News Today",Mobile,Valid,"rfi only",21141,137,0.65
+2021-09-01,"Health Union",Mobile,Valid,"Matched with ga",17824,112,0.63
+2021-06-01,GoodRx,Desktop,Valid,"Matched with ga",18371,9,0.05
+2021-10-01,"Health Union",Desktop,Valid,"Matched with ga",20806,50,0.24
+2021-09-01,GoodRx,Desktop,Valid,"Matched with ga",18318,16,0.09
+2021-07-01,GoodRx,Desktop,Valid,"Matched with ga",17935,15,0.08
+2021-08-01,GoodRx,Desktop,Valid,"Matched with ga",17749,16,0.09
+2021-10-01,"Health Union",Mobile,Valid,"Matched with ga",17307,99,0.57
+2021-05-01,GoodRx,Desktop,Valid,"Matched with ga",18368,11,0.06
+2021-08-01,Sharecare,Desktop,Valid,"Matched with ga",25960,52,0.20
+2021-08-01,WebMD,Tablet,Valid,"Matched with ga",28996,36,0.12
+2021-06-01,"Health Union",Mobile,Valid,"Matched with ga",22207,131,0.59
+2021-05-01,"Skin Disease News Today",Desktop,Valid,"rfi only",25205,42,0.17
+2021-07-01,WebMD,Tablet,Valid,"Matched with ga",36361,59,0.16
+2021-08-01,"Skin Disease News Today",Mobile,Valid,"rfi only",15124,109,0.72
+2021-08-01,"Skin Disease News Today",Desktop,Valid,"rfi only",14130,39,0.28
+2021-02-01,GoodRx,Unknown,Valid,"Matched with ga",15399,27,0.18
+2021-10-01,Swoop,Tablet,Valid,"Matched with ga",18771,56,0.30
+2021-05-01,Sharecare,Tablet,Valid,"Matched with ga",19301,39,0.20
+2021-10-01,Adtheorent,Tablet,Valid,"Matched with ga",11155,30,0.27
+2021-10-01,Swoop,Desktop,Valid,"Matched with ga",24980,49,0.20
+2021-05-01,"Health Union",Mobile,Valid,"Matched with ga",14624,77,0.53
+2021-09-01,WebMD,Tablet,Valid,"Matched with ga",23612,28,0.12
+2021-06-01,Medicx,Tablet,Valid,"Matched with ga",21110,32,0.15
+2021-05-01,"Remedy Health",Tablet,Valid,"Matched with ga",15243,35,0.23
+2021-08-01,"Health Union",Desktop,Valid,"Matched with ga",12019,33,0.27
+2021-05-01,"Skin Disease News Today",Tablet,Valid,"rfi only",9236,28,0.30
+2021-10-01,Zeta,"Connected TV",Valid,"Matched with ga",4095,0,0.00
+2021-10-01,Medicx,Tablet,Valid,"Matched with ga",23226,67,0.29
+2021-07-01,"Remedy Health",Tablet,Valid,"Matched with ga",16909,42,0.25
+2021-05-01,"Health Union",Desktop,Valid,"Matched with ga",11936,37,0.31
+2021-09-01,Medicx,Tablet,Valid,"Matched with ga",22635,56,0.25
+2021-05-01,Medicx,Tablet,Valid,"Matched with ga",19040,38,0.20
+2021-06-01,"Remedy Health",Tablet,Valid,"Matched with ga",14314,26,0.18
+2021-10-01,"Skin Disease News Today",Tablet,Valid,"rfi only",8289,43,0.52
+2021-10-01,"Health Union",Tablet,Valid,"Matched with ga",7910,29,0.37
+2021-08-01,Medicx,Tablet,Valid,"Matched with ga",16114,29,0.18
+2021-06-01,"Skin Disease News Today",Tablet,Valid,"rfi only",5736,17,0.30
+2021-09-01,"Health Union",Desktop,Valid,"Matched with ga",8139,26,0.32
+2021-05-01,"Health Union",Tablet,Valid,"Matched with ga",7665,38,0.50
+2021-08-01,"Health Union",Tablet,Valid,"Matched with ga",6607,23,0.35
+2021-09-01,"Remedy Health",Tablet,Valid,"Matched with ga",13875,22,0.16
+2021-07-01,"Health Union",Desktop,Valid,"Matched with ga",11340,46,0.41
+2021-08-01,"Remedy Health",Tablet,Valid,"Matched with ga",12126,31,0.26
+2021-10-01,"Remedy Health",Tablet,Valid,"Matched with ga",12254,25,0.20
+2021-06-01,"Health Union",Tablet,Valid,"Matched with ga",6833,16,0.23
+2021-06-01,"Health Union",Desktop,Valid,"Matched with ga",10695,32,0.30
+2021-07-01,"Health Union",Tablet,Valid,"Matched with ga",6528,21,0.32
+2021-09-01,"Health Union",Tablet,Valid,"Matched with ga",5036,7,0.14
+2021-06-01,"Aptus Health",Desktop,Valid,"Matched with ga",3983,2,0.05
+2021-09-01,Zeta,"Connected TV",Valid,"Matched with ga",1700,0,0.00
+2021-07-01,Medicx,Tablet,Valid,"Matched with ga",10810,31,0.29
+2021-10-01,Healthline,Tablet,Valid,"Matched with ga",3437,2,0.06
+2021-01-01,"MyHealthTeams, Inc.",Unknown,Valid,"rfi only",1248,7,0.56
+2021-07-01,"Skin Disease News Today",Tablet,Valid,"rfi only",2452,14,0.57
+2021-09-01,"Skin Disease News Today",Tablet,Valid,"rfi only",3063,11,0.36
+2021-10-01,GoodRx,Mobile,Valid,"Matched with ga",899,0,0.00
+2021-09-01,GoodRx,Mobile,Valid,"Matched with ga",810,1,0.12
+2021-08-01,GoodRx,Mobile,Valid,"Matched with ga",741,1,0.14
+2021-09-01,"Aptus Health",Desktop,Valid,"Matched with ga",1122,1,0.09
+2021-02-01,"MyHealthTeams, Inc.",Unknown,Valid,"rfi only",442,1,0.23
+2021-04-01,"Remedy Health",Unknown,Valid,"Matched with ga",544,6,1.10
+2021-08-01,"Aptus Health",Desktop,Valid,"Matched with ga",736,0,0.00
+2021-08-01,Zeta,"Connected TV",Valid,"Matched with ga",974,0,0.00
+2021-05-01,"Aptus Health",Desktop,Valid,"Matched with ga",1009,5,0.50
+2021-10-01,GoodRx,Tablet,Valid,"Matched with ga",870,5,0.57
+2021-07-01,GoodRx,Tablet,Valid,"Matched with ga",801,3,0.37
+2021-05-01,GoodRx,Tablet,Valid,"Matched with ga",739,3,0.41
+2021-08-01,GoodRx,Tablet,Valid,"Matched with ga",711,5,0.70
+2021-09-01,GoodRx,Tablet,Valid,"Matched with ga",699,4,0.57
+2021-06-01,GoodRx,Tablet,Valid,"Matched with ga",711,3,0.42
+2021-07-01,"Aptus Health",Desktop,Valid,"Matched with ga",567,1,0.18
+2021-08-01,"Skin Disease News Today",Tablet,Valid,"rfi only",298,5,1.68
+2021-06-01,Zeta,"Connected TV",Valid,"Matched with ga",680,1,0.15
+2021-05-01,Zeta,"Connected TV",Valid,"Matched with ga",452,0,0.00
+2021-06-01,"Aptus Health","Connected TV",Valid,"Matched with ga",63,0,0.00
+2021-07-01,Zeta,"Connected TV",Valid,"Matched with ga",470,0,0.00
+2021-07-01,GoodRx,Mobile,Valid,"Matched with ga",76,0,0.00
+2021-10-01,Healthline,"Connected TV",Valid,"Matched with ga",54,0,0.00
+2021-03-01,"MyHealthTeams, Inc.",Unknown,Valid,"rfi only",23,1,4.35
+2021-09-01,"Aptus Health","Connected TV",Valid,"Matched with ga",31,0,0.00
+2021-05-01,GoodRx,Mobile,Valid,"Matched with ga",36,0,0.00
+2021-09-01,Emodo,"Unknown platform",Valid,"Matched with ga",15,0,0.00
+2021-07-01,"Aptus Health","Connected TV",Valid,"Matched with ga",12,0,0.00
+2021-10-01,"Aptus Health",Mobile,Valid,"Matched with ga",18,0,0.00
+2021-05-01,"Media IQ","Connected TV",Valid,"Matched with ga",25,0,0.00
+2021-07-01,"Aptus Health","Unknown platform",Valid,"Matched with ga",12,1,8.33
+2021-06-01,"Aptus Health","Unknown platform",Valid,"Matched with ga",15,2,13.33
+2021-05-01,WebMD,"Unknown platform",Valid,"Matched with ga",10,0,0.00
+2021-06-01,"Media IQ","Connected TV",Valid,"Matched with ga",23,0,0.00
+2021-06-01,GoodRx,Mobile,Valid,"Matched with ga",9,0,0.00
+2021-08-01,"Aptus Health","Connected TV",Valid,"Matched with ga",8,0,0.00
+2021-07-01,"Media IQ","Connected TV",Valid,"Matched with ga",19,0,0.00
+2021-08-01,"Media IQ","Connected TV",Valid,"Matched with ga",9,0,0.00
+2021-09-01,Emodo,"Connected TV",Valid,"Matched with ga",11,0,0.00
+2021-10-01,"Media IQ","Connected TV",Valid,"Matched with ga",13,0,0.00
+2021-10-01,"Skin Disease News Today","Connected TV",Valid,"rfi only",6,0,0.00
+2021-09-01,GoodRx,"Connected TV",Valid,"Matched with ga",5,0,0.00
+2021-10-01,"Media IQ","Unknown platform",Valid,"Matched with ga",5,0,0.00
+2021-05-01,Sharecare,"Connected TV",Valid,"Matched with ga",2,0,0.00
+2021-06-01,Swoop,"Connected TV",Valid,"Matched with ga",2,0,0.00
+2021-06-01,Swoop,"Unknown platform",Valid,"Matched with ga",3,2,66.67
+2021-06-01,WebMD,"Unknown platform",Valid,"Matched with ga",4,0,0.00
+2021-06-01,Zeta,"Unknown platform",Valid,"Matched with ga",3,1,33.33
+2021-06-01,GoodRx,"Connected TV",Valid,"Matched with ga",3,0,0.00
+2021-07-01,GoodRx,"Connected TV",Valid,"Matched with ga",4,0,0.00
+2021-08-01,Medicx,"Connected TV",Valid,"Matched with ga",3,0,0.00
+2021-10-01,Medicx,"Connected TV",Valid,"Matched with ga",6,0,0.00
+2021-05-01,"Aptus Health","Connected TV",Valid,"Matched with ga",2,0,0.00
+2021-05-01,Medicx,"Unknown platform",Valid,"Matched with ga",2,0,0.00
+2021-06-01,Medicx,"Connected TV",Valid,"Matched with ga",1,0,0.00
+2021-06-01,Medicx,"Unknown platform",Valid,"Matched with ga",2,1,50.00
+2021-07-01,Medicx,"Unknown platform",Valid,"Matched with ga",2,1,50.00
+2021-07-01,Medicx,"Connected TV",Valid,"Matched with ga",2,0,0.00
+2021-07-01,Sharecare,"Unknown platform",Valid,"Matched with ga",1,0,0.00
+2021-07-01,Swoop,"Unknown platform",Valid,"Matched with ga",2,1,50.00
+2021-07-01,Zeta,"Unknown platform",Valid,"Matched with ga",5,1,20.00
+2021-08-01,"Aptus Health","Unknown platform",Valid,"Matched with ga",2,0,0.00
+2021-08-01,Sharecare,"Connected TV",Valid,"Matched with ga",1,0,0.00
+2021-08-01,Swoop,"Unknown platform",Valid,"Matched with ga",1,1,100.00
+2021-08-01,GoodRx,"Connected TV",Valid,"Matched with ga",3,0,0.00
+2021-09-01,"Media IQ","Connected TV",Valid,"Matched with ga",2,0,0.00
+2021-09-01,"Media IQ","Unknown platform",Valid,"Matched with ga",1,0,0.00
+2021-09-01,Medicx,"Connected TV",Valid,"Matched with ga",1,0,0.00
+2021-09-01,Sharecare,"Unknown platform",Valid,"Matched with ga",1,1,100.00
+2021-09-01,Sharecare,"Connected TV",Valid,"Matched with ga",1,0,0.00
+2021-10-01,Emodo,"Connected TV",Valid,"Matched with ga",1,0,0.00
+2021-10-01,Medicx,"Unknown platform",Valid,"Matched with ga",3,0,0.00
+2021-10-01,Sharecare,"Connected TV",Valid,"Matched with ga",1,0,0.00
+2021-10-01,GoodRx,"Connected TV",Valid,"Matched with ga",2,0,0.00
+2021-04-01,Sharecare,Unknown,"Clicks without impressions","Matched with ga",0,417,NULL
+2021-05-01,"Aptus Health",Desktop,"Clicks without impressions","Matched with ga",0,2,NULL
+2021-05-01,Sharecare,Desktop,"Clicks without impressions","Matched with ga",0,55,NULL
+2021-05-01,"Aptus Health",Mobile,"Clicks without impressions","Matched with ga",0,189,NULL
+2021-05-01,Sharecare,Mobile,"Clicks without impressions","Matched with ga",0,347,NULL
+2021-05-01,Sharecare,Tablet,"Clicks without impressions","Matched with ga",0,10,NULL
+2021-06-01,"Aptus Health",Desktop,"Clicks without impressions","Matched with ga",0,29,NULL
+2021-06-01,"Aptus Health",Mobile,"Clicks without impressions","Matched with ga",0,5966,NULL
+2021-06-01,"Aptus Health",Tablet,"Clicks without impressions","Matched with ga",0,66,NULL
+2021-06-01,Sharecare,Desktop,"Clicks without impressions","Matched with ga",0,39,NULL
+2021-06-01,Sharecare,Mobile,"Clicks without impressions","Matched with ga",0,347,NULL
+2021-06-01,Sharecare,Tablet,"Clicks without impressions","Matched with ga",0,25,NULL
+2021-07-01,"Aptus Health",Desktop,"Clicks without impressions","Matched with ga",0,65,NULL
+2021-07-01,"Aptus Health",Mobile,"Clicks without impressions","Matched with ga",0,4731,NULL
+2021-07-01,"Aptus Health",Tablet,"Clicks without impressions","Matched with ga",0,53,NULL
+2021-07-01,Sharecare,Desktop,"Clicks without impressions","Matched with ga",0,35,NULL
+2021-07-01,Sharecare,Mobile,"Clicks without impressions","Matched with ga",0,349,NULL
+2021-07-01,Sharecare,Tablet,"Clicks without impressions","Matched with ga",0,18,NULL
+2021-08-01,"Aptus Health",Desktop,"Clicks without impressions","Matched with ga",0,74,NULL
+2021-08-01,"Aptus Health",Mobile,"Clicks without impressions","Matched with ga",0,8044,NULL
+2021-08-01,"Aptus Health",Tablet,"Clicks without impressions","Matched with ga",0,66,NULL
+2021-08-01,Sharecare,Desktop,"Clicks without impressions","Matched with ga",0,34,NULL
+2021-08-01,Sharecare,Mobile,"Clicks without impressions","Matched with ga",0,281,NULL
+2021-08-01,Sharecare,Tablet,"Clicks without impressions","Matched with ga",0,18,NULL
+2021-09-01,"Aptus Health",Desktop,"Clicks without impressions","Matched with ga",0,59,NULL
+2021-09-01,"Aptus Health",Mobile,"Clicks without impressions","Matched with ga",0,7060,NULL
+2021-09-01,"Aptus Health",Tablet,"Clicks without impressions","Matched with ga",0,50,NULL
+2021-09-01,Sharecare,Desktop,"Clicks without impressions","Matched with ga",0,156,NULL
+2021-09-01,Sharecare,Mobile,"Clicks without impressions","Matched with ga",0,803,NULL
+2021-09-01,Sharecare,Tablet,"Clicks without impressions","Matched with ga",0,51,NULL
+2021-10-01,AdPrime,Desktop,"Clicks without impressions","Matched with ga",0,2296,NULL
+2021-10-01,AdPrime,Mobile,"Clicks without impressions","Matched with ga",0,923,NULL
+2021-10-01,AdPrime,Tablet,"Clicks without impressions","Matched with ga",0,109,NULL
+2021-10-01,"Aptus Health",Mobile,"Clicks without impressions","Matched with ga",0,1,NULL
+2021-10-01,Sharecare,Desktop,"Clicks without impressions","Matched with ga",0,167,NULL
+2021-10-01,Sharecare,Mobile,"Clicks without impressions","Matched with ga",0,793,NULL
+2021-10-01,Sharecare,Tablet,"Clicks without impressions","Matched with ga",0,41,NULL

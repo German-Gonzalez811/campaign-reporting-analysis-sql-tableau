@@ -1,0 +1,2404 @@
+source;report_month;device_category;ad_content;sessions;users;new_users;pageviews;session_duration;calculated_atos
+Acuity;2021-04;;AcuityCrossixTargeting.SD_1624_v3_Symptom.728;1;1;1;1;0;0:00:00
+Acuity;2021-04;;AcuityPropensityTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;1;1;1;1;0;0:00:00
+Aptus Health;2021-04;;AptusDermicoolRetailDTP.NU1712.320x50;331;254;251;840;18129;5:02:09
+Aptus Health;2021-04;;AptusDermicoolLTCDTP.NU1545.320x50;118;99;97;171;6001;1:40:01
+Aptus Health;2021-04;;AptusDermicoolLTCDTP.NU1570.320x50;12;9;9;33;2623;0:43:43
+Aptus Health;2021-04;;AptusDermicoolRetailDTP.NU1714.300x250;9;3;1;15;4010;1:06:50
+Aptus Health;2021-04;;AptusDermicoolDistributionDTP.NU1825.320x50;5;2;0;5;0;0:00:00
+Aptus Health;2021-04;;AptusDermicoolRetailDTP.NU1716.300x250;2;2;2;2;0;0:00:00
+Aptus Health;2021-04;;AptusDermicoolLTCDTP.NU1546.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-04;;AptusDermicoolLTCHCP.NU1831.300x250;1;1;1;1;0;0:00:00
+Facebook;2021-04;;FBNU1795.FBNU1795.1;1840;1767;1681;1960;18128;5:02:08
+Facebook;2021-04;;FBNU1770.FBNU1770.1;883;842;819;941;12553;3:29:13
+Facebook;2021-04;;FBNU1796.FBNU1796.1;142;132;118;163;1714;0:28:34
+GoodRx;2021-04;;GoodRxBPNuplazied.NU1559Branded.728;5;5;5;9;3258;0:54:18
+GoodRx;2021-04;;BSDermicool.NU1559Branded.160;4;1;0;5;1712;0:28:32
+GoodRx;2021-04;;BSDermicoolQuetiapine.NU1559Branded.728;4;4;4;4;0;0:00:00
+GoodRx;2021-04;;BSDermicoolParkinsonDisease.NU1559Branded.300;3;1;0;9;172;0:02:52
+GoodRx;2021-04;;BSDermicoolQuetiapine.NU1559Branded.300;3;1;0;3;0;0:00:00
+GoodRx;2021-04;;BSDermicool.NU1559Branded.728;2;2;2;4;159;0:02:39
+GoodRx;2021-04;;BSDermicoolQuetiapine.NU1559Branded.160;2;2;2;2;0;0:00:00
+GoodRx;2021-04;;GoodRxBPNuplazied.NU1559Branded.160;2;1;1;3;127;0:02:07
+GoodRx;2021-04;;BSDermicoolParkinsonDisease.NU1559Branded.728;1;1;1;4;1868;0:31:08
+GoodRx;2021-04;;GoodRxBPNuplaziedQuetiapine.NU1559Branded.160;1;1;1;1;0;0:00:00
+Healthline;2021-04;;HealthlineContentCenter.SD_1624_v3_Symptom.300;1;1;1;1;0;0:00:00
+Health Union;2021-04;;ConditionCenter.NU1559Branded.300;77;75;67;84;1051;0:17:31
+Health Union;2021-04;;ConditionCenter.NU1623Unbranded50.300;28;26;25;37;3893;1:04:53
+Health Union;2021-04;;SDDisplay.NU1623Unbranded50.300;20;17;15;28;2428;0:40:28
+Health Union;2021-04;;ConditionCenter.NU1624UnbrandedSymp.300;19;19;16;23;859;0:14:19
+Health Union;2021-04;;SDDisplay.NU1624UnbrandedSymp.300;18;17;14;20;506;0:08:26
+Health Union;2021-04;;SDDisplay.NU1624UnbrandedSymp.320;6;6;5;20;2265;0:37:45
+Health Union;2021-04;;ConditionCenter.NU1624UnbrandedSymp.728;5;5;5;6;204;0:03:24
+Health Union;2021-04;;ConditionCenter.NU1623Unbranded50.160;4;4;3;8;1673;0:27:53
+Health Union;2021-04;;ConditionCenter.NU1623Unbranded50.728;4;4;4;11;2835;0:47:15
+Health Union;2021-04;;SDDisplayAV.NU1559Branded.300;3;3;3;8;370;0:06:10
+Health Union;2021-04;;SDDisplayAV.NU1624UnbrandedSymp.300;3;3;3;6;110;0:01:50
+Health Union;2021-04;;SDDisplay.NU1559Branded.160;2;2;1;2;1447;0:24:07
+Health Union;2021-04;;SDDisplay.NU1559Branded.728;2;2;1;3;377;0:06:17
+Health Union;2021-04;;ConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Health Union;2021-04;;ConditionCenter.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Health Union;2021-04;;HealthUnionConditionCenter.NU1624UnbrandedSymp.300;1;1;0;3;178;0:02:58
+Health Union;2021-04;;SDDisplayAV.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Health Union;2021-04;;SDDisplayAV.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1624UnbrandedSymp.320;281;247;246;310;3970;1:06:10
+Media IQ;2021-04;;SDPSwoopSegment.NU1624UnbrandedSymp.320;83;80;80;87;523;0:08:43
+Media IQ;2021-04;;SDPCrossixSegment.NU1624UnbrandedSymp.300;33;33;33;33;0;0:00:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1559Branded.300;32;32;32;83;540;0:09:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1623Unbranded50.300;32;32;32;34;251;0:04:11
+Media IQ;2021-04;;SDPSwoopSegment.NU1559Branded.300;26;25;25;67;400;0:06:40
+Media IQ;2021-04;;SDPSwoopSegment.NU1624UnbrandedSymp.728;25;25;25;27;2070;0:34:30
+Media IQ;2021-04;;SDPSwoopSegment.NU1624UnbrandedSymp.300;24;24;24;24;0;0:00:00
+Media IQ;2021-04;;SDPSwoopSegment.NU1559Branded.728;22;22;22;38;88;0:01:28
+Media IQ;2021-04;;SDPSwoopSegment.NU1623Unbranded50.300;22;22;22;22;0;0:00:00
+Media IQ;2021-04;;SDPSwoopSegment.NU1623Unbranded50.728;21;21;21;21;0;0:00:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1624UnbrandedSymp.728;13;13;13;13;0;0:00:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1559Branded.728;12;12;12;40;186;0:03:06
+Media IQ;2021-04;;SDPCrossixSegment.NU1623Unbranded50.728;12;12;12;12;0;0:00:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1559Branded.160;7;7;7;53;415;0:06:55
+Media IQ;2021-04;;SDPCrossixSegment.NU1623Unbranded50.160;6;6;5;6;0;0:00:00
+Media IQ;2021-04;;SDPCrossixSegment.NU1624UnbrandedSymp.160;6;6;6;6;0;0:00:00
+Media IQ;2021-04;;SDPSwoopSegment.NU1559Branded.160;5;5;5;16;132;0:02:12
+Media IQ;2021-04;;SDPSwoopSegment.NU1623Unbranded50.160;5;5;5;5;0;0:00:00
+Media IQ;2021-04;;SDPSwoopSegment.NU1624UnbrandedSymp.160;4;4;4;4;0;0:00:00
+Media IQ;2021-04;;MiQSDPCrossixSegment.NU1624UnbrandedSymp.300;2;1;0;2;0;0:00:00
+Media IQ;2021-04;;MiQSDPCrossixSegment.NU1624UnbrandedSymp.160;1;1;0;1;0;0:00:00
+Media IQ;2021-04;;MiQSDPCrossixSegment.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Medicx;2021-04;;SDPCustomCaregiver.NU1624UnbrandedSymp.320;136;130;131;146;4396;1:13:16
+Medicx;2021-04;;SDPCustomPatient.NU1624UnbrandedSymp.320;97;93;93;102;1051;0:17:31
+Medicx;2021-04;;SDPCustomPatient.NU1559Branded.300;76;75;75;376;3558;0:59:18
+Medicx;2021-04;;SDPCustomCaregiver.NU1559Branded.300;64;64;64;295;2771;0:46:11
+Medicx;2021-04;;SDPCustomCaregiver.NU1559Branded.728;36;35;35;195;1728;0:28:48
+Medicx;2021-04;;SDPCustomCaregiver.NU1624UnbrandedSymp.300;32;30;30;35;312;0:05:12
+Medicx;2021-04;;SDPCustomPatient.NU1559Branded.160;23;23;23;210;1596;0:26:36
+Medicx;2021-04;;SDPCustomPatient.NU1624UnbrandedSymp.300;22;21;21;29;373;0:06:13
+Medicx;2021-04;;SDPCustomCaregiver.NU1623Unbranded50.300;21;21;21;23;462;0:07:42
+Medicx;2021-04;;SDPCustomPatient.NU1559Branded.728;19;19;19;190;985;0:16:25
+Medicx;2021-04;;SDPCustomCaregiver.NU1559Branded.160;18;18;18;139;976;0:16:16
+Medicx;2021-04;;SDPCustomPatient.NU1623Unbranded50.300;17;16;16;17;0;0:00:00
+Medicx;2021-04;;SDPCustomCaregiver.NU1624UnbrandedSymp.728;14;14;14;14;0;0:00:00
+Medicx;2021-04;;SDPCustomPatient.NU1624UnbrandedSymp.728;12;12;12;12;0;0:00:00
+Medicx;2021-04;;SDPCustomCaregiver.NU1623Unbranded50.728;11;10;10;13;11;0:00:11
+Medicx;2021-04;;SDPCustomCaregiver.NU1623Unbranded50.160;8;8;8;8;0;0:00:00
+Medicx;2021-04;;SDPCustomPatient.NU1623Unbranded50.728;7;7;7;7;0;0:00:00
+Medicx;2021-04;;SDPCustomCaregiver.NU1624UnbrandedSymp.160;6;6;6;7;0;0:00:00
+Medicx;2021-04;;SDPCustomPatient.NU1623Unbranded50.160;5;5;5;6;27;0:00:27
+Medicx;2021-04;;SDPCustomPatient.NU1624UnbrandedSymp.160;5;5;5;5;0;0:00:00
+Medicx;2021-04;;MedicxSDPCustomCaregiver.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Media IQ;2021-04;;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;17;7;5;18;260;0:04:20
+Media IQ;2021-04;;MiQCrossixTargeting.SD_1623_v3_50.728;4;2;0;4;0;0:00:00
+Media IQ;2021-04;;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;3;3;3;3;0;0:00:00
+Media IQ;2021-04;;MiQCrossixTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;2;2;1;2;0;0:00:00
+Media IQ;2021-04;;MiQCrossixTargeting.SD_1624_v3_Symptom.728;1;1;0;1;0;0:00:00
+Media IQ;2021-04;;MiQPredictTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-04;;ROS.NU1623Unbranded50.300;55;45;40;76;2946;0:49:06
+ParkinsonsNewsToday;2021-04;;ROS.NU1559Branded.300;51;48;45;70;2084;0:34:44
+ParkinsonsNewsToday;2021-04;;ROS.NU1624UnbrandedSymp.300;37;36;32;47;801;0:13:21
+ParkinsonsNewsToday;2021-04;;ROS.NU1623Unbranded50.728;13;13;13;17;1503;0:25:03
+ParkinsonsNewsToday;2021-04;;ROS.NU1624UnbrandedSymp.728;13;13;10;15;1640;0:27:20
+ParkinsonsNewsToday;2021-04;;ROS.NU1559Branded.728;11;10;10;11;411;0:06:51
+ParkinsonsNewsToday;2021-04;;PNT_ROS_Display.Dermicool_SDP_DTP_TalkToYourDoctor.300;2;2;1;2;59;0:00:59
+ParkinsonsNewsToday;2021-04;;PNT_ROS_Display.SD_1624_v3_Symptom.300;1;1;1;1;418;0:06:58
+ParkinsonsNewsToday;2021-04;;PNT_ROS_Display.Dermicool_SDP_DTP_Unbranded_50Messaging.300;1;1;1;1;0;0:00:00
+PulsePoint;2021-04;;PulsePointConditionPopulation.SD_1624_v3_Symptom.728;1;1;1;1;0;0:00:00
+PulsePoint;2021-04;;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.300;1;1;1;1;0;0:00:00
+PulsePoint;2021-04;;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;0;1;0;0:00:00
+Remedy Health;2021-04;;SDSDisplayMedia.NU1559Branded.300;3;3;2;3;0;0:00:00
+Remedy Health;2021-04;;SDSDisplayMedia.NU1559Branded.728;1;1;0;1;0;0:00:00
+Sharecare;2021-04;;SharecareSDPPerformanceDisplay.NU1559Branded.1;333;304;302;468;27157;7:32:37
+Sharecare;2021-04;;SDPPerformanceDisplay.NU1559Branded.1;89;87;86;116;6290;1:44:50
+Sharecare;2021-04;;SDPMR.NU1559Branded.300;55;54;53;174;1026;0:17:06
+Sharecare;2021-04;;SDPMR.NU1623Unbranded50.300;47;46;45;54;1244;0:20:44
+Sharecare;2021-04;;SDPMR.NU1624UnbrandedSymp.300;43;43;43;45;357;0:05:57
+Sharecare;2021-04;;SDPPerformanceDisplay.NU1559Branded.300;26;24;24;35;2519;0:41:59
+Sharecare;2021-04;;SDPMR.NU1559Branded.728;15;15;15;156;813;0:13:33
+Sharecare;2021-04;;SDPMR.NU1559Branded.160;7;7;7;18;107;0:01:47
+Sharecare;2021-04;;SDPMR.NU1624UnbrandedSymp.160;6;6;6;7;1;0:00:01
+Sharecare;2021-04;;SDPMR.NU1624UnbrandedSymp.728;5;5;5;5;0;0:00:00
+Sharecare;2021-04;;SharecarePerformanceDisplay.Dermicool_SDP_DTP_TalkToYourDoctor.1;5;2;1;5;0;0:00:00
+Sharecare;2021-04;;SDPMR.NU1623Unbranded50.160;4;4;4;4;0;0:00:00
+Sharecare;2021-04;;SDPMR.NU1623Unbranded50.728;4;4;4;5;0;0:00:00
+Swoop;2021-04;;SDPCustom.NU1559Branded.728;268;210;208;440;1787;0:29:47
+Swoop;2021-04;;SDPCustom.NU1624UnbrandedSymp.728;227;198;195;237;6264;1:44:24
+Swoop;2021-04;;SDPCustom.NU1623Unbranded50.728;196;166;164;200;995;0:16:35
+Swoop;2021-04;;SDPCustom.NU1559Branded.300;114;87;85;205;3215;0:53:35
+Swoop;2021-04;;SDPCustom.NU1624UnbrandedSymp.300;74;59;58;94;2004;0:33:24
+Swoop;2021-04;;SDPCustom.NU1623Unbranded50.300;45;30;30;54;221;0:03:41
+Swoop;2021-04;;SDPCustom.NU1559Branded.160;9;9;9;91;638;0:10:38
+Swoop;2021-04;;SDPCustom.NU1624UnbrandedSymp.160;7;7;7;12;21;0:00:21
+Swoop;2021-04;;SDPCustom.NU1623Unbranded50.160;4;4;3;5;4;0:00:04
+Swoop;2021-04;;SwoopSDPCustom.NU1624UnbrandedSymp.728;3;3;3;4;787;0:13:07
+Swoop;2021-04;;SwoopSDPCustom.NU1559Branded.728;2;2;1;2;0;0:00:00
+Swoop;2021-04;;SwoopSDPCustom.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+WebMD;2021-04;;AudienceSDOnly.NU1559Branded.300;109;100;95;131;4936;1:22:16
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1559Branded.300;102;98;97;131;3539;0:58:59
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;89;85;82;109;3996;1:06:36
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;67;59;57;77;4251;1:10:51
+WebMD;2021-04;;AudienceSDOnly.NU1624UnbrandedSymp.300;54;50;46;68;4249;1:10:49
+WebMD;2021-04;;AudienceSDOnly.NU1623Unbranded50.300;32;31;30;47;3261;0:54:21
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1559Branded.160;16;13;12;18;222;0:03:42
+WebMD;2021-04;;AudienceSDOnly.NU1559Branded.728;11;11;11;11;54;0:00:54
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1559Branded.728;11;11;11;12;335;0:05:35
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1623Unbranded50.160;10;10;10;13;367;0:06:07
+WebMD;2021-04;;AudienceSDOnly.NU1559Branded.160;9;9;8;13;439;0:07:19
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;8;8;7;8;347;0:05:47
+WebMD;2021-04;;AudienceSDOnly.NU1623Unbranded50.728;6;6;6;6;0;0:00:00
+WebMD;2021-04;;AudienceSDOnly.NU1624UnbrandedSymp.728;6;6;6;6;145;0:02:25
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;6;6;5;10;686;0:11:26
+WebMD;2021-04;;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;6;6;6;6;0;0:00:00
+WebMD;2021-04;;AudienceSDOnly.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+WebMD;2021-04;;WebMDRotationalBannerSDConditionCenter.NU1623Unbranded50.728;3;1;0;4;991;0:16:31
+WebMD;2021-04;;NUMonographAV.NU1559Branded.300;2;2;0;2;147;0:02:27
+WebMD;2021-04;;NUMonographAV.NU1623Unbranded50.300;2;2;1;2;0;0:00:00
+WebMD;2021-04;;AudienceSDOnly.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+WebMD;2021-04;;NUMonographAV.NU1559Branded.160;1;1;1;1;0;0:00:00
+WebMD;2021-04;;NUMonographAV.NU1559Branded.728;1;1;1;2;95;0:01:35
+WebMD;2021-04;;NUMonographAV.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+WebMD;2021-04;;NUMonographAV.NU1624UnbrandedSymp.300;1;1;1;2;134;0:02:14
+WebMD;2021-04;;WebMDAudienceSDOnly.NU1624UnbrandedSymp.300;1;1;0;1;0;0:00:00
+WebMD;2021-04;;WebMDRotationalBannerSDConditionCenter.NU1559Branded.300;1;1;1;1;0;0:00:00
+Zeta;2021-04;;SDPCrossix.NU1624UnbrandedSymp.320;176;163;156;187;1015;0:16:55
+Zeta;2021-04;;SDPSwoop.NU1624UnbrandedSymp.320;135;126;126;146;830;0:13:50
+Zeta;2021-04;;SDPCrossix.NU1559Branded.728;87;87;87;355;3025;0:50:25
+Zeta;2021-04;;SDPCrossix.NU1623Unbranded50.728;62;62;62;67;99;0:01:39
+Zeta;2021-04;;SDPCrossix.NU1624UnbrandedSymp.728;62;62;61;62;0;0:00:00
+Zeta;2021-04;;SDPCrossix.NU1559Branded.300;41;41;41;220;1493;0:24:53
+Zeta;2021-04;;SDPCrossix.NU1559Branded.160;40;40;40;244;1828;0:30:28
+Zeta;2021-04;;SDPSwoop.NU1559Branded.160;39;38;38;207;1443;0:24:03
+Zeta;2021-04;;SDPSwoop.NU1559Branded.300;34;34;34;205;1468;0:24:28
+Zeta;2021-04;;SDPCrossix.NU1624UnbrandedSymp.300;33;33;33;37;160;0:02:40
+Zeta;2021-04;;SDPCrossix.NU1623Unbranded50.160;31;31;31;31;0;0:00:00
+Zeta;2021-04;;SDPSwoop.NU1559Branded.728;30;29;28;207;1108;0:18:28
+Zeta;2021-04;;SDPCrossix.NU1624UnbrandedSymp.160;29;29;29;31;43;0:00:43
+Zeta;2021-04;;SDPCrossix.NU1623Unbranded50.300;26;26;26;29;4;0:00:04
+Zeta;2021-04;;SDPSwoop.NU1624UnbrandedSymp.300;16;16;16;17;38;0:00:38
+Zeta;2021-04;;SDPSwoop.NU1623Unbranded50.160;15;15;15;15;0;0:00:00
+Zeta;2021-04;;SDPSwoop.NU1624UnbrandedSymp.728;14;14;14;16;75;0:01:15
+Zeta;2021-04;;SDPSwoop.NU1623Unbranded50.728;9;8;8;9;0;0:00:00
+Zeta;2021-04;;SDPSwoop.NU1624UnbrandedSymp.160;9;9;9;9;0;0:00:00
+Zeta;2021-04;;SDPSwoop.NU1623Unbranded50.300;5;5;5;6;38;0:00:38
+Zeta;2021-04;;ZetaSDPCrossix.NU1624UnbrandedSymp.320;3;3;1;3;0;0:00:00
+Zeta;2021-04;;ZetaSDPCrossix.NU1624UnbrandedSymp.160;1;1;0;1;0;0:00:00
+Aptus Health;2021-05;desktop;AptusDermicoolLTCDTP.NU1545.320x50;7;6;5;12;4806;1:20:06
+Aptus Health;2021-05;desktop;AptusDermicoolLTCDTP.NU1546.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-05;desktop;DistributionDTC.NU1623Unbranded50.300;18;18;17;18;0;0:00:00
+Aptus Health;2021-05;desktop;DistributionDTC.NU1623Unbranded50.320;4;1;0;5;9;0:00:09
+Aptus Health;2021-05;desktop;DistributionDTC.NU1624UnbrandedSymp.300;12;11;10;13;409;0:06:49
+Aptus Health;2021-05;desktop;DistributionDTC.NU1624UnbrandedSymp.320;56;56;56;56;0;0:00:00
+Aptus Health;2021-05;desktop;DistributionDTC.NU1715.1;2;2;2;2;0;0:00:00
+GoodRx;2021-05;desktop;BSDermicool.NU1559Branded.160;3;1;0;4;41;0:00:41
+GoodRx;2021-05;desktop;BSDermicool.NU1559Branded.728;3;2;1;3;11;0:00:11
+GoodRx;2021-05;desktop;BSDermicoolParkinsonDisease.NU1559Branded.728;2;2;2;3;0;0:00:00
+GoodRx;2021-05;desktop;BSDermicoolQuetiapine.NU1559Branded.300;2;1;1;3;4;0:00:04
+GoodRx;2021-05;desktop;BSDermicoolQuetiapine.NU1559Branded.728;5;5;5;5;0;0:00:00
+Health Union;2021-05;desktop;ConditionCenter.NU1559Branded.160;6;6;6;6;90;0:01:30
+Health Union;2021-05;desktop;ConditionCenter.NU1559Branded.300;7;7;6;9;631;0:10:31
+Health Union;2021-05;desktop;ConditionCenter.NU1559Branded.728;5;5;5;6;16;0:00:16
+Health Union;2021-05;desktop;ConditionCenter.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Health Union;2021-05;desktop;ConditionCenter.NU1623Unbranded50.300;4;3;3;6;1466;0:24:26
+Health Union;2021-05;desktop;ConditionCenter.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Health Union;2021-05;desktop;ConditionCenter.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Health Union;2021-05;desktop;ConditionCenter.NU1624UnbrandedSymp.300;3;3;2;3;728;0:12:08
+Health Union;2021-05;desktop;HealthUnionSDDisplay.NU1624UnbrandedSymp.160;1;1;0;1;0;0:00:00
+Health Union;2021-05;desktop;SDDisplay.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Health Union;2021-05;desktop;SDDisplay.NU1624UnbrandedSymp.300;2;2;2;2;68;0:01:08
+Health Union;2021-05;desktop;SDDisplayAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Health Union;2021-05;desktop;SDDisplayAV.NU1559Branded.728;1;1;0;1;0;0:00:00
+Health Union;2021-05;desktop;SDDisplayAV.NU1624UnbrandedSymp.300;1;1;0;1;0;0:00:00
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1559Branded.160;5;5;4;49;434;0:07:14
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1559Branded.300;9;9;9;79;695;0:11:35
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1559Branded.728;5;5;5;33;197;0:03:17
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1623Unbranded50.300;7;7;7;7;0;0:00:00
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.160;8;8;8;8;0;0:00:00
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.300;14;14;14;15;7;0:00:07
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.320;19;19;19;19;0;0:00:00
+Media IQ;2021-05;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.728;5;5;5;5;0;0:00:00
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1559Branded.160;5;5;5;60;512;0:08:32
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1559Branded.300;12;12;11;102;909;0:15:09
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1559Branded.728;26;25;24;168;1901;0:31:41
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1623Unbranded50.160;5;5;5;5;0;0:00:00
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1623Unbranded50.728;14;14;14;14;0;0:00:00
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.300;13;13;13;13;0;0:00:00
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.320;14;14;14;15;5;0:00:05
+Media IQ;2021-05;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.728;10;10;9;10;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1559Branded.160;15;15;15;135;993;0:16:33
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1559Branded.300;22;22;22;214;1600;0:26:40
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1559Branded.728;20;20;20;258;1352;0:22:32
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1623Unbranded50.160;10;10;10;11;27;0:00:27
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1623Unbranded50.300;11;11;11;11;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.160;8;8;8;10;54;0:00:54
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.300;13;13;12;21;457;0:07:37
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.320;18;18;18;18;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.728;8;8;8;8;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomPatient.NU1559Branded.160;19;19;18;140;1160;0:19:20
+Medicx;2021-05;desktop;SDPCustomPatient.NU1559Branded.300;32;32;31;279;3231;0:53:51
+Medicx;2021-05;desktop;SDPCustomPatient.NU1559Branded.728;23;23;22;286;1895;0:31:35
+Medicx;2021-05;desktop;SDPCustomPatient.NU1623Unbranded50.160;5;5;5;6;27;0:00:27
+Medicx;2021-05;desktop;SDPCustomPatient.NU1623Unbranded50.300;16;16;15;27;1065;0:17:45
+Medicx;2021-05;desktop;SDPCustomPatient.NU1623Unbranded50.728;6;6;6;6;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomPatient.NU1624UnbrandedSymp.160;8;8;8;8;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomPatient.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomPatient.NU1624UnbrandedSymp.320;7;7;7;7;0;0:00:00
+Medicx;2021-05;desktop;SDPCustomPatient.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Media IQ;2021-05;desktop;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;0;1;0;0:00:00
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1559Branded.300;2;2;2;2;0;0:00:00
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1559Branded.728;10;10;10;11;1438;0:23:58
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1623Unbranded50.300;6;6;5;6;0;0:00:00
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1623Unbranded50.728;8;8;7;11;331;0:05:31
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1624UnbrandedSymp.160;1;1;0;1;0;0:00:00
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1624UnbrandedSymp.300;4;3;2;4;890;0:14:50
+ParkinsonsNewsToday;2021-05;desktop;ROS.NU1624UnbrandedSymp.728;17;16;14;19;184;0:03:04
+PulsePoint;2021-05;desktop;PulsePointConditionPopulation.SD_1624_v3_Symptom.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-05;desktop;SDPConditionCenter.NU1559Branded.300;7;7;7;9;272;0:04:32
+Remedy Health;2021-05;desktop;SDPConditionCenter.NU1559Branded.728;6;6;6;8;134;0:02:14
+Remedy Health;2021-05;desktop;SDPConditionCenter.NU1623Unbranded50.300;13;12;11;18;1144;0:19:04
+Remedy Health;2021-05;desktop;SDPConditionCenter.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Remedy Health;2021-05;desktop;SDPConditionCenter.NU1624UnbrandedSymp.300;4;4;3;5;15;0:00:15
+Remedy Health;2021-05;desktop;SDPConditionCenter.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Remedy Health;2021-05;desktop;SDSDisplayMedia.NU1559Branded.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-05;desktop;SDSDisplayMedia.NU1559Branded.728;2;2;1;2;0;0:00:00
+Remedy Health;2021-05;desktop;SDSDisplayMedia.NU1623Unbranded50.300;2;2;1;6;486;0:08:06
+Remedy Health;2021-05;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Sharecare;2021-05;desktop;SDPMR.NU1559Branded.160;5;5;5;27;321;0:05:21
+Sharecare;2021-05;desktop;SDPMR.NU1559Branded.300;10;10;10;81;591;0:09:51
+Sharecare;2021-05;desktop;SDPMR.NU1559Branded.728;16;16;16;101;490;0:08:10
+Sharecare;2021-05;desktop;SDPMR.NU1623Unbranded50.160;3;3;2;3;0;0:00:00
+Sharecare;2021-05;desktop;SDPMR.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Sharecare;2021-05;desktop;SDPMR.NU1623Unbranded50.728;6;6;6;6;0;0:00:00
+Sharecare;2021-05;desktop;SDPMR.NU1624UnbrandedSymp.160;5;5;5;5;0;0:00:00
+Sharecare;2021-05;desktop;SDPMR.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Sharecare;2021-05;desktop;SDPMR.NU1624UnbrandedSymp.728;12;11;11;12;0;0:00:00
+Sharecare;2021-05;desktop;SDPPerformanceDisplay.NU1559Branded.1;51;50;49;54;1328;0:22:08
+Sharecare;2021-05;desktop;SDPPerformanceDisplay.NU1559Branded.300;1;1;1;2;97;0:01:37
+Swoop;2021-05;desktop;SDPCustom.NU1559Branded.160;11;11;10;88;667;0:11:07
+Swoop;2021-05;desktop;SDPCustom.NU1559Branded.300;11;11;11;82;651;0:10:51
+Swoop;2021-05;desktop;SDPCustom.NU1559Branded.728;96;81;80;199;3323;0:55:23
+Swoop;2021-05;desktop;SDPCustom.NU1623Unbranded50.160;8;8;8;8;0;0:00:00
+Swoop;2021-05;desktop;SDPCustom.NU1623Unbranded50.300;11;10;10;12;18;0:00:18
+Swoop;2021-05;desktop;SDPCustom.NU1623Unbranded50.728;47;44;44;49;1149;0:19:09
+Swoop;2021-05;desktop;SDPCustom.NU1624UnbrandedSymp.160;3;3;3;4;4;0:00:04
+Swoop;2021-05;desktop;SDPCustom.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+Swoop;2021-05;desktop;SDPCustom.NU1624UnbrandedSymp.320;13;13;13;13;0;0:00:00
+Swoop;2021-05;desktop;SDPCustom.NU1624UnbrandedSymp.728;62;57;57;64;1881;0:31:21
+Swoop;2021-05;desktop;SwoopSDPCustom.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+WebMD;2021-05;desktop;AudienceSDOnly.NU1559Branded.160;9;9;8;9;422;0:07:02
+WebMD;2021-05;desktop;AudienceSDOnly.NU1559Branded.300;10;10;9;13;832;0:13:52
+WebMD;2021-05;desktop;AudienceSDOnly.NU1559Branded.728;6;6;6;6;88;0:01:28
+WebMD;2021-05;desktop;AudienceSDOnly.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+WebMD;2021-05;desktop;AudienceSDOnly.NU1623Unbranded50.300;9;8;7;10;224;0:03:44
+WebMD;2021-05;desktop;AudienceSDOnly.NU1623Unbranded50.728;11;11;11;12;19;0:00:19
+WebMD;2021-05;desktop;AudienceSDOnly.NU1624UnbrandedSymp.160;5;4;4;5;24;0:00:24
+WebMD;2021-05;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;6;6;5;15;2430;0:40:30
+WebMD;2021-05;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;10;10;10;10;0;0:00:00
+WebMD;2021-05;desktop;NUMonographAV.NU1559Branded.300;1;1;0;3;1675;0:27:55
+WebMD;2021-05;desktop;NUMonographAV.NU1559Branded.728;1;1;0;1;0;0:00:00
+WebMD;2021-05;desktop;NUMonographAV.NU1623Unbranded50.300;1;1;0;4;987;0:16:27
+WebMD;2021-05;desktop;NUMonographAV.NU1623Unbranded50.728;1;1;0;1;0;0:00:00
+WebMD;2021-05;desktop;NUMonographAV.NU1624UnbrandedSymp.300;1;1;1;2;541;0:09:01
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1559Branded.160;13;12;12;13;0;0:00:00
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1559Branded.300;19;18;18;27;722;0:12:02
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1559Branded.728;6;6;6;6;0;0:00:00
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.160;11;8;7;15;470;0:07:50
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;6;6;6;9;519;0:08:39
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;5;5;5;7;688;0:11:28
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;10;7;6;15;301;0:05:01
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;7;7;7;8;37;0:00:37
+WebMD;2021-05;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;10;9;9;15;135;0:02:15
+Zeta;2021-05;desktop;SDPCrossix.NU1559Branded.160;24;24;24;202;1439;0:23:59
+Zeta;2021-05;desktop;SDPCrossix.NU1559Branded.300;20;20;19;142;1062;0:17:42
+Zeta;2021-05;desktop;SDPCrossix.NU1559Branded.728;28;27;27;215;1234;0:20:34
+Zeta;2021-05;desktop;SDPCrossix.NU1623Unbranded50.160;14;14;13;16;63;0:01:03
+Zeta;2021-05;desktop;SDPCrossix.NU1623Unbranded50.300;21;21;21;26;55;0:00:55
+Zeta;2021-05;desktop;SDPCrossix.NU1623Unbranded50.728;16;16;16;17;38;0:00:38
+Zeta;2021-05;desktop;SDPCrossix.NU1624UnbrandedSymp.160;23;23;23;25;36;0:00:36
+Zeta;2021-05;desktop;SDPCrossix.NU1624UnbrandedSymp.300;34;34;34;35;43;0:00:43
+Zeta;2021-05;desktop;SDPCrossix.NU1624UnbrandedSymp.320;26;26;25;29;28;0:00:28
+Zeta;2021-05;desktop;SDPCrossix.NU1624UnbrandedSymp.728;26;26;25;27;38;0:00:38
+Zeta;2021-05;desktop;SDPSwoop.NU1559Branded.160;25;25;25;130;1559;0:25:59
+Zeta;2021-05;desktop;SDPSwoop.NU1559Branded.300;34;34;34;135;866;0:14:26
+Zeta;2021-05;desktop;SDPSwoop.NU1559Branded.728;26;26;26;153;892;0:14:52
+Zeta;2021-05;desktop;SDPSwoop.NU1623Unbranded50.160;26;26;26;29;30;0:00:30
+Zeta;2021-05;desktop;SDPSwoop.NU1623Unbranded50.300;25;25;24;25;0;0:00:00
+Zeta;2021-05;desktop;SDPSwoop.NU1623Unbranded50.728;27;27;27;29;275;0:04:35
+Zeta;2021-05;desktop;SDPSwoop.NU1624UnbrandedSymp.160;33;31;31;36;40;0:00:40
+Zeta;2021-05;desktop;SDPSwoop.NU1624UnbrandedSymp.300;27;27;27;32;92;0:01:32
+Zeta;2021-05;desktop;SDPSwoop.NU1624UnbrandedSymp.320;10;9;8;12;71;0:01:11
+Zeta;2021-05;desktop;SDPSwoop.NU1624UnbrandedSymp.728;40;39;39;42;511;0:08:31
+Zeta;2021-05;desktop;SDPSwoopAV.NU1559Branded.160;2;2;2;13;96;0:01:36
+Zeta;2021-05;desktop;SDPSwoopAV.NU1559Branded.300;22;22;21;133;933;0:15:33
+Zeta;2021-05;desktop;SDPSwoopAV.NU1559Branded.728;4;4;3;33;167;0:02:47
+Zeta;2021-05;desktop;SDPSwoopAV.NU1623Unbranded50.300;1;1;0;1;0;0:00:00
+Zeta;2021-05;desktop;SDPSwoopAV.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-05;desktop;ZetaSDPCrossix.NU1624UnbrandedSymp.160;1;1;0;1;0;0:00:00
+Acuity;2021-05;mobile;AcuityCrossixTargeting.SD_1624_v3_Symptom.320;1;1;1;1;0;0:00:00
+Acuity;2021-05;mobile;AcuityPropensityTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;1;1;1;1;0;0:00:00
+Aptus Health;2021-05;mobile;AptusDermicoolLTCDTP.NU1545.320x50;234;171;168;351;17134;4:45:34
+Aptus Health;2021-05;mobile;AptusDermicoolLTCDTP.NU1546.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-05;mobile;AptusDermicoolLTCDTP.NU1570.320x50;54;31;30;102;4448;1:14:08
+Aptus Health;2021-05;mobile;AptusDermicoolLTCHCP.NU1831.300x250;3;1;1;3;0;0:00:00
+Aptus Health;2021-05;mobile;AptusDermicoolRetailDTP.NU1712.320x50;67;53;49;93;4509;1:15:09
+Aptus Health;2021-05;mobile;AptusDermicoolRetailDTP.NU1713.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-05;mobile;AptusDermicoolRetailDTP.NU1714.300x250;21;5;3;28;542;0:09:02
+Aptus Health;2021-05;mobile;AptusDermicoolRetailDTP.NU1715.320x50;2;2;2;2;0;0:00:00
+Aptus Health;2021-05;mobile;AptusDermicoolRetailDTP.NU1716.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-05;mobile;DistributionDTC.NU1570.1;24;17;16;37;432;0:07:12
+Aptus Health;2021-05;mobile;DistributionDTC.NU1623Unbranded50.300;253;206;201;253;5327;1:28:47
+Aptus Health;2021-05;mobile;DistributionDTC.NU1624UnbrandedSymp.300;287;254;253;314;2789;0:46:29
+Aptus Health;2021-05;mobile;DistributionDTC.NU1624UnbrandedSymp.320;1433;1205;1202;1678;28333;7:52:13
+Aptus Health;2021-05;mobile;DistributionDTC.NU1715.1;54;51;50;57;390;0:06:30
+Facebook;2021-05;mobile;FBNU1770.FBNU1770.1;823;735;719;811;9351;2:35:51
+Facebook;2021-05;mobile;FBNU1795.FBNU1795.1;1068;1037;1006;1130;8482;2:21:22
+Facebook;2021-05;mobile;FBNU1796.FBNU1796.1;50;47;43;54;1304;0:21:44
+Health Union;2021-05;mobile;ConditionCenter.NU1559Branded.300;25;23;20;25;546;0:09:06
+Health Union;2021-05;mobile;ConditionCenter.NU1623Unbranded50.300;16;15;14;42;8476;2:21:16
+Health Union;2021-05;mobile;ConditionCenter.NU1624UnbrandedSymp.300;9;7;6;10;836;0:13:56
+Health Union;2021-05;mobile;ConditionCenter.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Health Union;2021-05;mobile;HealthUnionSDDisplay.NU1623Unbranded50.300;1;1;0;2;344;0:05:44
+Health Union;2021-05;mobile;SDDisplay.NU1623Unbranded50.300;10;9;9;16;2396;0:39:56
+Health Union;2021-05;mobile;SDDisplay.NU1624UnbrandedSymp.300;3;3;2;3;0;0:00:00
+Health Union;2021-05;mobile;SDDisplayAV.NU1559Branded.300;5;5;4;5;0;0:00:00
+Health Union;2021-05;mobile;SDDisplayAV.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Media IQ;2021-05;mobile;MiQSDPCrossixSegment.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Media IQ;2021-05;mobile;MiQSDPCrossixSegment.NU1624UnbrandedSymp.320;3;3;2;4;945;0:15:45
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1559Branded.300;12;12;12;12;0;0:00:00
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1559Branded.728;1;1;1;1;0;0:00:00
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1623Unbranded50.300;10;10;10;10;0;0:00:00
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.300;13;13;13;13;0;0:00:00
+Media IQ;2021-05;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.320;299;270;269;321;3004;0:50:04
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1559Branded.300;12;11;11;12;0;0:00:00
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1559Branded.728;15;14;14;18;628;0:10:28
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1623Unbranded50.728;6;5;5;6;0;0:00:00
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.300;12;12;12;12;0;0:00:00
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.320;266;234;232;278;2330;0:38:50
+Media IQ;2021-05;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Medicx;2021-05;mobile;MedicxSDPCustomPatient.NU1559Branded.300;1;1;0;1;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1559Branded.300;50;48;48;53;232;0:03:52
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1559Branded.728;17;16;16;21;993;0:16:33
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1623Unbranded50.728;9;6;6;8;1;0:00:01
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.300;6;6;6;6;117;0:01:57
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.320;128;123;120;140;427;0:07:07
+Medicx;2021-05;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.728;8;8;7;13;127;0:02:07
+Medicx;2021-05;mobile;SDPCustomPatient.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomPatient.NU1559Branded.300;26;26;26;27;1;0:00:01
+Medicx;2021-05;mobile;SDPCustomPatient.NU1559Branded.728;4;4;4;4;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomPatient.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomPatient.NU1623Unbranded50.300;9;8;8;8;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomPatient.NU1623Unbranded50.728;5;4;4;4;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomPatient.NU1624UnbrandedSymp.300;8;7;7;8;0;0:00:00
+Medicx;2021-05;mobile;SDPCustomPatient.NU1624UnbrandedSymp.320;52;50;50;56;72;0:01:12
+Medicx;2021-05;mobile;SDPCustomPatient.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-05;mobile;MiQCrossixTargeting.SD_1623_v3_50.728;1;1;0;1;0;0:00:00
+Media IQ;2021-05;mobile;MiQCrossixTargeting.SD_1624_v3_Symptom.728;2;2;1;2;0;0:00:00
+Media IQ;2021-05;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;4;3;2;4;0;0:00:00
+Media IQ;2021-05;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;3;2;1;3;0;0:00:00
+Media IQ;2021-05;mobile;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.728;1;1;1;2;20;0:00:20
+ParkinsonsNewsToday;2021-05;mobile;ParkinsonNTROS.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-05;mobile;ROS.NU1559Branded.300;23;23;23;28;1457;0:24:17
+ParkinsonsNewsToday;2021-05;mobile;ROS.NU1623Unbranded50.300;31;29;28;44;4016;1:06:56
+ParkinsonsNewsToday;2021-05;mobile;ROS.NU1624UnbrandedSymp.300;38;34;32;41;508;0:08:28
+PulsePoint;2021-05;mobile;PulsePointConditionPopulation.SD_1623_v3_50.300;1;1;1;1;0;0:00:00
+PulsePoint;2021-05;mobile;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.728;2;1;0;2;0;0:00:00
+Remedy Health;2021-05;mobile;SDPConditionCenter.NU1559Branded.300;30;28;27;31;395;0:06:35
+Remedy Health;2021-05;mobile;SDPConditionCenter.NU1623Unbranded50.300;36;30;28;50;3776;1:02:56
+Remedy Health;2021-05;mobile;SDPConditionCenter.NU1624UnbrandedSymp.300;13;13;13;13;389;0:06:29
+Remedy Health;2021-05;mobile;SDSDisplayMedia.NU1559Branded.300;28;21;21;23;858;0:14:18
+Remedy Health;2021-05;mobile;SDSDisplayMedia.NU1623Unbranded50.300;15;15;15;17;487;0:08:07
+Remedy Health;2021-05;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.300;11;11;11;12;186;0:03:06
+Remedy Health;2021-05;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.320;12;12;12;12;0;0:00:00
+Sharecare;2021-05;mobile;SDPMR.NU1559Branded.160;1;1;1;1;0;0:00:00
+Sharecare;2021-05;mobile;SDPMR.NU1559Branded.300;26;26;25;30;970;0:16:10
+Sharecare;2021-05;mobile;SDPMR.NU1559Branded.728;5;5;5;5;0;0:00:00
+Sharecare;2021-05;mobile;SDPMR.NU1623Unbranded50.300;15;14;14;15;0;0:00:00
+Sharecare;2021-05;mobile;SDPMR.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Sharecare;2021-05;mobile;SDPMR.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Sharecare;2021-05;mobile;SDPMR.NU1624UnbrandedSymp.300;11;11;11;11;305;0:05:05
+Sharecare;2021-05;mobile;SDPMR.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Sharecare;2021-05;mobile;SDPPerformanceDisplay.NU1559Branded.1;360;335;330;555;24633;6:50:33
+Sharecare;2021-05;mobile;SDPPerformanceDisplay.NU1559Branded.300;15;15;15;18;1918;0:31:58
+Swoop;2021-05;mobile;SDPCustom.NU1559Branded.160;2;2;2;2;0;0:00:00
+Swoop;2021-05;mobile;SDPCustom.NU1559Branded.300;73;50;48;82;823;0:13:43
+Swoop;2021-05;mobile;SDPCustom.NU1559Branded.728;14;13;13;14;0;0:00:00
+Swoop;2021-05;mobile;SDPCustom.NU1623Unbranded50.300;71;49;50;81;3410;0:56:50
+Swoop;2021-05;mobile;SDPCustom.NU1623Unbranded50.728;78;57;55;77;1562;0:26:02
+Swoop;2021-05;mobile;SDPCustom.NU1624UnbrandedSymp.300;42;33;32;47;1712;0:28:32
+Swoop;2021-05;mobile;SDPCustom.NU1624UnbrandedSymp.320;138;123;123;153;2008;0:33:28
+Swoop;2021-05;mobile;SDPCustom.NU1624UnbrandedSymp.728;59;48;48;65;883;0:14:43
+WebMD;2021-05;mobile;AudienceSDOnly.NU1559Branded.300;47;45;42;50;1971;0:32:51
+WebMD;2021-05;mobile;AudienceSDOnly.NU1623Unbranded50.300;60;52;48;68;4749;1:19:09
+WebMD;2021-05;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;48;43;42;59;2939;0:48:59
+WebMD;2021-05;mobile;NUMonographAV.NU1559Branded.300;4;4;4;4;0;0:00:00
+WebMD;2021-05;mobile;NUMonographAV.NU1623Unbranded50.300;4;3;0;4;0;0:00:00
+WebMD;2021-05;mobile;RotationalBannerSDConditionCenter.NU1559Branded.300;78;74;73;92;2016;0:33:36
+WebMD;2021-05;mobile;RotationalBannerSDConditionCenter.NU1559Branded.728;3;1;1;12;3535;0:58:55
+WebMD;2021-05;mobile;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;52;40;39;58;4628;1:17:08
+WebMD;2021-05;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;52;49;46;59;1018;0:16:58
+Zeta;2021-05;mobile;SDPCrossix.NU1559Branded.160;5;5;5;6;0;0:00:00
+Zeta;2021-05;mobile;SDPCrossix.NU1559Branded.300;4;4;4;4;0;0:00:00
+Zeta;2021-05;mobile;SDPCrossix.NU1559Branded.728;6;6;6;6;0;0:00:00
+Zeta;2021-05;mobile;SDPCrossix.NU1623Unbranded50.300;3;3;3;3;0;0:00:00
+Zeta;2021-05;mobile;SDPCrossix.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Zeta;2021-05;mobile;SDPCrossix.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-05;mobile;SDPCrossix.NU1624UnbrandedSymp.300;8;8;8;9;387;0:06:27
+Zeta;2021-05;mobile;SDPCrossix.NU1624UnbrandedSymp.320;362;336;332;465;7639;2:07:19
+Zeta;2021-05;mobile;SDPCrossix.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1559Branded.160;7;7;7;7;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1559Branded.300;1;1;1;2;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1559Branded.728;9;9;9;12;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1623Unbranded50.160;6;6;6;6;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1623Unbranded50.728;4;4;4;4;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1624UnbrandedSymp.160;5;5;5;5;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoop.NU1624UnbrandedSymp.320;213;195;194;240;7372;2:02:52
+Zeta;2021-05;mobile;SDPSwoop.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-05;mobile;SDPSwoopAV.NU1559Branded.300;4;4;4;6;47;0:00:47
+Zeta;2021-05;mobile;SDPSwoopAV.NU1559Branded.728;1;1;1;1;0;0:00:00
+Acuity;2021-05;tablet;AcuityCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;0;1;0;0:00:00
+Aptus Health;2021-05;tablet;DistributionDTC.NU1623Unbranded50.300;2;2;1;5;131;0:02:11
+Aptus Health;2021-05;tablet;DistributionDTC.NU1624UnbrandedSymp.300;15;8;8;17;181;0:03:01
+Aptus Health;2021-05;tablet;DistributionDTC.NU1624UnbrandedSymp.320;29;27;27;32;520;0:08:40
+Facebook;2021-05;tablet;FBNU1770.FBNU1770.1;171;162;159;186;4687;1:18:07
+Facebook;2021-05;tablet;FBNU1795.FBNU1795.1;371;328;317;384;2057;0:34:17
+Facebook;2021-05;tablet;FBNU1796.FBNU1796.1;45;38;34;47;2191;0:36:31
+GoodRx;2021-05;tablet;BSDermicool.NU1559Branded.160;1;1;1;3;216;0:03:36
+GoodRx;2021-05;tablet;BSDermicoolQuetiapine.NU1559Branded.160;1;1;1;1;0;0:00:00
+GoodRx;2021-05;tablet;BSDermicoolQuetiapine.NU1559Branded.728;2;2;2;2;0;0:00:00
+Healthline;2021-05;tablet;HealthlineContextualTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.300;1;1;1;1;0;0:00:00
+Health Union;2021-05;tablet;ConditionCenter.NU1559Branded.160;2;2;1;2;0;0:00:00
+Health Union;2021-05;tablet;ConditionCenter.NU1559Branded.300;9;9;8;12;1552;0:25:52
+Health Union;2021-05;tablet;ConditionCenter.NU1559Branded.728;2;2;2;2;0;0:00:00
+Health Union;2021-05;tablet;ConditionCenter.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Health Union;2021-05;tablet;ConditionCenter.NU1623Unbranded50.300;7;7;5;7;1163;0:19:23
+Health Union;2021-05;tablet;ConditionCenter.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Health Union;2021-05;tablet;ConditionCenter.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Health Union;2021-05;tablet;ConditionCenter.NU1624UnbrandedSymp.300;9;9;9;10;573;0:09:33
+Health Union;2021-05;tablet;ConditionCenter.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Health Union;2021-05;tablet;HealthUnionConditionCenter.NU1623Unbranded50.160;1;1;0;1;0;0:00:00
+Media IQ;2021-05;tablet;SDPCrossixSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-05;tablet;SDPCrossixSegment.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Media IQ;2021-05;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Media IQ;2021-05;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.320;11;11;11;11;0;0:00:00
+Media IQ;2021-05;tablet;SDPSwoopSegment.NU1559Branded.728;13;12;12;13;0;0:00:00
+Media IQ;2021-05;tablet;SDPSwoopSegment.NU1623Unbranded50.728;5;5;5;5;0;0:00:00
+Media IQ;2021-05;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.320;4;4;4;4;0;0:00:00
+Media IQ;2021-05;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.728;4;4;4;5;47;0:00:47
+Medicx;2021-05;tablet;SDPCustomCaregiver.NU1559Branded.300;2;2;2;2;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomCaregiver.NU1559Branded.728;2;2;2;3;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomCaregiver.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomCaregiver.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomPatient.NU1559Branded.160;3;2;2;3;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomPatient.NU1559Branded.728;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomPatient.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomPatient.NU1623Unbranded50.728;1;1;1;2;5;0:00:05
+Medicx;2021-05;tablet;SDPCustomPatient.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomPatient.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Medicx;2021-05;tablet;SDPCustomPatient.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-05;tablet;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;3;2;1;3;0;0:00:00
+Media IQ;2021-05;tablet;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.728;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-05;tablet;ROS.NU1559Branded.300;8;7;4;15;1173;0:19:33
+ParkinsonsNewsToday;2021-05;tablet;ROS.NU1623Unbranded50.300;5;4;3;16;2299;0:38:19
+ParkinsonsNewsToday;2021-05;tablet;ROS.NU1624UnbrandedSymp.300;10;9;8;12;24;0:00:24
+PulsePoint;2021-05;tablet;PulsePointConditionPopulation.Dermicool_SDP_DTP_Unbranded_Symptom.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-05;tablet;SDPConditionCenter.NU1559Branded.300;9;9;8;10;24;0:00:24
+Remedy Health;2021-05;tablet;SDPConditionCenter.NU1559Branded.728;4;4;4;4;0;0:00:00
+Remedy Health;2021-05;tablet;SDPConditionCenter.NU1623Unbranded50.300;4;4;4;6;391;0:06:31
+Remedy Health;2021-05;tablet;SDPConditionCenter.NU1623Unbranded50.728;1;1;1;2;1151;0:19:11
+Remedy Health;2021-05;tablet;SDPConditionCenter.NU1624UnbrandedSymp.300;1;1;0;1;0;0:00:00
+Remedy Health;2021-05;tablet;SDPConditionCenter.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Remedy Health;2021-05;tablet;SDSDisplayMedia.NU1559Branded.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-05;tablet;SDSDisplayMedia.NU1559Branded.728;1;1;1;1;0;0:00:00
+Sharecare;2021-05;tablet;SDPMR.NU1559Branded.728;5;4;4;5;0;0:00:00
+Sharecare;2021-05;tablet;SDPMR.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Sharecare;2021-05;tablet;SDPMR.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Sharecare;2021-05;tablet;SDPMR.NU1623Unbranded50.728;10;9;9;10;0;0:00:00
+Sharecare;2021-05;tablet;SDPMR.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Sharecare;2021-05;tablet;SDPMR.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Sharecare;2021-05;tablet;SDPPerformanceDisplay.NU1559Branded.1;11;10;10;13;742;0:12:22
+Sharecare;2021-05;tablet;SDPPerformanceDisplay.NU1559Branded.300;2;1;1;3;19;0:00:19
+Swoop;2021-05;tablet;SDPCustom.NU1559Branded.300;5;5;5;5;0;0:00:00
+Swoop;2021-05;tablet;SDPCustom.NU1559Branded.728;85;57;55;118;5294;1:28:14
+Swoop;2021-05;tablet;SDPCustom.NU1623Unbranded50.300;7;6;6;7;0;0:00:00
+Swoop;2021-05;tablet;SDPCustom.NU1623Unbranded50.728;48;42;40;50;2930;0:48:50
+Swoop;2021-05;tablet;SDPCustom.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Swoop;2021-05;tablet;SDPCustom.NU1624UnbrandedSymp.320;15;11;10;16;4;0:00:04
+Swoop;2021-05;tablet;SDPCustom.NU1624UnbrandedSymp.728;29;25;25;30;68;0:01:08
+Swoop;2021-05;tablet;SwoopSDPCustom.NU1559Branded.728;2;1;0;2;0;0:00:00
+Swoop;2021-05;tablet;SwoopSDPCustom.NU1623Unbranded50.728;1;1;0;1;0;0:00:00
+WebMD;2021-05;tablet;AudienceSDOnly.NU1559Branded.728;2;2;2;2;0;0:00:00
+WebMD;2021-05;tablet;AudienceSDOnly.NU1623Unbranded50.300;3;3;3;3;0;0:00:00
+WebMD;2021-05;tablet;AudienceSDOnly.NU1623Unbranded50.728;4;4;4;4;0;0:00:00
+WebMD;2021-05;tablet;AudienceSDOnly.NU1624UnbrandedSymp.300;7;7;7;9;202;0:03:22
+WebMD;2021-05;tablet;AudienceSDOnly.NU1624UnbrandedSymp.728;9;9;9;13;818;0:13:38
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1559Branded.300;15;13;12;18;955;0:15:55
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1559Branded.728;2;2;2;2;0;0:00:00
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;6;4;4;6;373;0:06:13
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;2;2;1;5;157;0:02:37
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;9;9;9;9;265;0:04:25
+WebMD;2021-05;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;4;3;3;5;9;0:00:09
+WebMD;2021-05;tablet;WebMDRotationalBannerSDConditionCenter.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPCrossix.NU1559Branded.160;3;3;3;4;0;0:00:00
+Zeta;2021-05;tablet;SDPCrossix.NU1559Branded.300;5;3;3;5;0;0:00:00
+Zeta;2021-05;tablet;SDPCrossix.NU1559Branded.728;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPCrossix.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPCrossix.NU1624UnbrandedSymp.320;13;13;13;14;39;0:00:39
+Zeta;2021-05;tablet;SDPCrossix.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoop.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoopAV.NU1559Branded.728;1;1;1;1;0;0:00:00
+Zeta;2021-05;tablet;SDPSwoopAV.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Aptus Health;2021-06;desktop;AptusDermicoolDistributionDTP.NU1826.300x250;5;1;0;5;0;0:00:00
+Acuity;2021-06;mobile;AcuityPropensityTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;2;1;1;2;0;0:00:00
+Aptus Health;2021-06;desktop;AptusDermicoolLTCDTP.NU1545.320x50;1;1;0;2;202;0:03:22
+Aptus Health;2021-06;desktop;DistributionDTC.NU1546.1;4;4;4;6;31;0:00:31
+Aptus Health;2021-06;desktop;DistributionDTC.NU1623Unbranded50.300;10;10;9;10;0;0:00:00
+Aptus Health;2021-06;desktop;DistributionDTC.NU1624UnbrandedSymp.300;19;17;17;19;3;0:00:03
+Aptus Health;2021-06;desktop;DistributionDTC.NU1624UnbrandedSymp.320;36;36;36;37;247;0:04:07
+Aptus Health;2021-06;desktop;DistributionDTC.NU1715.1;9;9;9;9;0;0:00:00
+Aptus Health;2021-06;mobile;AptusDermicoolDistributionDTP.NU1825.320x50;4;3;1;7;30;0:00:30
+Aptus Health;2021-06;mobile;AptusDermicoolDistributionDTP.NU1826.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-06;mobile;AptusDermicoolLTCDTP.NU1545.320x50;6;2;0;6;0;0:00:00
+Aptus Health;2021-06;mobile;AptusDermicoolLTCDTP.NU1570.320x50;1;1;0;1;0;0:00:00
+Aptus Health;2021-06;mobile;AptusDermicoolLTCHCP.NU1831.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-06;mobile;AptusDermicoolRetailDTP.NU1712.320x50;3;3;3;3;0;0:00:00
+Aptus Health;2021-06;mobile;AptusDermicoolRetailDTP.NU1713.300x250;1;1;0;2;12;0:00:12
+Aptus Health;2021-06;mobile;AptusDermicoolRetailDTP.NU1714.300x250;20;6;3;34;1148;0:19:08
+Aptus Health;2021-06;mobile;DistributionDTC.NU1546.1;886;689;687;1018;22267;6:11:07
+Aptus Health;2021-06;mobile;DistributionDTC.NU1570.1;5;2;1;1;1;0:00:01
+Aptus Health;2021-06;mobile;DistributionDTC.NU1623Unbranded50.300;424;340;329;472;10237;2:50:37
+Aptus Health;2021-06;mobile;DistributionDTC.NU1624UnbrandedSymp.300;319;278;264;352;8090;2:14:50
+Aptus Health;2021-06;mobile;DistributionDTC.NU1624UnbrandedSymp.320;1756;1449;1423;1992;33376;9:16:16
+Aptus Health;2021-06;mobile;DistributionDTC.NU1715.1;1437;1247;1241;1629;37142;10:19:02
+Aptus Health;2021-06;tablet;DistributionDTC.NU1546.1;10;7;7;13;173;0:02:53
+Aptus Health;2021-06;tablet;DistributionDTC.NU1623Unbranded50.300;4;4;4;5;8;0:00:08
+Aptus Health;2021-06;tablet;DistributionDTC.NU1624UnbrandedSymp.300;9;7;6;10;120;0:02:00
+Aptus Health;2021-06;tablet;DistributionDTC.NU1624UnbrandedSymp.320;20;20;20;25;64;0:01:04
+Aptus Health;2021-06;tablet;DistributionDTC.NU1715.1;8;5;5;10;78;0:01:18
+Facebook;2021-06;cross device;FBNU1770.FBNU1770.1;836;587;568;670;21037;5:50:37
+Facebook;2021-06;cross device;FBNU1795.FBNU1795.1;650;631;607;713;8303;2:18:23
+Facebook;2021-06;cross device;FBNU1796.FBNU1796.1;58;56;52;60;460;0:07:40
+GoodRx;2021-06;desktop;BSDermicool.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-06;desktop;BSDermicoolQuetiapine.NU1559Branded.160;2;1;1;2;0;0:00:00
+GoodRx;2021-06;desktop;BSDermicoolQuetiapine.NU1559Branded.728;5;5;5;8;1;0:00:01
+GoodRx;2021-06;mobile;BSDermicoolParkinsonDisease.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-06;tablet;BSDermicool.NU1559Branded.728;1;1;1;5;140;0:02:20
+GoodRx;2021-06;tablet;BSDermicoolQuetiapine.NU1559Branded.728;1;1;1;1;0;0:00:00
+Health Union;2021-06;desktop;ConditionCenter.NU1559Branded.160;2;2;2;2;0;0:00:00
+Health Union;2021-06;desktop;ConditionCenter.NU1559Branded.300;5;5;4;5;747;0:12:27
+Health Union;2021-06;desktop;ConditionCenter.NU1559Branded.728;4;4;3;7;987;0:16:27
+Health Union;2021-06;desktop;ConditionCenter.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Health Union;2021-06;desktop;SDDisplay.NU1559Branded.160;2;2;2;2;0;0:00:00
+Health Union;2021-06;desktop;SDDisplay.NU1559Branded.300;6;6;5;7;87;0:01:27
+Health Union;2021-06;desktop;SDDisplay.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Health Union;2021-06;desktop;SDDisplay.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Health Union;2021-06;desktop;SDDisplay.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Health Union;2021-06;desktop;SDDisplay.NU1624UnbrandedSymp.300;3;3;3;4;65;0:01:05
+Health Union;2021-06;desktop;SDDisplay.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Health Union;2021-06;desktop;SDDisplayAV.NU1559Branded.300;3;3;3;4;11;0:00:11
+Health Union;2021-06;mobile;ConditionCenter.NU1559Branded.300;22;21;19;29;1232;0:20:32
+Health Union;2021-06;mobile;ConditionCenter.NU1623Unbranded50.300;27;23;20;29;3449;0:57:29
+Health Union;2021-06;mobile;ConditionCenter.NU1624UnbrandedSymp.300;15;15;13;16;985;0:16:25
+Health Union;2021-06;mobile;SDDisplay.NU1559Branded.300;27;27;25;31;390;0:06:30
+Health Union;2021-06;mobile;SDDisplay.NU1623Unbranded50.300;7;7;6;12;747;0:12:27
+Health Union;2021-06;mobile;SDDisplay.NU1624UnbrandedSymp.300;8;8;6;9;2;0:00:02
+Health Union;2021-06;mobile;SDDisplay.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Health Union;2021-06;mobile;SDDisplayAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Health Union;2021-06;mobile;SDDisplayAV.NU1623Unbranded50.300;2;1;1;2;0;0:00:00
+Health Union;2021-06;mobile;SDDisplayAV.NU1624UnbrandedSymp.300;5;5;5;5;0;0:00:00
+Health Union;2021-06;mobile;SDDisplayAV.NU1624UnbrandedSymp.320;1;1;1;2;339;0:05:39
+Health Union;2021-06;tablet;ConditionCenter.NU1559Branded.160;1;1;1;1;0;0:00:00
+Health Union;2021-06;tablet;ConditionCenter.NU1559Branded.300;3;3;3;3;0;0:00:00
+Health Union;2021-06;tablet;ConditionCenter.NU1623Unbranded50.728;2;2;2;2;371;0:06:11
+Health Union;2021-06;tablet;ConditionCenter.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Health Union;2021-06;tablet;ConditionCenter.NU1624UnbrandedSymp.728;1;1;1;1;280;0:04:40
+Health Union;2021-06;tablet;SDDisplay.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Health Union;2021-06;tablet;SDDisplay.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Health Union;2021-06;tablet;SDDisplay.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Health Union;2021-06;tablet;SDDisplay.NU1624UnbrandedSymp.300;2;2;2;2;59;0:00:59
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1559Branded.160;3;3;3;36;311;0:05:11
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1559Branded.300;10;10;10;90;787;0:13:07
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1559Branded.728;3;3;3;45;269;0:04:29
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.160;4;4;4;4;0;0:00:00
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.300;5;5;5;5;0;0:00:00
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.320;10;10;10;10;0;0:00:00
+Media IQ;2021-06;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.728;6;6;6;6;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1559Branded.160;9;9;9;92;694;0:11:34
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1559Branded.300;19;19;19;170;1567;0:26:07
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1559Branded.728;20;17;17;76;367;0:06:07
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1623Unbranded50.728;9;9;9;9;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.320;17;17;17;17;0;0:00:00
+Media IQ;2021-06;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.728;13;11;11;13;0;0:00:00
+Media IQ;2021-06;mobile;SDPCrossixSegment.NU1559Branded.300;17;15;15;18;0;0:00:00
+Media IQ;2021-06;mobile;SDPCrossixSegment.NU1623Unbranded50.300;9;9;9;10;14;0:00:14
+Media IQ;2021-06;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.300;14;10;10;15;53;0:00:53
+Media IQ;2021-06;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.320;360;305;303;399;10041;2:47:21
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1559Branded.300;17;17;17;18;0;0:00:00
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1559Branded.728;5;4;4;5;0;0:00:00
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1623Unbranded50.300;18;18;18;18;0;0:00:00
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1623Unbranded50.728;3;2;2;4;1;0:00:01
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.300;9;9;9;9;0;0:00:00
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.320;200;184;178;219;3501;0:58:21
+Media IQ;2021-06;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Media IQ;2021-06;tablet;SDPCrossixSegment.NU1559Branded.300;2;2;2;2;0;0:00:00
+Media IQ;2021-06;tablet;SDPCrossixSegment.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Media IQ;2021-06;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Media IQ;2021-06;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.320;15;14;14;20;84;0:01:24
+Media IQ;2021-06;tablet;SDPSwoopSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-06;tablet;SDPSwoopSegment.NU1559Branded.300;3;3;3;3;0;0:00:00
+Media IQ;2021-06;tablet;SDPSwoopSegment.NU1559Branded.728;16;13;13;17;5;0:00:05
+Media IQ;2021-06;tablet;SDPSwoopSegment.NU1623Unbranded50.728;6;5;5;6;0;0:00:00
+Media IQ;2021-06;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.320;3;3;3;4;12;0:00:12
+Media IQ;2021-06;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.728;11;9;9;16;113;0:01:53
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1559Branded.160;30;29;29;206;1535;0:25:35
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1559Branded.300;38;38;38;312;2306;0:38:26
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1559Branded.728;40;40;40;387;2102;0:35:02
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1623Unbranded50.160;5;5;5;6;27;0:00:27
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1623Unbranded50.300;11;11;11;12;27;0:00:27
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1623Unbranded50.728;9;9;9;10;38;0:00:38
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.160;15;15;15;16;26;0:00:26
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.300;12;12;12;12;0;0:00:00
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.320;17;17;17;17;0;0:00:00
+Medicx;2021-06;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.728;9;9;9;11;65;0:01:05
+Medicx;2021-06;desktop;SDPCustomPatient.NU1559Branded.160;25;25;25;191;1408;0:23:28
+Medicx;2021-06;desktop;SDPCustomPatient.NU1559Branded.300;32;32;32;331;2591;0:43:11
+Medicx;2021-06;desktop;SDPCustomPatient.NU1559Branded.728;23;23;23;293;1522;0:25:22
+Medicx;2021-06;desktop;SDPCustomPatient.NU1623Unbranded50.160;8;8;8;10;76;0:01:16
+Medicx;2021-06;desktop;SDPCustomPatient.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Medicx;2021-06;desktop;SDPCustomPatient.NU1623Unbranded50.728;6;6;6;7;27;0:00:27
+Medicx;2021-06;desktop;SDPCustomPatient.NU1624UnbrandedSymp.160;7;7;6;9;31;0:00:31
+Medicx;2021-06;desktop;SDPCustomPatient.NU1624UnbrandedSymp.300;9;9;9;11;65;0:01:05
+Medicx;2021-06;desktop;SDPCustomPatient.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Medicx;2021-06;desktop;SDPCustomPatient.NU1624UnbrandedSymp.728;7;7;7;9;42;0:00:42
+Medicx;2021-06;mobile;MedicxSDPCustomCaregiver.NU1559Branded.728;1;1;1;1;0;0:00:00
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1559Branded.300;52;49;49;57;2171;0:36:11
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1559Branded.728;17;17;17;17;0;0:00:00
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1623Unbranded50.300;12;11;11;14;97;0:01:37
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1623Unbranded50.728;15;11;10;17;27;0:00:27
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.300;11;11;11;12;171;0:02:51
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.320;130;126;125;134;129;0:02:09
+Medicx;2021-06;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.728;8;8;8;9;1;0:00:01
+Medicx;2021-06;mobile;SDPCustomPatient.NU1559Branded.160;4;4;4;4;0;0:00:00
+Medicx;2021-06;mobile;SDPCustomPatient.NU1559Branded.300;19;19;19;24;25;0:00:25
+Medicx;2021-06;mobile;SDPCustomPatient.NU1559Branded.728;2;2;2;2;0;0:00:00
+Medicx;2021-06;mobile;SDPCustomPatient.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Medicx;2021-06;mobile;SDPCustomPatient.NU1623Unbranded50.728;4;4;4;4;0;0:00:00
+Medicx;2021-06;mobile;SDPCustomPatient.NU1624UnbrandedSymp.300;8;8;8;8;25;0:00:25
+Medicx;2021-06;mobile;SDPCustomPatient.NU1624UnbrandedSymp.320;55;52;52;58;10;0:00:10
+Medicx;2021-06;mobile;SDPCustomPatient.NU1624UnbrandedSymp.728;2;2;2;3;381;0:06:21
+Medicx;2021-06;tablet;SDPCustomCaregiver.NU1559Branded.300;3;3;3;3;0;0:00:00
+Medicx;2021-06;tablet;SDPCustomCaregiver.NU1559Branded.728;3;3;3;5;23;0:00:23
+Medicx;2021-06;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Medicx;2021-06;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Medicx;2021-06;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.728;2;2;2;3;0;0:00:00
+Medicx;2021-06;tablet;SDPCustomPatient.NU1559Branded.728;1;1;1;2;0;0:00:00
+Medicx;2021-06;tablet;SDPCustomPatient.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Medicx;2021-06;tablet;SDPCustomPatient.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Media IQ;2021-06;mobile;MiQCrossixTargeting.SD_1623_v3_50.728;3;2;0;3;0;0:00:00
+Media IQ;2021-06;mobile;MiQCrossixTargeting.SD_1624_v3_Symptom.728;1;1;0;1;0;0:00:00
+Media IQ;2021-06;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;2;2;2;2;0;0:00:00
+Media IQ;2021-06;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;3;3;3;3;0;0:00:00
+ParkinsonsNewsToday;2021-06;desktop;PNT_ROS_Display.SD_1624_v3_Symptom.300;2;1;1;4;434;0:07:14
+ParkinsonsNewsToday;2021-06;desktop;ROS.NU1559Branded.300;9;8;8;11;154;0:02:34
+ParkinsonsNewsToday;2021-06;desktop;ROS.NU1559Branded.728;12;12;12;12;26;0:00:26
+ParkinsonsNewsToday;2021-06;desktop;ROS.NU1623Unbranded50.300;5;5;5;8;348;0:05:48
+ParkinsonsNewsToday;2021-06;desktop;ROS.NU1623Unbranded50.728;10;10;9;13;799;0:13:19
+ParkinsonsNewsToday;2021-06;desktop;ROS.NU1624UnbrandedSymp.300;4;4;3;4;0;0:00:00
+ParkinsonsNewsToday;2021-06;desktop;ROS.NU1624UnbrandedSymp.728;6;6;6;6;50;0:00:50
+ParkinsonsNewsToday;2021-06;mobile;ROS.N;1;1;1;2;35;0:00:35
+ParkinsonsNewsToday;2021-06;mobile;ROS.NU1559Branded.300;33;33;32;38;1654;0:27:34
+ParkinsonsNewsToday;2021-06;mobile;ROS.NU1623Unbranded50.300;28;22;21;44;1416;0:23:36
+ParkinsonsNewsToday;2021-06;mobile;ROS.NU1624UnbrandedSymp.300;15;14;13;18;1209;0:20:09
+ParkinsonsNewsToday;2021-06;tablet;ROS.NU1559Branded.300;4;4;4;4;0;0:00:00
+ParkinsonsNewsToday;2021-06;tablet;ROS.NU1623Unbranded50.300;1;1;1;3;6;0:00:06
+ParkinsonsNewsToday;2021-06;tablet;ROS.NU1624UnbrandedSymp.300;6;6;5;8;453;0:07:33
+PulsePoint;2021-06;mobile;PulsePointConditionPopulation.SD_1624_v3_Symptom.300;1;1;1;1;0;0:00:00
+PulsePoint;2021-06;mobile;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;0;1;0;0:00:00
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1559Branded.300;7;7;7;8;415;0:06:55
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1559Branded.728;6;6;4;14;2406;0:40:06
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1623Unbranded50.300;8;7;6;8;0;0:00:00
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1623Unbranded50.728;1;1;1;1;595;0:09:55
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1624UnbrandedSymp.300;6;6;6;7;280;0:04:40
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Remedy Health;2021-06;desktop;SDPConditionCenter.NU1624UnbrandedSymp.728;5;4;3;6;1014;0:16:54
+Remedy Health;2021-06;desktop;SDSDisplayMedia.NU1559Branded.300;7;7;7;55;1816;0:30:16
+Remedy Health;2021-06;desktop;SDSDisplayMedia.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-06;desktop;SDSDisplayMedia.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Remedy Health;2021-06;desktop;SDSDisplayMedia.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-06;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.300;4;2;1;4;0;0:00:00
+Remedy Health;2021-06;mobile;SDPConditionCenter.NU1559Branded.300;20;20;18;23;1528;0:25:28
+Remedy Health;2021-06;mobile;SDPConditionCenter.NU1623Unbranded50.300;4;4;4;5;61;0:01:01
+Remedy Health;2021-06;mobile;SDPConditionCenter.NU1624UnbrandedSymp.300;9;9;9;9;0;0:00:00
+Remedy Health;2021-06;mobile;SDSDisplayMedia.NU1559Branded.300;13;12;12;14;406;0:06:46
+Remedy Health;2021-06;mobile;SDSDisplayMedia.NU1559Branded.728;3;3;3;3;0;0:00:00
+Remedy Health;2021-06;mobile;SDSDisplayMedia.NU1623Unbranded50.300;5;5;5;12;1173;0:19:33
+Remedy Health;2021-06;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.300;11;11;11;14;284;0:04:44
+Remedy Health;2021-06;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.320;26;25;25;27;191;0:03:11
+Remedy Health;2021-06;tablet;SDPConditionCenter.NU1559Branded.300;10;8;6;12;253;0:04:13
+Remedy Health;2021-06;tablet;SDPConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-06;tablet;SDPConditionCenter.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-06;tablet;SDPConditionCenter.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Remedy Health;2021-06;tablet;SDPConditionCenter.NU1624UnbrandedSymp.300;4;4;3;4;0;0:00:00
+Remedy Health;2021-06;tablet;SDSDisplayMedia.NU1559Branded.300;4;4;4;4;0;0:00:00
+Remedy Health;2021-06;tablet;SDSDisplayMedia.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-06;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Sharecare;2021-06;desktop;SDPMR.NU1559Branded.160;4;4;4;15;96;0:01:36
+Sharecare;2021-06;desktop;SDPMR.NU1559Branded.300;9;9;9;79;597;0:09:57
+Sharecare;2021-06;desktop;SDPMR.NU1559Branded.728;38;36;35;81;352;0:05:52
+Sharecare;2021-06;desktop;SDPMR.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Sharecare;2021-06;desktop;SDPMR.NU1623Unbranded50.728;26;25;25;26;4;0:00:04
+Sharecare;2021-06;desktop;SDPMR.NU1624UnbrandedSymp.160;3;3;3;4;252;0:04:12
+Sharecare;2021-06;desktop;SDPMR.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Sharecare;2021-06;desktop;SDPMR.NU1624UnbrandedSymp.728;19;19;19;19;0;0:00:00
+Sharecare;2021-06;desktop;SDPPerformanceDisplay.NU1559Branded.1;41;37;36;51;2590;0:43:10
+Sharecare;2021-06;desktop;SDPPerformanceDisplay.NU1559Branded.300;2;2;2;2;178;0:02:58
+Sharecare;2021-06;mobile;SDPMR.NU1559Branded.160;2;2;2;2;0;0:00:00
+Sharecare;2021-06;mobile;SDPMR.NU1559Branded.300;16;16;16;20;27;0:00:27
+Sharecare;2021-06;mobile;SDPMR.NU1559Branded.728;9;9;9;10;0;0:00:00
+Sharecare;2021-06;mobile;SDPMR.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Sharecare;2021-06;mobile;SDPMR.NU1623Unbranded50.300;8;8;8;8;300;0:05:00
+Sharecare;2021-06;mobile;SDPMR.NU1623Unbranded50.728;8;8;8;8;0;0:00:00
+Sharecare;2021-06;mobile;SDPMR.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Sharecare;2021-06;mobile;SDPMR.NU1624UnbrandedSymp.300;6;6;6;7;23;0:00:23
+Sharecare;2021-06;mobile;SDPMR.NU1624UnbrandedSymp.728;8;7;7;8;0;0:00:00
+Sharecare;2021-06;mobile;SDPPerformanceDisplay.NU1559Branded.1;355;333;331;476;27835;7:43:55
+Sharecare;2021-06;mobile;SDPPerformanceDisplay.NU1559Branded.300;23;21;20;37;1449;0:24:09
+Sharecare;2021-06;tablet;SDPMR.NU1559Branded.160;3;3;3;4;212;0:03:32
+Sharecare;2021-06;tablet;SDPMR.NU1559Branded.300;1;1;1;1;0;0:00:00
+Sharecare;2021-06;tablet;SDPMR.NU1559Branded.728;54;41;41;55;1;0:00:01
+Sharecare;2021-06;tablet;SDPMR.NU1623Unbranded50.300;4;2;2;5;0;0:00:00
+Sharecare;2021-06;tablet;SDPMR.NU1623Unbranded50.728;14;10;9;20;2116;0:35:16
+Sharecare;2021-06;tablet;SDPMR.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Sharecare;2021-06;tablet;SDPMR.NU1624UnbrandedSymp.728;14;11;11;14;0;0:00:00
+Sharecare;2021-06;tablet;SDPPerformanceDisplay.NU1559Branded.1;25;24;24;30;1727;0:28:47
+Swoop;2021-06;desktop;SDPCustom.NU1559Branded.160;15;15;15;168;1366;0:22:46
+Swoop;2021-06;desktop;SDPCustom.NU1559Branded.300;40;40;40;306;2451;0:40:51
+Swoop;2021-06;desktop;SDPCustom.NU1559Branded.728;79;70;70;292;1305;0:21:45
+Swoop;2021-06;desktop;SDPCustom.NU1623Unbranded50.160;2;2;2;4;9;0:00:09
+Swoop;2021-06;desktop;SDPCustom.NU1623Unbranded50.300;13;13;13;16;17;0:00:17
+Swoop;2021-06;desktop;SDPCustom.NU1623Unbranded50.728;62;49;49;69;1999;0:33:19
+Swoop;2021-06;desktop;SDPCustom.NU1624UnbrandedSymp.160;4;4;4;5;4;0:00:04
+Swoop;2021-06;desktop;SDPCustom.NU1624UnbrandedSymp.300;12;12;12;14;8;0:00:08
+Swoop;2021-06;desktop;SDPCustom.NU1624UnbrandedSymp.320;13;13;13;13;0;0:00:00
+Swoop;2021-06;desktop;SDPCustom.NU1624UnbrandedSymp.728;36;33;33;37;2;0:00:02
+Swoop;2021-06;mobile;SDPCustom.NU1559Branded.300;114;90;89;123;1811;0:30:11
+Swoop;2021-06;mobile;SDPCustom.NU1559Branded.728;15;13;13;16;330;0:05:30
+Swoop;2021-06;mobile;SDPCustom.NU1623Unbranded50.300;75;48;46;87;6;0:00:06
+Swoop;2021-06;mobile;SDPCustom.NU1623Unbranded50.728;49;40;38;59;3204;0:53:24
+Swoop;2021-06;mobile;SDPCustom.NU1624UnbrandedSymp.300;49;45;45;57;700;0:11:40
+Swoop;2021-06;mobile;SDPCustom.NU1624UnbrandedSymp.320;97;79;76;123;2590;0:43:10
+Swoop;2021-06;mobile;SDPCustom.NU1624UnbrandedSymp.728;68;53;52;76;3076;0:51:16
+Swoop;2021-06;tablet;SDPCustom.NU1559Branded.160;1;1;1;1;0;0:00:00
+Swoop;2021-06;tablet;SDPCustom.NU1559Branded.300;4;4;4;4;0;0:00:00
+Swoop;2021-06;tablet;SDPCustom.NU1559Branded.728;56;45;45;58;333;0:05:33
+Swoop;2021-06;tablet;SDPCustom.NU1623Unbranded50.300;4;2;2;4;0;0:00:00
+Swoop;2021-06;tablet;SDPCustom.NU1623Unbranded50.728;34;27;27;36;86;0:01:26
+Swoop;2021-06;tablet;SDPCustom.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Swoop;2021-06;tablet;SDPCustom.NU1624UnbrandedSymp.320;10;6;5;10;0;0:00:00
+Swoop;2021-06;tablet;SDPCustom.NU1624UnbrandedSymp.728;23;13;13;23;0;0:00:00
+WebMD;2021-06;desktop;AudienceSDOnly.NU1559Branded.160;7;7;7;7;0;0:00:00
+WebMD;2021-06;desktop;AudienceSDOnly.NU1559Branded.300;12;11;10;13;16;0:00:16
+WebMD;2021-06;desktop;AudienceSDOnly.NU1559Branded.728;12;12;12;14;54;0:00:54
+WebMD;2021-06;desktop;AudienceSDOnly.NU1623Unbranded50.160;2;2;1;2;0;0:00:00
+WebMD;2021-06;desktop;AudienceSDOnly.NU1623Unbranded50.300;13;13;13;15;1161;0:19:21
+WebMD;2021-06;desktop;AudienceSDOnly.NU1623Unbranded50.728;7;7;7;9;435;0:07:15
+WebMD;2021-06;desktop;AudienceSDOnly.NU1624UnbrandedSymp.160;5;5;5;6;509;0:08:29
+WebMD;2021-06;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;7;6;5;9;887;0:14:47
+WebMD;2021-06;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;13;13;13;13;0;0:00:00
+WebMD;2021-06;desktop;NUMonographAV.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1559Branded.160;18;18;18;20;150;0:02:30
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1559Branded.300;19;19;19;22;189;0:03:09
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1559Branded.728;8;8;7;9;31;0:00:31
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.160;9;8;7;10;1084;0:18:04
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;7;7;7;8;80;0:01:20
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;11;11;10;14;1310;0:21:50
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;9;8;8;14;411;0:06:51
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+WebMD;2021-06;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;9;9;8;9;0;0:00:00
+WebMD;2021-06;desktop;WebMDNUMonographWebMDAV.NU1623Unbranded50.300;1;1;0;1;0;0:00:00
+WebMD;2021-06;desktop;WebMDRotationalBannerSDConditionCenter.NU1623Unbranded50.300;1;1;0;1;0;0:00:00
+WebMD;2021-06;mobile;AudienceSDOnly.NU1559Branded.300;78;75;72;121;7403;2:03:23
+WebMD;2021-06;mobile;AudienceSDOnly.NU1623Unbranded50.300;31;30;29;38;2911;0:48:31
+WebMD;2021-06;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;58;51;48;75;3811;1:03:31
+WebMD;2021-06;mobile;NUMonographAV.NU1559Branded.300;1;1;0;1;0;0:00:00
+WebMD;2021-06;mobile;RotationalBannerSDConditionCenter.NU1559Branded.300;62;56;55;74;3046;0:50:46
+WebMD;2021-06;mobile;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;37;34;32;39;173;0:02:53
+WebMD;2021-06;mobile;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+WebMD;2021-06;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;37;36;31;42;764;0:12:44
+WebMD;2021-06;tablet;AudienceSDOnly.NU1559Branded.300;1;1;1;1;0;0:00:00
+WebMD;2021-06;tablet;AudienceSDOnly.NU1559Branded.728;4;4;3;4;0;0:00:00
+WebMD;2021-06;tablet;AudienceSDOnly.NU1623Unbranded50.300;3;3;3;3;0;0:00:00
+WebMD;2021-06;tablet;AudienceSDOnly.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+WebMD;2021-06;tablet;AudienceSDOnly.NU1624UnbrandedSymp.728;2;2;1;3;39;0:00:39
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1559Branded.160;1;1;1;1;0;0:00:00
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1559Branded.300;12;11;10;13;0;0:00:00
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1559Branded.728;6;6;6;8;406;0:06:46
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;7;4;4;6;0;0:00:00
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;8;8;7;8;0;0:00:00
+WebMD;2021-06;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;3;3;3;5;2436;0:40:36
+Zeta;2021-06;desktop;SDPCrossix.NU1559Branded.160;30;30;30;241;2090;0:34:50
+Zeta;2021-06;desktop;SDPCrossix.NU1559Branded.300;48;48;47;366;2650;0:44:10
+Zeta;2021-06;desktop;SDPCrossix.NU1559Branded.728;41;41;41;397;2120;0:35:20
+Zeta;2021-06;desktop;SDPCrossix.NU1623Unbranded50.160;18;18;18;19;41;0:00:41
+Zeta;2021-06;desktop;SDPCrossix.NU1623Unbranded50.300;17;17;17;19;76;0:01:16
+Zeta;2021-06;desktop;SDPCrossix.NU1623Unbranded50.728;24;23;23;26;70;0:01:10
+Zeta;2021-06;desktop;SDPCrossix.NU1624UnbrandedSymp.160;25;25;25;28;112;0:01:52
+Zeta;2021-06;desktop;SDPCrossix.NU1624UnbrandedSymp.300;20;20;20;21;118;0:01:58
+Zeta;2021-06;desktop;SDPCrossix.NU1624UnbrandedSymp.320;29;29;29;33;110;0:01:50
+Zeta;2021-06;desktop;SDPCrossix.NU1624UnbrandedSymp.728;27;27;27;28;38;0:00:38
+Zeta;2021-06;desktop;SDPSwoop.NU1559Branded.160;27;27;27;174;1292;0:21:32
+Zeta;2021-06;desktop;SDPSwoop.NU1559Branded.300;41;41;41;309;2191;0:36:31
+Zeta;2021-06;desktop;SDPSwoop.NU1559Branded.728;43;42;42;368;1950;0:32:30
+Zeta;2021-06;desktop;SDPSwoop.NU1623Unbranded50.160;21;21;21;22;40;0:00:40
+Zeta;2021-06;desktop;SDPSwoop.NU1623Unbranded50.300;25;25;25;30;20;0:00:20
+Zeta;2021-06;desktop;SDPSwoop.NU1623Unbranded50.728;21;21;21;24;288;0:04:48
+Zeta;2021-06;desktop;SDPSwoop.NU1624UnbrandedSymp.160;18;18;18;22;121;0:02:01
+Zeta;2021-06;desktop;SDPSwoop.NU1624UnbrandedSymp.300;22;22;22;28;9;0:00:09
+Zeta;2021-06;desktop;SDPSwoop.NU1624UnbrandedSymp.320;15;14;14;15;0;0:00:00
+Zeta;2021-06;desktop;SDPSwoop.NU1624UnbrandedSymp.728;18;18;18;21;80;0:01:20
+Zeta;2021-06;desktop;SDPSwoopAV.NU1559Branded.160;6;6;6;63;582;0:09:42
+Zeta;2021-06;desktop;SDPSwoopAV.NU1559Branded.300;42;42;42;303;2246;0:37:26
+Zeta;2021-06;desktop;SDPSwoopAV.NU1559Branded.728;5;5;5;76;399;0:06:39
+Zeta;2021-06;desktop;SDPSwoopAV.NU1623Unbranded50.160;3;3;3;3;0;0:00:00
+Zeta;2021-06;desktop;SDPSwoopAV.NU1623Unbranded50.300;10;10;10;11;43;0:00:43
+Zeta;2021-06;desktop;SDPSwoopAV.NU1623Unbranded50.728;7;7;7;8;37;0:00:37
+Zeta;2021-06;desktop;SDPSwoopAV.NU1624UnbrandedSymp.160;3;3;3;4;40;0:00:40
+Zeta;2021-06;desktop;SDPSwoopAV.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Zeta;2021-06;desktop;SDPSwoopAV.NU1624UnbrandedSymp.320;16;16;16;16;0;0:00:00
+Zeta;2021-06;desktop;SDPSwoopAV.NU1624UnbrandedSymp.728;5;5;5;6;38;0:00:38
+Zeta;2021-06;mobile;SDPCrossix.NU1559Branded.160;3;3;3;3;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1559Branded.300;10;10;10;11;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1559Branded.728;3;3;3;3;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1624UnbrandedSymp.300;3;3;3;4;0;0:00:00
+Zeta;2021-06;mobile;SDPCrossix.NU1624UnbrandedSymp.320;334;313;309;378;3799;1:03:19
+Zeta;2021-06;mobile;SDPCrossix.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1559Branded.160;4;4;4;4;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1559Branded.728;4;4;4;4;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1623Unbranded50.160;4;4;4;4;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1623Unbranded50.300;3;3;3;3;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoop.NU1624UnbrandedSymp.320;249;238;236;278;3096;0:51:36
+Zeta;2021-06;mobile;SDPSwoop.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1559Branded.300;5;5;5;8;126;0:02:06
+Zeta;2021-06;mobile;SDPSwoopAV.NU1559Branded.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1624UnbrandedSymp.320;7;7;7;10;480;0:08:00
+Zeta;2021-06;mobile;SDPSwoopAV.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPCrossix.NU1559Branded.160;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPCrossix.NU1559Branded.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPCrossix.NU1624UnbrandedSymp.320;17;17;17;17;10;0:00:10
+Zeta;2021-06;tablet;SDPSwoop.NU1559Branded.728;4;4;4;4;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoop.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoop.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoop.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoop.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoopAV.NU1559Branded.300;2;2;1;2;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoopAV.NU1559Branded.728;2;2;2;2;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoopAV.NU1624UnbrandedSymp.320;3;3;3;3;0;0:00:00
+Zeta;2021-06;tablet;SDPSwoopAV.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Acuity;2021-07;mobile;AcuityCrossixTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;1;1;1;1;0;0:00:00
+Acuity;2021-07;mobile;AcuityPropensityTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;1;1;1;1;0;0:00:00
+Aptus Health;2021-07;desktop;DistributionDTC.NU1546.1;3;3;3;5;1429;0:23:49
+Aptus Health;2021-07;desktop;DistributionDTC.NU1623Unbranded50.300;12;11;10;12;0;0:00:00
+Aptus Health;2021-07;desktop;DistributionDTC.NU1624UnbrandedSymp.300;12;12;12;12;0;0:00:00
+Aptus Health;2021-07;desktop;DistributionDTC.NU1624UnbrandedSymp.320;48;47;46;49;27;0:00:27
+Aptus Health;2021-07;desktop;DistributionDTC.NU1715.1;50;42;42;56;586;0:09:46
+Aptus Health;2021-07;mobile;AptusDermicoolLTCDTP.NU1545.320x50;6;5;3;6;0;0:00:00
+Aptus Health;2021-07;mobile;AptusDermicoolLTCHCP.NU1831.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-07;mobile;AptusDermicoolRetailDTP.NU1712.320x50;2;2;2;2;0;0:00:00
+Aptus Health;2021-07;mobile;AptusDermicoolRetailDTP.NU1714.300x250;14;4;0;30;2252;0:37:32
+Aptus Health;2021-07;mobile;AptusDermicoolRetailDTP.NU1716.300x250;2;2;2;2;0;0:00:00
+Aptus Health;2021-07;mobile;DistributionDTC.NU1546.1;192;150;147;224;6034;1:40:34
+Aptus Health;2021-07;mobile;DistributionDTC.NU1623Unbranded50.300;348;298;284;373;4037;1:07:17
+Aptus Health;2021-07;mobile;DistributionDTC.NU1624UnbrandedSymp.300;372;328;319;408;5628;1:33:48
+Aptus Health;2021-07;mobile;DistributionDTC.NU1624UnbrandedSymp.320;1803;1503;1460;2114;42468;11:47:48
+Aptus Health;2021-07;mobile;DistributionDTC.NU1715.1;3342;2852;2806;3959;92614;25:43:34
+Aptus Health;2021-07;tablet;DistributionDTC.NU1546.1;3;3;3;5;551;0:09:11
+Aptus Health;2021-07;tablet;DistributionDTC.NU1623Unbranded50.300;8;7;7;11;28;0:00:28
+Aptus Health;2021-07;tablet;DistributionDTC.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Aptus Health;2021-07;tablet;DistributionDTC.NU1624UnbrandedSymp.320;15;15;15;19;19;0:00:19
+Aptus Health;2021-07;tablet;DistributionDTC.NU1715.1;21;20;20;30;28;0:00:28
+Emodo;2021-07;desktop;SDAPP.NU1623Unbranded50.728;2;1;0;4;41;0:00:41
+Facebook;2021-07;desktop;FBNU1770.FBNU1770.1;7;4;3;11;317;0:05:17
+Facebook;2021-07;desktop;FBNU1795.FBNU1795.1;3;1;0;5;55;0:00:55
+Facebook;2021-07;desktop;FBNU1796.FBNU1796.1;2;1;0;4;61;0:01:01
+Facebook;2021-07;mobile;FBNU1770.FBNU1770.1;3817;2268;2219;2677;78007;21:40:07
+Facebook;2021-07;mobile;FBNU1795.FBNU1795.1;396;387;371;417;976;0:16:16
+Facebook;2021-07;mobile;FBNU1796.FBNU1796.1;97;76;67;89;1010;0:16:50
+Facebook;2021-07;tablet;FBNU1770.FBNU1770.1;251;237;229;259;1232;0:20:32
+Facebook;2021-07;tablet;FBNU1795.FBNU1795.1;131;126;121;140;1189;0:19:49
+Facebook;2021-07;tablet;FBNU1796.FBNU1796.1;25;19;17;28;746;0:12:26
+GoodRx;2021-07;desktop;BSDermicool.NU1559Branded.728;1;1;1;3;327;0:05:27
+GoodRx;2021-07;desktop;BSDermicoolQuetiapine.NU1559Branded.160;1;1;1;1;0;0:00:00
+GoodRx;2021-07;desktop;BSDermicoolQuetiapine.NU1559Branded.728;8;8;8;10;5;0:00:05
+GoodRx;2021-07;desktop;BSDermicoolSsias.NU1559Branded.728;1;1;1;1;154;0:02:34
+GoodRx;2021-07;tablet;BSDermicoolParkinsonDisease.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-07;tablet;BSDermicoolQuetiapine.NU1559Branded.160;1;1;1;1;0;0:00:00
+GoodRx;2021-07;tablet;BSDermicoolSsias.NU1559Branded.160;1;1;1;1;0;0:00:00
+Health Union;2021-07;desktop;ConditionCenter.NU1559Branded.160;3;2;2;3;0;0:00:00
+Health Union;2021-07;desktop;ConditionCenter.NU1559Branded.300;9;6;5;10;131;0:02:11
+Health Union;2021-07;desktop;ConditionCenter.NU1559Branded.728;2;2;1;2;0;0:00:00
+Health Union;2021-07;desktop;ConditionCenter.NU1623Unbranded50.160;2;2;2;3;285;0:04:45
+Health Union;2021-07;desktop;ConditionCenter.NU1623Unbranded50.300;4;4;3;5;621;0:10:21
+Health Union;2021-07;desktop;ConditionCenter.NU1623Unbranded50.728;11;10;10;14;5061;1:24:21
+Health Union;2021-07;desktop;ConditionCenter.NU1624UnbrandedSymp.160;3;3;3;3;41;0:00:41
+Health Union;2021-07;desktop;ConditionCenter.NU1624UnbrandedSymp.300;6;6;5;6;469;0:07:49
+Health Union;2021-07;desktop;ConditionCenter.NU1624UnbrandedSymp.728;3;3;3;8;3770;1:02:50
+Health Union;2021-07;desktop;SDDisplay.NU1559Branded.160;2;2;2;6;45;0:00:45
+Health Union;2021-07;desktop;SDDisplay.NU1559Branded.300;1;1;1;2;18;0:00:18
+Health Union;2021-07;desktop;SDDisplayAV.NU1559Branded.300;3;2;1;6;111;0:01:51
+Health Union;2021-07;mobile;ConditionCenter.NU1559Branded.300;39;37;37;53;1388;0:23:08
+Health Union;2021-07;mobile;ConditionCenter.NU1623Unbranded50.300;42;40;36;59;9375;2:36:15
+Health Union;2021-07;mobile;ConditionCenter.NU1624UnbrandedSymp.300;38;36;35;43;2048;0:34:08
+Health Union;2021-07;mobile;ConditionCenter.NU1624UnbrandedSymp.320;3;3;3;5;199;0:03:19
+Health Union;2021-07;mobile;HealthUnionSDDisplay.NU1623Unbranded50.300;1;1;0;1;0;0:00:00
+Health Union;2021-07;mobile;SDDisplay.NU1559Branded.300;11;9;7;10;189;0:03:09
+Health Union;2021-07;mobile;SDDisplay.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Health Union;2021-07;mobile;SDDisplay.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Health Union;2021-07;mobile;SDDisplay.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Health Union;2021-07;mobile;SDDisplayAV.NU1559Branded.300;2;2;2;2;0;0:00:00
+Health Union;2021-07;mobile;SDDisplayAV.NU1623Unbranded50.300;2;2;2;2;270;0:04:30
+Health Union;2021-07;tablet;ConditionCenter.NU1559Branded.160;1;1;0;1;0;0:00:00
+Health Union;2021-07;tablet;ConditionCenter.NU1559Branded.300;5;5;5;6;205;0:03:25
+Health Union;2021-07;tablet;ConditionCenter.NU1559Branded.728;2;2;2;2;50;0:00:50
+Health Union;2021-07;tablet;ConditionCenter.NU1623Unbranded50.300;6;4;4;6;0;0:00:00
+Health Union;2021-07;tablet;ConditionCenter.NU1624UnbrandedSymp.160;3;3;2;3;0;0:00:00
+Health Union;2021-07;tablet;ConditionCenter.NU1624UnbrandedSymp.300;2;2;2;5;443;0:07:23
+Health Union;2021-07;tablet;SDDisplayAV.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1559Branded.160;5;5;5;54;224;0:03:44
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1559Branded.300;8;8;8;118;525;0:08:45
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1559Branded.728;4;4;4;52;243;0:04:03
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1623Unbranded50.300;10;10;10;10;0;0:00:00
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.300;8;8;8;8;0;0:00:00
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.320;15;15;15;17;36;0:00:36
+Media IQ;2021-07;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1559Branded.160;3;3;3;48;252;0:04:12
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1559Branded.300;14;14;14;185;800;0:13:20
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1559Branded.728;8;8;8;97;406;0:06:46
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1623Unbranded50.160;3;3;3;3;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1623Unbranded50.728;7;7;7;7;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.160;7;7;7;7;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.320;14;14;14;14;0;0:00:00
+Media IQ;2021-07;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.728;13;13;13;13;0;0:00:00
+Media IQ;2021-07;mobile;SDPCrossixSegment.NU1559Branded.160;2;2;2;2;0;0:00:00
+Media IQ;2021-07;mobile;SDPCrossixSegment.NU1559Branded.300;10;10;10;11;1;0:00:01
+Media IQ;2021-07;mobile;SDPCrossixSegment.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Media IQ;2021-07;mobile;SDPCrossixSegment.NU1623Unbranded50.300;10;10;10;10;0;0:00:00
+Media IQ;2021-07;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.300;13;13;13;16;5;0:00:05
+Media IQ;2021-07;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.320;257;214;214;304;1475;0:24:35
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1559Branded.300;7;7;7;8;0;0:00:00
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1559Branded.728;2;2;2;2;0;0:00:00
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.300;6;6;6;7;0;0:00:00
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.320;210;175;170;225;7978;2:12:58
+Media IQ;2021-07;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Media IQ;2021-07;tablet;MiQSDPCrossixSegment.NU1624UnbrandedSymp.320;1;1;0;1;0;0:00:00
+Media IQ;2021-07;tablet;SDPCrossixSegment.NU1559Branded.300;3;3;3;3;0;0:00:00
+Media IQ;2021-07;tablet;SDPCrossixSegment.NU1623Unbranded50.300;5;3;3;5;0;0:00:00
+Media IQ;2021-07;tablet;SDPCrossixSegment.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-07;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.320;22;17;17;24;48;0:00:48
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1559Branded.300;3;2;2;3;0;0:00:00
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1559Branded.728;10;6;6;10;0;0:00:00
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Media IQ;2021-07;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1559Branded.160;30;30;30;237;1693;0:28:13
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1559Branded.300;23;23;23;228;1855;0:30:55
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1559Branded.728;37;23;23;263;1280;0:21:20
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1623Unbranded50.160;5;5;5;6;27;0:00:27
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1623Unbranded50.728;11;11;11;13;74;0:01:14
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.160;8;8;8;8;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.300;11;11;11;12;27;0:00:27
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.320;26;26;26;26;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.728;5;5;5;5;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomPatient.NU1559Branded.160;26;26;26;199;1559;0:25:59
+Medicx;2021-07;desktop;SDPCustomPatient.NU1559Branded.300;24;24;24;156;1199;0:19:59
+Medicx;2021-07;desktop;SDPCustomPatient.NU1559Branded.728;15;15;15;215;1183;0:19:43
+Medicx;2021-07;desktop;SDPCustomPatient.NU1623Unbranded50.160;11;11;11;11;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomPatient.NU1623Unbranded50.300;9;9;8;9;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomPatient.NU1623Unbranded50.728;6;6;6;7;38;0:00:38
+Medicx;2021-07;desktop;SDPCustomPatient.NU1624UnbrandedSymp.160;9;9;9;10;27;0:00:27
+Medicx;2021-07;desktop;SDPCustomPatient.NU1624UnbrandedSymp.300;12;12;12;14;53;0:00:53
+Medicx;2021-07;desktop;SDPCustomPatient.NU1624UnbrandedSymp.320;6;6;6;6;0;0:00:00
+Medicx;2021-07;desktop;SDPCustomPatient.NU1624UnbrandedSymp.728;5;5;5;5;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1559Branded.300;12;11;11;12;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1559Branded.728;12;11;11;14;6;0:00:06
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1623Unbranded50.300;11;11;11;11;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1623Unbranded50.728;6;5;5;7;2;0:00:02
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.320;60;54;50;70;354;0:05:54
+Medicx;2021-07;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.728;7;7;7;7;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomPatient.NU1559Branded.300;7;6;6;7;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomPatient.NU1559Branded.728;18;11;11;20;1015;0:16:55
+Medicx;2021-07;mobile;SDPCustomPatient.NU1623Unbranded50.300;7;5;5;5;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomPatient.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Medicx;2021-07;mobile;SDPCustomPatient.NU1624UnbrandedSymp.300;7;7;7;8;3;0:00:03
+Medicx;2021-07;mobile;SDPCustomPatient.NU1624UnbrandedSymp.320;67;64;64;80;3100;0:51:40
+Medicx;2021-07;mobile;SDPCustomPatient.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Medicx;2021-07;tablet;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-07;tablet;SDPCustomCaregiver.NU1559Branded.300;2;2;2;2;0;0:00:00
+Medicx;2021-07;tablet;SDPCustomCaregiver.NU1559Branded.728;1;1;1;1;0;0:00:00
+Medicx;2021-07;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Medicx;2021-07;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Medicx;2021-07;tablet;SDPCustomPatient.NU1559Branded.300;1;1;1;1;0;0:00:00
+Media IQ;2021-07;mobile;MiQCrossixTargeting.SD_1623_v3_50.728;2;1;0;2;0;0:00:00
+Media IQ;2021-07;mobile;MiQCrossixTargeting.SD_1624_v3_Symptom.728;2;2;1;2;0;0:00:00
+Media IQ;2021-07;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;5;5;5;5;0;0:00:00
+Media IQ;2021-07;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;2;1;1;2;0;0:00:00
+Media IQ;2021-07;tablet;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;2;2;2;2;0;0:00:00
+Media IQ;2021-07;tablet;MiQPredictTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-07;desktop;PNT_ROS_Display.SD_1624_v3_Symptom.300;2;1;1;5;2502;0:41:42
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1559Branded.300;5;5;5;7;566;0:09:26
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1559Branded.728;10;10;10;11;49;0:00:49
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1623Unbranded50.728;10;5;3;15;1856;0:30:56
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1624UnbrandedSymp.300;5;5;5;5;0;0:00:00
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-07;desktop;ROS.NU1624UnbrandedSymp.728;10;10;9;10;431;0:07:11
+ParkinsonsNewsToday;2021-07;mobile;ParkinsonNTROS.NU1559Branded.300;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-07;mobile;ROS.NU1559Branded.300;29;28;28;30;429;0:07:09
+ParkinsonsNewsToday;2021-07;mobile;ROS.NU1623Unbranded50.300;35;30;29;33;395;0:06:35
+ParkinsonsNewsToday;2021-07;mobile;ROS.NU1624UnbrandedSymp.300;36;36;33;44;1656;0:27:36
+ParkinsonsNewsToday;2021-07;mobile;ROS.NU1624UnbrandedSymp.320;12;10;10;13;66;0:01:06
+ParkinsonsNewsToday;2021-07;tablet;ROS.NU1559Branded.300;3;3;3;6;720;0:12:00
+ParkinsonsNewsToday;2021-07;tablet;ROS.NU1623Unbranded50.300;5;4;4;8;1445;0:24:05
+ParkinsonsNewsToday;2021-07;tablet;ROS.NU1624UnbrandedSymp.300;6;6;6;6;124;0:02:04
+PulsePoint;2021-07;desktop;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+PulsePoint;2021-07;mobile;PulsePointConditionPopulation.SD_1623_v3_50.300;2;1;1;3;21;0:00:21
+PulsePoint;2021-07;mobile;PulsePointConditionPopulation.SD_1624_v3_Symptom.300;2;1;1;3;519;0:08:39
+Remedy Health;2021-07;desktop;SDPConditionCenter.NU1559Branded.300;7;7;6;7;402;0:06:42
+Remedy Health;2021-07;desktop;SDPConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-07;desktop;SDPConditionCenter.NU1623Unbranded50.300;4;4;3;5;373;0:06:13
+Remedy Health;2021-07;desktop;SDPConditionCenter.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-07;desktop;SDPConditionCenter.NU1624UnbrandedSymp.300;6;6;5;6;224;0:03:44
+Remedy Health;2021-07;desktop;SDSDisplayMedia.NU1559Branded.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-07;desktop;SDSDisplayMedia.NU1559Branded.728;9;7;7;9;0;0:00:00
+Remedy Health;2021-07;desktop;SDSDisplayMedia.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-07;desktop;SDSDisplayMedia.NU1623Unbranded50.728;2;2;1;2;0;0:00:00
+Remedy Health;2021-07;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Remedy Health;2021-07;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.728;1;1;1;5;280;0:04:40
+Remedy Health;2021-07;mobile;SDPConditionCenter.NU1559Branded.300;14;14;11;14;54;0:00:54
+Remedy Health;2021-07;mobile;SDPConditionCenter.NU1623Unbranded50.300;21;19;19;24;3169;0:52:49
+Remedy Health;2021-07;mobile;SDPConditionCenter.NU1624UnbrandedSymp.300;22;22;21;23;353;0:05:53
+Remedy Health;2021-07;mobile;SDPConditionCenter.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Remedy Health;2021-07;mobile;SDSDisplayMedia.NU1559Branded.300;14;12;12;25;615;0:10:15
+Remedy Health;2021-07;mobile;SDSDisplayMedia.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-07;mobile;SDSDisplayMedia.NU1623Unbranded50.300;8;8;8;10;1942;0:32:22
+Remedy Health;2021-07;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.300;7;7;7;8;12;0:00:12
+Remedy Health;2021-07;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.320;30;27;27;33;88;0:01:28
+Remedy Health;2021-07;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-07;tablet;SDPConditionCenter.NU1559Branded.300;12;9;9;20;2159;0:35:59
+Remedy Health;2021-07;tablet;SDPConditionCenter.NU1559Branded.728;5;5;3;5;114;0:01:54
+Remedy Health;2021-07;tablet;SDPConditionCenter.NU1623Unbranded50.300;5;5;3;5;0;0:00:00
+Remedy Health;2021-07;tablet;SDPConditionCenter.NU1623Unbranded50.728;3;3;3;3;320;0:05:20
+Remedy Health;2021-07;tablet;SDPConditionCenter.NU1624UnbrandedSymp.300;6;5;5;6;293;0:04:53
+Remedy Health;2021-07;tablet;SDSDisplayMedia.NU1559Branded.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-07;tablet;SDSDisplayMedia.NU1559Branded.728;3;3;3;3;0;0:00:00
+Remedy Health;2021-07;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-07;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Remedy Health;2021-07;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1559Branded.160;4;4;4;15;86;0:01:26
+Sharecare;2021-07;desktop;SDPMR.NU1559Branded.300;3;3;3;33;277;0:04:37
+Sharecare;2021-07;desktop;SDPMR.NU1559Branded.728;23;20;20;93;391;0:06:31
+Sharecare;2021-07;desktop;SDPMR.NU1623Unbranded50.160;3;3;3;3;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1623Unbranded50.728;14;13;13;14;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1624UnbrandedSymp.160;5;5;5;5;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1624UnbrandedSymp.300;5;5;5;5;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1624UnbrandedSymp.320;13;12;12;13;0;0:00:00
+Sharecare;2021-07;desktop;SDPMR.NU1624UnbrandedSymp.728;21;21;20;22;0;0:00:00
+Sharecare;2021-07;desktop;SDPPerformanceDisplay.NU1559Branded.1;33;33;33;44;1233;0:20:33
+Sharecare;2021-07;desktop;SDPPerformanceDisplay.NU1559Branded.300;3;3;3;7;2414;0:40:14
+Sharecare;2021-07;desktop;SharecareSDPPerformanceDisplay.NU1559Branded.1;4;2;2;4;0;0:00:00
+Sharecare;2021-07;mobile;SDPMR.NU1559Branded.300;1;1;1;1;0;0:00:00
+Sharecare;2021-07;mobile;SDPMR.NU1559Branded.728;6;6;6;6;0;0:00:00
+Sharecare;2021-07;mobile;SDPMR.NU1623Unbranded50.300;3;3;3;5;5;0:00:05
+Sharecare;2021-07;mobile;SDPMR.NU1623Unbranded50.728;6;6;6;6;0;0:00:00
+Sharecare;2021-07;mobile;SDPMR.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Sharecare;2021-07;mobile;SDPMR.NU1624UnbrandedSymp.320;37;35;35;37;0;0:00:00
+Sharecare;2021-07;mobile;SDPMR.NU1624UnbrandedSymp.728;16;12;12;22;55;0:00:55
+Sharecare;2021-07;mobile;SDPPerformanceDisplay.NU1559Branded.1;354;337;335;475;19420;5:23:40
+Sharecare;2021-07;mobile;SDPPerformanceDisplay.NU1559Branded.300;7;7;7;9;147;0:02:27
+Sharecare;2021-07;mobile;SharecareSDPPerformanceDisplay.NU1559Branded.300;1;1;1;1;0;0:00:00
+Sharecare;2021-07;tablet;SDPMR.NU1559Branded.728;9;9;9;9;0;0:00:00
+Sharecare;2021-07;tablet;SDPMR.NU1623Unbranded50.728;5;5;5;5;0;0:00:00
+Sharecare;2021-07;tablet;SDPMR.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Sharecare;2021-07;tablet;SDPMR.NU1624UnbrandedSymp.728;11;6;6;22;1374;0:22:54
+Sharecare;2021-07;tablet;SDPPerformanceDisplay.NU1559Branded.1;17;16;15;22;954;0:15:54
+Swoop;2021-07;desktop;SDPCustom.NU1559Branded.160;14;14;14;146;1172;0:19:32
+Swoop;2021-07;desktop;SDPCustom.NU1559Branded.300;20;20;20;162;1316;0:21:56
+Swoop;2021-07;desktop;SDPCustom.NU1559Branded.728;44;44;41;215;1020;0:17:00
+Swoop;2021-07;desktop;SDPCustom.NU1623Unbranded50.160;6;6;6;8;9;0:00:09
+Swoop;2021-07;desktop;SDPCustom.NU1623Unbranded50.300;8;7;7;9;5;0:00:05
+Swoop;2021-07;desktop;SDPCustom.NU1623Unbranded50.728;27;27;25;28;451;0:07:31
+Swoop;2021-07;desktop;SDPCustom.NU1624UnbrandedSymp.160;6;6;6;7;5;0:00:05
+Swoop;2021-07;desktop;SDPCustom.NU1624UnbrandedSymp.300;18;18;18;20;10;0:00:10
+Swoop;2021-07;desktop;SDPCustom.NU1624UnbrandedSymp.320;17;17;17;17;0;0:00:00
+Swoop;2021-07;desktop;SDPCustom.NU1624UnbrandedSymp.728;32;30;30;34;731;0:12:11
+Swoop;2021-07;mobile;SDPCustom.NU1559Branded.160;2;2;2;2;0;0:00:00
+Swoop;2021-07;mobile;SDPCustom.NU1559Branded.300;126;86;82;138;2616;0:43:36
+Swoop;2021-07;mobile;SDPCustom.NU1559Branded.728;20;19;19;24;1413;0:23:33
+Swoop;2021-07;mobile;SDPCustom.NU1623Unbranded50.300;59;39;34;61;67;0:01:07
+Swoop;2021-07;mobile;SDPCustom.NU1623Unbranded50.728;60;51;50;61;1071;0:17:51
+Swoop;2021-07;mobile;SDPCustom.NU1624UnbrandedSymp.300;64;49;44;74;1185;0:19:45
+Swoop;2021-07;mobile;SDPCustom.NU1624UnbrandedSymp.320;60;54;54;70;2066;0:34:26
+Swoop;2021-07;mobile;SDPCustom.NU1624UnbrandedSymp.728;65;46;43;69;2061;0:34:21
+Swoop;2021-07;tablet;SDPCustom.NU1559Branded.300;10;9;9;11;1717;0:28:37
+Swoop;2021-07;tablet;SDPCustom.NU1559Branded.728;50;43;40;64;528;0:08:48
+Swoop;2021-07;tablet;SDPCustom.NU1623Unbranded50.300;17;13;13;17;0;0:00:00
+Swoop;2021-07;tablet;SDPCustom.NU1623Unbranded50.728;33;26;24;36;252;0:04:12
+Swoop;2021-07;tablet;SDPCustom.NU1624UnbrandedSymp.300;3;3;2;3;0;0:00:00
+Swoop;2021-07;tablet;SDPCustom.NU1624UnbrandedSymp.320;3;3;3;6;51;0:00:51
+Swoop;2021-07;tablet;SDPCustom.NU1624UnbrandedSymp.728;25;19;18;29;294;0:04:54
+WebMD;2021-07;desktop;AudienceSDOnly.NU1559Branded.160;3;3;3;3;0;0:00:00
+WebMD;2021-07;desktop;AudienceSDOnly.NU1559Branded.300;6;4;4;7;764;0:12:44
+WebMD;2021-07;desktop;AudienceSDOnly.NU1559Branded.728;8;7;6;11;522;0:08:42
+WebMD;2021-07;desktop;AudienceSDOnly.NU1623Unbranded50.160;4;4;3;5;2792;0:46:32
+WebMD;2021-07;desktop;AudienceSDOnly.NU1623Unbranded50.300;8;8;8;8;0;0:00:00
+WebMD;2021-07;desktop;AudienceSDOnly.NU1623Unbranded50.728;10;10;9;11;760;0:12:40
+WebMD;2021-07;desktop;AudienceSDOnly.NU1624UnbrandedSymp.160;3;3;2;3;0;0:00:00
+WebMD;2021-07;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;9;9;8;11;868;0:14:28
+WebMD;2021-07;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;9;9;8;9;117;0:01:57
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1559Branded.160;8;8;7;8;211;0:03:31
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1559Branded.300;8;8;8;11;438;0:07:18
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1559Branded.728;8;7;7;8;0;0:00:00
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.160;8;8;8;8;0;0:00:00
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;16;16;16;20;584;0:09:44
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;5;4;4;5;0;0:00:00
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;10;8;8;10;67;0:01:07
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;7;7;7;7;121;0:02:01
+WebMD;2021-07;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;4;4;4;4;18;0:00:18
+WebMD;2021-07;mobile;AudienceSDOnly.NU1559Branded.300;40;36;35;50;1352;0:22:32
+WebMD;2021-07;mobile;AudienceSDOnly.NU1623Unbranded50.300;27;26;25;31;393;0:06:33
+WebMD;2021-07;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;30;23;21;34;1878;0:31:18
+WebMD;2021-07;mobile;AudienceSDOnly.NU1624UnbrandedSymp.320;3;3;3;3;0;0:00:00
+WebMD;2021-07;mobile;NUMonographAV.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+WebMD;2021-07;mobile;RotationalBannerSDConditionCenter.NU1559Branded.300;39;37;36;42;579;0:09:39
+WebMD;2021-07;mobile;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;32;28;27;36;2883;0:48:03
+WebMD;2021-07;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;31;28;28;40;1950;0:32:30
+WebMD;2021-07;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.320;13;11;9;17;886;0:14:46
+WebMD;2021-07;mobile;WebMDAudienceSDOnly.NU1623Unbranded50.300;3;1;1;1;0;0:00:00
+WebMD;2021-07;tablet;AudienceSDOnly.NU1559Branded.160;1;1;1;1;0;0:00:00
+WebMD;2021-07;tablet;AudienceSDOnly.NU1559Branded.300;4;4;4;4;0;0:00:00
+WebMD;2021-07;tablet;AudienceSDOnly.NU1559Branded.728;8;8;7;8;0;0:00:00
+WebMD;2021-07;tablet;AudienceSDOnly.NU1623Unbranded50.300;6;1;1;1;0;0:00:00
+WebMD;2021-07;tablet;AudienceSDOnly.NU1624UnbrandedSymp.728;9;7;7;9;72;0:01:12
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1559Branded.160;2;2;2;3;8;0:00:08
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1559Branded.300;8;8;7;10;230;0:03:50
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1559Branded.728;2;2;2;3;1;0:00:01
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;1;1;1;5;38;0:00:38
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+WebMD;2021-07;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;6;6;6;7;29;0:00:29
+Zeta;2021-07;desktop;SDPCrossix.NU1559Branded.160;25;25;24;245;1103;0:18:23
+Zeta;2021-07;desktop;SDPCrossix.NU1559Branded.300;74;74;74;567;2364;0:39:24
+Zeta;2021-07;desktop;SDPCrossix.NU1559Branded.728;34;34;34;347;1461;0:24:21
+Zeta;2021-07;desktop;SDPCrossix.NU1623Unbranded50.160;19;19;19;23;104;0:01:44
+Zeta;2021-07;desktop;SDPCrossix.NU1623Unbranded50.300;18;18;18;20;16;0:00:16
+Zeta;2021-07;desktop;SDPCrossix.NU1623Unbranded50.728;28;28;28;30;65;0:01:05
+Zeta;2021-07;desktop;SDPCrossix.NU1624UnbrandedSymp.160;21;21;21;25;113;0:01:53
+Zeta;2021-07;desktop;SDPCrossix.NU1624UnbrandedSymp.300;29;29;29;30;68;0:01:08
+Zeta;2021-07;desktop;SDPCrossix.NU1624UnbrandedSymp.320;46;46;46;49;81;0:01:21
+Zeta;2021-07;desktop;SDPCrossix.NU1624UnbrandedSymp.728;28;28;28;29;29;0:00:29
+Zeta;2021-07;desktop;SDPSwoop.NU1559Branded.160;8;8;8;81;413;0:06:53
+Zeta;2021-07;desktop;SDPSwoop.NU1559Branded.300;22;22;22;206;901;0:15:01
+Zeta;2021-07;desktop;SDPSwoop.NU1559Branded.728;19;18;18;213;934;0:15:34
+Zeta;2021-07;desktop;SDPSwoop.NU1623Unbranded50.160;12;12;12;13;26;0:00:26
+Zeta;2021-07;desktop;SDPSwoop.NU1623Unbranded50.300;12;12;12;12;0;0:00:00
+Zeta;2021-07;desktop;SDPSwoop.NU1623Unbranded50.728;17;15;15;27;293;0:04:53
+Zeta;2021-07;desktop;SDPSwoop.NU1624UnbrandedSymp.160;9;9;9;9;0;0:00:00
+Zeta;2021-07;desktop;SDPSwoop.NU1624UnbrandedSymp.300;14;14;14;17;68;0:01:08
+Zeta;2021-07;desktop;SDPSwoop.NU1624UnbrandedSymp.320;11;11;11;11;0;0:00:00
+Zeta;2021-07;desktop;SDPSwoop.NU1624UnbrandedSymp.728;5;5;5;6;29;0:00:29
+Zeta;2021-07;desktop;SDPSwoopAV.NU1559Branded.160;2;2;2;32;144;0:02:24
+Zeta;2021-07;desktop;SDPSwoopAV.NU1559Branded.300;7;7;7;110;484;0:08:04
+Zeta;2021-07;desktop;SDPSwoopAV.NU1559Branded.728;4;4;4;71;306;0:05:06
+Zeta;2021-07;desktop;SDPSwoopAV.NU1623Unbranded50.160;3;3;3;4;41;0:00:41
+Zeta;2021-07;desktop;SDPSwoopAV.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Zeta;2021-07;desktop;SDPSwoopAV.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Zeta;2021-07;desktop;SDPSwoopAV.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Zeta;2021-07;desktop;SDPSwoopAV.NU1624UnbrandedSymp.320;4;4;4;5;26;0:00:26
+Zeta;2021-07;desktop;SDPSwoopAV.NU1624UnbrandedSymp.728;5;5;5;6;41;0:00:41
+Zeta;2021-07;mobile;SDPCrossix.NU1559Branded.300;5;5;5;6;0;0:00:00
+Zeta;2021-07;mobile;SDPCrossix.NU1559Branded.728;6;6;6;8;0;0:00:00
+Zeta;2021-07;mobile;SDPCrossix.NU1623Unbranded50.160;3;3;3;3;0;0:00:00
+Zeta;2021-07;mobile;SDPCrossix.NU1623Unbranded50.300;9;8;7;9;65;0:01:05
+Zeta;2021-07;mobile;SDPCrossix.NU1623Unbranded50.728;5;5;5;5;0;0:00:00
+Zeta;2021-07;mobile;SDPCrossix.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Zeta;2021-07;mobile;SDPCrossix.NU1624UnbrandedSymp.300;8;8;8;9;25;0:00:25
+Zeta;2021-07;mobile;SDPCrossix.NU1624UnbrandedSymp.320;358;270;266;434;9455;2:37:35
+Zeta;2021-07;mobile;SDPCrossix.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1559Branded.300;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1559Branded.728;4;4;4;4;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoop.NU1624UnbrandedSymp.320;245;217;215;269;3470;0:57:50
+Zeta;2021-07;mobile;SDPSwoop.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoopAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoopAV.NU1559Branded.728;1;1;1;1;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoopAV.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoopAV.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Zeta;2021-07;mobile;SDPSwoopAV.NU1624UnbrandedSymp.300;4;4;4;7;35;0:00:35
+Zeta;2021-07;mobile;SDPSwoopAV.NU1624UnbrandedSymp.320;21;18;18;22;199;0:03:19
+Zeta;2021-07;tablet;SDPCrossix.NU1559Branded.160;1;1;1;1;0;0:00:00
+Zeta;2021-07;tablet;SDPCrossix.NU1559Branded.728;2;2;2;2;0;0:00:00
+Zeta;2021-07;tablet;SDPCrossix.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-07;tablet;SDPCrossix.NU1623Unbranded50.728;4;4;4;4;5;0:00:05
+Zeta;2021-07;tablet;SDPCrossix.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-07;tablet;SDPCrossix.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Zeta;2021-07;tablet;SDPCrossix.NU1624UnbrandedSymp.320;17;12;12;20;195;0:03:15
+Zeta;2021-07;tablet;SDPSwoop.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Zeta;2021-07;tablet;SDPSwoop.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Zeta;2021-07;tablet;SDPSwoopAV.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Acuity;2021-08;mobile;AcuityCrossixTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;1;1;1;1;0;0:00:00
+Acuity;2021-08;mobile;AcuityPropensityTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.320;1;1;1;1;0;0:00:00
+Aptus Health;2021-08;desktop;DistributionDTC.NU1623Unbranded50.300;21;19;19;23;3;0:00:03
+Aptus Health;2021-08;desktop;DistributionDTC.NU1624UnbrandedSymp.300;17;15;15;23;116;0:01:56
+Aptus Health;2021-08;desktop;DistributionDTC.NU1624UnbrandedSymp.320;89;78;77;90;266;0:04:26
+Aptus Health;2021-08;desktop;DistributionDTC.NU1715.1;63;59;57;70;304;0:05:04
+Aptus Health;2021-08;mobile;AptusDermicoolDistributionDTP.NU1825.320x50;1;1;1;1;0;0:00:00
+Aptus Health;2021-08;mobile;AptusDermicoolLTCDTP.NU1545.320x50;5;1;0;2;0;0:00:00
+Aptus Health;2021-08;mobile;AptusDermicoolLTCDTP.NU1546.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-08;mobile;AptusDermicoolRetailDTP.NU1714.300x250;10;4;2;10;0;0:00:00
+Aptus Health;2021-08;mobile;AptusDermicoolRetailDTP.NU1716.300x250;2;2;2;2;0;0:00:00
+Aptus Health;2021-08;mobile;DistributionDTC.NU1546.1;131;87;86;136;2341;0:39:01
+Aptus Health;2021-08;mobile;DistributionDTC.NU1623Unbranded50.300;513;375;360;508;13071;3:37:51
+Aptus Health;2021-08;mobile;DistributionDTC.NU1624UnbrandedSymp.300;434;376;365;489;9465;2:37:45
+Aptus Health;2021-08;mobile;DistributionDTC.NU1624UnbrandedSymp.320;4927;3869;3806;5589;143401;39:50:01
+Aptus Health;2021-08;mobile;DistributionDTC.NU1715.1;6522;5565;5476;7176;111551;30:59:11
+Aptus Health;2021-08;tablet;DistributionDTC.NU1623Unbranded50.300;6;6;6;13;541;0:09:01
+Aptus Health;2021-08;tablet;DistributionDTC.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Aptus Health;2021-08;tablet;DistributionDTC.NU1624UnbrandedSymp.320;41;33;33;47;139;0:02:19
+Aptus Health;2021-08;tablet;DistributionDTC.NU1715.1;40;31;31;47;863;0:14:23
+Emodo;2021-08;desktop;SDAPP.NU1559Branded.300;3;2;1;3;0;0:00:00
+Emodo;2021-08;desktop;SDAPP.NU1559Branded.728;3;2;2;3;0;0:00:00
+Facebook;2021-08;desktop;FBNU1770.FBNU1770.1;16;8;4;31;1272;0:21:12
+Facebook;2021-08;desktop;FBNU1795.FBNU1795.1;3;3;1;4;713;0:11:53
+Facebook;2021-08;desktop;FBNU1796.FBNU1796.1;6;3;1;9;188;0:03:08
+Facebook;2021-08;mobile;FBNU1770.FBNU1770.1;5903;3539;3503;4060;104647;29:04:07
+Facebook;2021-08;mobile;FBNU1795.FBNU1795.1;213;210;206;225;1631;0:27:11
+Facebook;2021-08;mobile;FBNU1796.FBNU1796.1;138;116;111;120;690;0:11:30
+Facebook;2021-08;tablet;FBNU1770.FBNU1770.1;621;550;538;654;5929;1:38:49
+Facebook;2021-08;tablet;FBNU1795.FBNU1795.1;84;76;69;92;492;0:08:12
+Facebook;2021-08;tablet;FBNU1796.FBNU1796.1;28;27;25;29;152;0:02:32
+GoodRx;2021-08;desktop;BSDermicool.NU1559Branded.160;1;1;0;1;0;0:00:00
+GoodRx;2021-08;desktop;BSDermicool.NU1559Branded.728;1;1;1;2;1738;0:28:58
+GoodRx;2021-08;desktop;BSDermicoolParkinsonDisease.NU1559Branded.160;4;4;4;5;70;0:01:10
+GoodRx;2021-08;desktop;BSDermicoolQuetiapine.NU1559Branded.160;4;3;3;5;77;0:01:17
+GoodRx;2021-08;desktop;BSDermicoolQuetiapine.NU1559Branded.728;5;4;4;5;0;0:00:00
+GoodRx;2021-08;mobile;BSDermicoolSeroquel.NU1559Branded.300;1;1;1;1;0;0:00:00
+GoodRx;2021-08;tablet;BSDermicoolParkinsonDisease.NU1559Branded.728;2;2;1;2;0;0:00:00
+GoodRx;2021-08;tablet;BSDermicoolQuetiapine.NU1559Branded.160;1;1;1;1;0;0:00:00
+GoodRx;2021-08;tablet;BSDermicoolQuetiapine.NU1559Branded.728;1;1;1;3;6;0:00:06
+Healthline;2021-08;mobile;HealthlineContextualTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.300;1;1;1;1;0;0:00:00
+Health Union;2021-08;desktop;ConditionCenter.NU1559Branded.160;4;4;3;7;275;0:04:35
+Health Union;2021-08;desktop;ConditionCenter.NU1559Branded.300;5;4;3;8;595;0:09:55
+Health Union;2021-08;desktop;ConditionCenter.NU1559Branded.728;2;2;2;2;0;0:00:00
+Health Union;2021-08;desktop;ConditionCenter.NU1623Unbranded50.300;5;5;5;8;714;0:11:54
+Health Union;2021-08;desktop;ConditionCenter.NU1624UnbrandedSymp.300;3;3;2;5;404;0:06:44
+Health Union;2021-08;desktop;ConditionCenter.NU1624UnbrandedSymp.728;2;2;2;3;124;0:02:04
+Health Union;2021-08;desktop;SDDisplay.NU1559Branded.300;1;1;1;1;0;0:00:00
+Health Union;2021-08;desktop;SDDisplay.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Health Union;2021-08;mobile;ConditionCenter.NU1559Branded.300;31;29;27;34;881;0:14:41
+Health Union;2021-08;mobile;ConditionCenter.NU1623Unbranded50.300;19;18;16;34;3057;0:50:57
+Health Union;2021-08;mobile;ConditionCenter.NU1624UnbrandedSymp.300;23;23;22;38;1152;0:19:12
+Health Union;2021-08;mobile;ConditionCenter.NU1624UnbrandedSymp.320;3;1;0;3;0;0:00:00
+Health Union;2021-08;mobile;SDDisplay.NU1559Branded.300;6;6;5;6;0;0:00:00
+Health Union;2021-08;mobile;SDDisplay.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Health Union;2021-08;mobile;SDDisplay.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Health Union;2021-08;mobile;SDDisplayAV.NU1559Branded.300;11;10;10;11;196;0:03:16
+Health Union;2021-08;mobile;SDDisplayAV.NU1623Unbranded50.300;10;9;9;9;0;0:00:00
+Health Union;2021-08;mobile;SDDisplayAV.NU1624UnbrandedSymp.300;5;5;5;5;74;0:01:14
+Health Union;2021-08;mobile;SDDisplayAV.NU1624UnbrandedSymp.320;3;2;1;4;11;0:00:11
+Health Union;2021-08;tablet;ConditionCenter.NU1559Branded.160;2;2;2;2;0;0:00:00
+Health Union;2021-08;tablet;ConditionCenter.NU1559Branded.300;7;7;5;7;66;0:01:06
+Health Union;2021-08;tablet;ConditionCenter.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Health Union;2021-08;tablet;ConditionCenter.NU1624UnbrandedSymp.160;3;2;2;3;0;0:00:00
+Health Union;2021-08;tablet;ConditionCenter.NU1624UnbrandedSymp.300;6;4;3;12;1178;0:19:38
+Health Union;2021-08;tablet;ConditionCenter.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Health Union;2021-08;tablet;SDDisplay.NU1559Branded.160;1;1;1;1;0;0:00:00
+Health Union;2021-08;tablet;SDDisplayAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Media IQ;2021-08;desktop;NU1795Crossix.NU1795.1;1;1;0;1;0;0:00:00
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1559Branded.160;4;4;4;70;306;0:05:06
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1559Branded.300;15;15;15;187;809;0:13:29
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1559Branded.728;4;4;4;70;337;0:05:37
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1623Unbranded50.160;4;4;4;4;0;0:00:00
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1623Unbranded50.300;3;3;3;3;0;0:00:00
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1623Unbranded50.728;5;5;5;6;2;0:00:02
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.160;1;1;0;1;0;0:00:00
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.320;11;11;11;11;0;0:00:00
+Media IQ;2021-08;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.728;5;5;5;5;0;0:00:00
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1559Branded.160;8;8;8;133;616;0:10:16
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1559Branded.300;11;10;10;103;432;0:07:12
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1559Branded.728;18;17;17;157;638;0:10:38
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1623Unbranded50.160;3;3;3;3;0;0:00:00
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1623Unbranded50.728;10;10;10;11;15;0:00:15
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.320;15;15;15;15;0;0:00:00
+Media IQ;2021-08;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.728;7;6;6;7;0;0:00:00
+Media IQ;2021-08;mobile;MiQSDPCrossixSegment.NU1624UnbrandedSymp.320;1;1;0;1;0;0:00:00
+Media IQ;2021-08;mobile;SDPCrossixSegment.NU1559Branded.300;7;7;7;7;0;0:00:00
+Media IQ;2021-08;mobile;SDPCrossixSegment.NU1623Unbranded50.300;16;14;14;17;105;0:01:45
+Media IQ;2021-08;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.300;8;8;8;8;0;0:00:00
+Media IQ;2021-08;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.320;234;187;187;270;6724;1:52:04
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1559Branded.300;17;13;13;18;1055;0:17:35
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1559Branded.728;6;6;6;8;0;0:00:00
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1623Unbranded50.728;4;3;3;4;0;0:00:00
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.300;10;9;9;10;0;0:00:00
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.320;153;138;136;158;1626;0:27:06
+Media IQ;2021-08;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-08;tablet;SDPCrossixSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-08;tablet;SDPCrossixSegment.NU1559Branded.300;1;1;1;1;0;0:00:00
+Media IQ;2021-08;tablet;SDPCrossixSegment.NU1623Unbranded50.300;3;3;3;3;0;0:00:00
+Media IQ;2021-08;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.320;9;9;9;10;35;0:00:35
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1559Branded.300;1;1;1;1;0;0:00:00
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1559Branded.728;13;11;11;13;0;0:00:00
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1623Unbranded50.728;5;3;3;5;0;0:00:00
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.300;4;4;4;5;1;0:00:01
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.320;4;4;4;4;0;0:00:00
+Media IQ;2021-08;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.728;7;7;7;8;10;0:00:10
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1559Branded.160;41;41;41;311;2254;0:37:34
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1559Branded.300;19;19;19;160;1270;0:21:10
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1559Branded.728;39;30;30;340;2311;0:38:31
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1623Unbranded50.160;14;14;14;15;27;0:00:27
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1623Unbranded50.300;15;15;15;15;0;0:00:00
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1623Unbranded50.728;14;13;13;16;31;0:00:31
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.160;14;14;14;17;208;0:03:28
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.300;18;18;18;19;27;0:00:27
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.320;16;16;16;16;0;0:00:00
+Medicx;2021-08;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.728;13;13;13;13;0;0:00:00
+Medicx;2021-08;desktop;SDPCustomPatient.NU1559Branded.160;22;22;22;162;1045;0:17:25
+Medicx;2021-08;desktop;SDPCustomPatient.NU1559Branded.300;31;31;31;282;2215;0:36:55
+Medicx;2021-08;desktop;SDPCustomPatient.NU1559Branded.728;21;21;21;303;1587;0:26:27
+Medicx;2021-08;desktop;SDPCustomPatient.NU1623Unbranded50.160;11;11;11;13;54;0:00:54
+Medicx;2021-08;desktop;SDPCustomPatient.NU1623Unbranded50.300;10;10;10;10;0;0:00:00
+Medicx;2021-08;desktop;SDPCustomPatient.NU1623Unbranded50.728;12;12;12;12;0;0:00:00
+Medicx;2021-08;desktop;SDPCustomPatient.NU1624UnbrandedSymp.160;10;10;10;12;32;0:00:32
+Medicx;2021-08;desktop;SDPCustomPatient.NU1624UnbrandedSymp.300;11;11;10;12;27;0:00:27
+Medicx;2021-08;desktop;SDPCustomPatient.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1559Branded.300;17;16;16;18;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1559Branded.728;16;14;13;19;20;0:00:20
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1623Unbranded50.300;19;17;17;23;101;0:01:41
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1623Unbranded50.728;9;8;8;9;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.300;15;15;15;16;39;0:00:39
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.320;38;34;31;43;420;0:07:00
+Medicx;2021-08;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.728;10;10;10;10;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomPatient.NU1559Branded.300;16;15;15;16;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomPatient.NU1559Branded.728;33;31;31;37;1755;0:29:15
+Medicx;2021-08;mobile;SDPCustomPatient.NU1623Unbranded50.300;7;7;7;7;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomPatient.NU1623Unbranded50.728;21;14;13;17;29;0:00:29
+Medicx;2021-08;mobile;SDPCustomPatient.NU1624UnbrandedSymp.300;17;16;16;21;3189;0:53:09
+Medicx;2021-08;mobile;SDPCustomPatient.NU1624UnbrandedSymp.320;14;13;13;14;0;0:00:00
+Medicx;2021-08;mobile;SDPCustomPatient.NU1624UnbrandedSymp.728;11;10;9;12;202;0:03:22
+Medicx;2021-08;tablet;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomCaregiver.NU1559Branded.728;4;4;4;4;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomCaregiver.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomCaregiver.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomPatient.NU1623Unbranded50.160;1;1;1;1;7;0:00:07
+Medicx;2021-08;tablet;SDPCustomPatient.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomPatient.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomPatient.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomPatient.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Medicx;2021-08;tablet;SDPCustomPatient.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Media IQ;2021-08;desktop;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;1;1;1;1;0;0:00:00
+Media IQ;2021-08;mobile;MiQCrossixTargeting.SD_1623_v3_50.728;4;2;1;4;0;0:00:00
+Media IQ;2021-08;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.300;1;1;1;1;0;0:00:00
+Media IQ;2021-08;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;7;2;1;7;0;0:00:00
+Media IQ;2021-08;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;1;1;0;1;0;0:00:00
+Media IQ;2021-08;mobile;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;1;1;1;1;0;0:00:00
+Media IQ;2021-08;tablet;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-08;desktop;PNT_ROS_Display.SD_1624_v3_Symptom.300;2;2;2;3;18;0:00:18
+ParkinsonsNewsToday;2021-08;desktop;ROS.NU1559Branded.300;6;4;4;9;1305;0:21:45
+ParkinsonsNewsToday;2021-08;desktop;ROS.NU1559Branded.728;15;14;11;17;987;0:16:27
+ParkinsonsNewsToday;2021-08;desktop;ROS.NU1623Unbranded50.300;2;2;1;2;0;0:00:00
+ParkinsonsNewsToday;2021-08;desktop;ROS.NU1623Unbranded50.728;12;8;7;15;4420;1:13:40
+ParkinsonsNewsToday;2021-08;desktop;ROS.NU1624UnbrandedSymp.300;2;2;1;2;0;0:00:00
+ParkinsonsNewsToday;2021-08;desktop;ROS.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+ParkinsonsNewsToday;2021-08;mobile;ROS.NU1559Branded.300;33;33;32;43;2344;0:39:04
+ParkinsonsNewsToday;2021-08;mobile;ROS.NU1623Unbranded50.300;35;22;21;30;1613;0:26:53
+ParkinsonsNewsToday;2021-08;mobile;ROS.NU1624UnbrandedSymp.300;15;14;14;17;1521;0:25:21
+ParkinsonsNewsToday;2021-08;mobile;ROS.NU1624UnbrandedSymp.320;7;7;7;7;0;0:00:00
+ParkinsonsNewsToday;2021-08;mobile;ROS.NU1624UnbrandedSymp.728;2;1;1;2;0;0:00:00
+ParkinsonsNewsToday;2021-08;tablet;ROS.NU1559Branded.300;4;3;3;6;5;0:00:05
+ParkinsonsNewsToday;2021-08;tablet;ROS.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+ParkinsonsNewsToday;2021-08;tablet;ROS.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+PulsePoint;2021-08;mobile;PulsePointConditionPopulation.SD_1623_v3_50.300;5;1;0;5;0;0:00:00
+PulsePoint;2021-08;mobile;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.300;2;2;1;2;0;0:00:00
+PulsePoint;2021-08;mobile;PulsePointConditionPopulation.Dermicool_SDP_DTP_Unbranded_50Messaging.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-08;desktop;SDPConditionCenter.NU1559Branded.300;6;6;6;7;508;0:08:28
+Remedy Health;2021-08;desktop;SDPConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-08;desktop;SDPConditionCenter.NU1623Unbranded50.300;4;4;4;10;1004;0:16:44
+Remedy Health;2021-08;desktop;SDPConditionCenter.NU1623Unbranded50.728;1;1;1;2;774;0:12:54
+Remedy Health;2021-08;desktop;SDPConditionCenter.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Remedy Health;2021-08;desktop;SDSDisplayMedia.NU1559Branded.300;6;6;6;9;344;0:05:44
+Remedy Health;2021-08;desktop;SDSDisplayMedia.NU1559Branded.728;5;5;5;5;0;0:00:00
+Remedy Health;2021-08;desktop;SDSDisplayMedia.NU1623Unbranded50.300;6;6;5;9;293;0:04:53
+Remedy Health;2021-08;desktop;SDSDisplayMedia.NU1623Unbranded50.728;7;4;3;8;721;0:12:01
+Remedy Health;2021-08;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.300;6;6;5;6;278;0:04:38
+Remedy Health;2021-08;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.728;6;6;6;7;25;0:00:25
+Remedy Health;2021-08;mobile;SDPConditionCenter.NU1559Branded.300;17;17;17;21;482;0:08:02
+Remedy Health;2021-08;mobile;SDPConditionCenter.NU1623Unbranded50.300;17;15;14;23;3229;0:53:49
+Remedy Health;2021-08;mobile;SDPConditionCenter.NU1624UnbrandedSymp.300;21;19;19;23;952;0:15:52
+Remedy Health;2021-08;mobile;SDSDisplayMedia.NU1559Branded.300;28;28;27;39;1649;0:27:29
+Remedy Health;2021-08;mobile;SDSDisplayMedia.NU1623Unbranded50.300;32;30;27;53;4635;1:17:15
+Remedy Health;2021-08;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.300;28;27;22;34;1978;0:32:58
+Remedy Health;2021-08;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.320;22;16;15;27;131;0:02:11
+Remedy Health;2021-08;tablet;SDPConditionCenter.NU1559Branded.300;8;7;7;10;461;0:07:41
+Remedy Health;2021-08;tablet;SDPConditionCenter.NU1623Unbranded50.300;7;6;6;11;1112;0:18:32
+Remedy Health;2021-08;tablet;SDPConditionCenter.NU1624UnbrandedSymp.300;5;5;4;9;2254;0:37:34
+Remedy Health;2021-08;tablet;SDPConditionCenter.NU1624UnbrandedSymp.728;2;2;2;2;223;0:03:43
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1559Branded.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.300;2;2;2;3;37;0:00:37
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.320;1;1;1;1;266;0:04:26
+Remedy Health;2021-08;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.728;2;2;1;2;0;0:00:00
+Sharecare;2021-08;desktop;SDPMR.NU1559Branded.160;4;4;4;26;171;0:02:51
+Sharecare;2021-08;desktop;SDPMR.NU1559Branded.300;4;4;4;35;261;0:04:21
+Sharecare;2021-08;desktop;SDPMR.NU1559Branded.728;19;15;15;49;224;0:03:44
+Sharecare;2021-08;desktop;SDPMR.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Sharecare;2021-08;desktop;SDPMR.NU1623Unbranded50.728;12;12;12;13;0;0:00:00
+Sharecare;2021-08;desktop;SDPMR.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Sharecare;2021-08;desktop;SDPMR.NU1624UnbrandedSymp.300;4;4;4;6;54;0:00:54
+Sharecare;2021-08;desktop;SDPMR.NU1624UnbrandedSymp.320;8;8;8;8;0;0:00:00
+Sharecare;2021-08;desktop;SDPMR.NU1624UnbrandedSymp.728;16;15;14;17;284;0:04:44
+Sharecare;2021-08;desktop;SDPPerformanceDisplay.NU1559Branded.1;33;30;30;39;579;0:09:39
+Sharecare;2021-08;mobile;SDPMR.NU1559Branded.160;1;1;1;1;0;0:00:00
+Sharecare;2021-08;mobile;SDPMR.NU1559Branded.300;3;3;3;5;0;0:00:00
+Sharecare;2021-08;mobile;SDPMR.NU1559Branded.728;3;3;3;3;0;0:00:00
+Sharecare;2021-08;mobile;SDPMR.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+Sharecare;2021-08;mobile;SDPMR.NU1623Unbranded50.728;9;9;9;10;1;0:00:01
+Sharecare;2021-08;mobile;SDPMR.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Sharecare;2021-08;mobile;SDPMR.NU1624UnbrandedSymp.320;41;37;37;43;283;0:04:43
+Sharecare;2021-08;mobile;SDPMR.NU1624UnbrandedSymp.728;7;6;6;14;7;0:00:07
+Sharecare;2021-08;mobile;SDPPerformanceDisplay.NU1559Branded.1;286;276;272;360;12649;3:30:49
+Sharecare;2021-08;mobile;SDPPerformanceDisplay.NU1559Branded.300;27;26;26;39;1359;0:22:39
+Sharecare;2021-08;tablet;SDPMR.NU1559Branded.160;2;2;1;2;0;0:00:00
+Sharecare;2021-08;tablet;SDPMR.NU1559Branded.728;21;17;16;24;1098;0:18:18
+Sharecare;2021-08;tablet;SDPMR.NU1623Unbranded50.160;1;1;0;1;0;0:00:00
+Sharecare;2021-08;tablet;SDPMR.NU1623Unbranded50.728;7;7;7;7;0;0:00:00
+Sharecare;2021-08;tablet;SDPMR.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Sharecare;2021-08;tablet;SDPMR.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Sharecare;2021-08;tablet;SDPPerformanceDisplay.NU1559Branded.1;16;15;14;17;513;0:08:33
+Swoop;2021-08;desktop;SDAV.NU1559Branded.160;1;1;0;1;0;0:00:00
+Swoop;2021-08;desktop;SDAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Swoop;2021-08;desktop;SDAV.NU1559Branded.728;1;1;0;1;0;0:00:00
+Swoop;2021-08;desktop;SDPCustom.NU1559Branded.160;10;10;10;101;859;0:14:19
+Swoop;2021-08;desktop;SDPCustom.NU1559Branded.300;35;35;35;263;2114;0:35:14
+Swoop;2021-08;desktop;SDPCustom.NU1559Branded.728;48;44;43;244;1225;0:20:25
+Swoop;2021-08;desktop;SDPCustom.NU1623Unbranded50.160;8;8;8;8;0;0:00:00
+Swoop;2021-08;desktop;SDPCustom.NU1623Unbranded50.300;13;13;12;15;1233;0:20:33
+Swoop;2021-08;desktop;SDPCustom.NU1623Unbranded50.728;34;33;33;35;5;0:00:05
+Swoop;2021-08;desktop;SDPCustom.NU1624UnbrandedSymp.160;5;5;5;5;0;0:00:00
+Swoop;2021-08;desktop;SDPCustom.NU1624UnbrandedSymp.300;7;6;6;7;0;0:00:00
+Swoop;2021-08;desktop;SDPCustom.NU1624UnbrandedSymp.320;16;16;16;16;0;0:00:00
+Swoop;2021-08;desktop;SDPCustom.NU1624UnbrandedSymp.728;28;26;26;28;0;0:00:00
+Swoop;2021-08;desktop;SwoopSDPCustom.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Swoop;2021-08;mobile;SDPCustom.NU1559Branded.300;103;73;68;133;5042;1:24:02
+Swoop;2021-08;mobile;SDPCustom.NU1559Branded.728;25;23;23;28;109;0:01:49
+Swoop;2021-08;mobile;SDPCustom.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Swoop;2021-08;mobile;SDPCustom.NU1623Unbranded50.300;49;42;38;53;28;0:00:28
+Swoop;2021-08;mobile;SDPCustom.NU1623Unbranded50.728;113;79;77;119;5225;1:27:05
+Swoop;2021-08;mobile;SDPCustom.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Swoop;2021-08;mobile;SDPCustom.NU1624UnbrandedSymp.300;61;45;44;68;2620;0:43:40
+Swoop;2021-08;mobile;SDPCustom.NU1624UnbrandedSymp.320;45;41;39;47;743;0:12:23
+Swoop;2021-08;mobile;SDPCustom.NU1624UnbrandedSymp.728;82;63;59;87;2438;0:40:38
+Swoop;2021-08;tablet;SDPCustom.NU1559Branded.300;10;7;7;10;0;0:00:00
+Swoop;2021-08;tablet;SDPCustom.NU1559Branded.728;48;38;38;50;1114;0:18:34
+Swoop;2021-08;tablet;SDPCustom.NU1623Unbranded50.300;8;6;6;8;0;0:00:00
+Swoop;2021-08;tablet;SDPCustom.NU1623Unbranded50.728;28;20;19;28;1;0:00:01
+Swoop;2021-08;tablet;SDPCustom.NU1624UnbrandedSymp.300;4;2;2;5;43;0:00:43
+Swoop;2021-08;tablet;SDPCustom.NU1624UnbrandedSymp.320;3;3;3;5;22;0:00:22
+Swoop;2021-08;tablet;SDPCustom.NU1624UnbrandedSymp.728;22;19;18;25;577;0:09:37
+WebMD;2021-08;desktop;AudienceSDOnly.NU1559Branded.160;8;6;6;11;182;0:03:02
+WebMD;2021-08;desktop;AudienceSDOnly.NU1559Branded.300;9;9;9;10;412;0:06:52
+WebMD;2021-08;desktop;AudienceSDOnly.NU1559Branded.728;10;10;10;11;7;0:00:07
+WebMD;2021-08;desktop;AudienceSDOnly.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+WebMD;2021-08;desktop;AudienceSDOnly.NU1623Unbranded50.300;5;3;3;6;601;0:10:01
+WebMD;2021-08;desktop;AudienceSDOnly.NU1623Unbranded50.728;9;9;8;9;323;0:05:23
+WebMD;2021-08;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;6;6;5;6;0;0:00:00
+WebMD;2021-08;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;7;7;7;10;338;0:05:38
+WebMD;2021-08;desktop;NUMonographAV.NU1623Unbranded50.728;1;1;1;3;1405;0:23:25
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1559Branded.160;2;2;2;3;0;0:00:00
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1559Branded.300;16;16;16;18;155;0:02:35
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1559Branded.728;8;7;7;9;139;0:02:19
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;9;9;9;9;0;0:00:00
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;8;8;8;10;1167;0:19:27
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;9;7;6;9;293;0:04:53
+WebMD;2021-08;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;3;3;2;3;0;0:00:00
+WebMD;2021-08;mobile;AudienceSDOnly.NU1559Branded.300;49;44;44;58;317;0:05:17
+WebMD;2021-08;mobile;AudienceSDOnly.NU1623Unbranded50.300;42;33;29;47;1871;0:31:11
+WebMD;2021-08;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;24;23;20;26;1104;0:18:24
+WebMD;2021-08;mobile;AudienceSDOnly.NU1624UnbrandedSymp.320;7;7;6;7;0;0:00:00
+WebMD;2021-08;mobile;NUMonographAV.NU1559Branded.300;3;3;3;3;0;0:00:00
+WebMD;2021-08;mobile;NUMonographAV.NU1623Unbranded50.300;2;2;2;4;468;0:07:48
+WebMD;2021-08;mobile;NUMonographAV.NU1624UnbrandedSymp.300;2;2;2;4;414;0:06:54
+WebMD;2021-08;mobile;RotationalBannerSDConditionCenter.NU1559Branded.300;49;49;49;58;783;0:13:03
+WebMD;2021-08;mobile;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;32;30;30;36;2011;0:33:31
+WebMD;2021-08;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;19;19;19;20;5;0:00:05
+WebMD;2021-08;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.320;15;14;14;28;254;0:04:14
+WebMD;2021-08;tablet;AudienceSDOnly.NU1559Branded.300;2;2;2;2;0;0:00:00
+WebMD;2021-08;tablet;AudienceSDOnly.NU1559Branded.728;6;6;5;6;0;0:00:00
+WebMD;2021-08;tablet;AudienceSDOnly.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+WebMD;2021-08;tablet;AudienceSDOnly.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+WebMD;2021-08;tablet;AudienceSDOnly.NU1623Unbranded50.728;4;4;3;4;0;0:00:00
+WebMD;2021-08;tablet;AudienceSDOnly.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+WebMD;2021-08;tablet;NUMonographAV.NU1623Unbranded50.300;2;1;1;3;344;0:05:44
+WebMD;2021-08;tablet;RotationalBannerSDConditionCenter.NU1559Branded.160;1;1;1;1;0;0:00:00
+WebMD;2021-08;tablet;RotationalBannerSDConditionCenter.NU1559Branded.300;4;4;4;4;0;0:00:00
+WebMD;2021-08;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.300;5;5;5;5;0;0:00:00
+WebMD;2021-08;tablet;RotationalBannerSDConditionCenter.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+WebMD;2021-08;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Zeta;2021-08;desktop;SDPCrossix.NU1559Branded.160;31;31;29;414;1906;0:31:46
+Zeta;2021-08;desktop;SDPCrossix.NU1559Branded.300;32;31;29;374;1651;0:27:31
+Zeta;2021-08;desktop;SDPCrossix.NU1559Branded.728;36;36;36;467;2027;0:33:47
+Zeta;2021-08;desktop;SDPCrossix.NU1623Unbranded50.160;24;24;24;27;85;0:01:25
+Zeta;2021-08;desktop;SDPCrossix.NU1623Unbranded50.300;27;27;27;30;81;0:01:21
+Zeta;2021-08;desktop;SDPCrossix.NU1623Unbranded50.728;27;27;27;31;113;0:01:53
+Zeta;2021-08;desktop;SDPCrossix.NU1624UnbrandedSymp.160;14;14;13;17;95;0:01:35
+Zeta;2021-08;desktop;SDPCrossix.NU1624UnbrandedSymp.300;31;31;30;43;303;0:05:03
+Zeta;2021-08;desktop;SDPCrossix.NU1624UnbrandedSymp.320;54;52;51;60;145;0:02:25
+Zeta;2021-08;desktop;SDPCrossix.NU1624UnbrandedSymp.728;22;22;22;26;108;0:01:48
+Zeta;2021-08;desktop;SDPSwoop.NU1559Branded.160;15;15;14;152;703;0:11:43
+Zeta;2021-08;desktop;SDPSwoop.NU1559Branded.300;32;31;30;284;1166;0:19:26
+Zeta;2021-08;desktop;SDPSwoop.NU1559Branded.728;27;27;27;274;1157;0:19:17
+Zeta;2021-08;desktop;SDPSwoop.NU1623Unbranded50.160;11;11;11;12;27;0:00:27
+Zeta;2021-08;desktop;SDPSwoop.NU1623Unbranded50.300;11;11;11;12;27;0:00:27
+Zeta;2021-08;desktop;SDPSwoop.NU1623Unbranded50.728;11;10;9;13;54;0:00:54
+Zeta;2021-08;desktop;SDPSwoop.NU1624UnbrandedSymp.160;6;6;6;7;40;0:00:40
+Zeta;2021-08;desktop;SDPSwoop.NU1624UnbrandedSymp.300;16;16;15;18;32;0:00:32
+Zeta;2021-08;desktop;SDPSwoop.NU1624UnbrandedSymp.320;24;21;20;25;308;0:05:08
+Zeta;2021-08;desktop;SDPSwoop.NU1624UnbrandedSymp.728;7;7;7;7;0;0:00:00
+Zeta;2021-08;desktop;SDPSwoopAV.NU1559Branded.160;3;3;3;49;210;0:03:30
+Zeta;2021-08;desktop;SDPSwoopAV.NU1559Branded.300;6;6;6;64;270;0:04:30
+Zeta;2021-08;desktop;SDPSwoopAV.NU1559Branded.728;6;6;5;71;292;0:04:52
+Zeta;2021-08;desktop;SDPSwoopAV.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-08;desktop;SDPSwoopAV.NU1623Unbranded50.300;5;5;4;5;0;0:00:00
+Zeta;2021-08;desktop;SDPSwoopAV.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Zeta;2021-08;desktop;SDPSwoopAV.NU1624UnbrandedSymp.160;2;2;1;2;0;0:00:00
+Zeta;2021-08;desktop;SDPSwoopAV.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Zeta;2021-08;desktop;SDPSwoopAV.NU1624UnbrandedSymp.320;9;9;8;12;481;0:08:01
+Zeta;2021-08;desktop;SDPSwoopAV.NU1624UnbrandedSymp.728;6;6;6;6;0;0:00:00
+Zeta;2021-08;mobile;SDPCrossix.NU1559Branded.300;7;7;7;11;471;0:07:51
+Zeta;2021-08;mobile;SDPCrossix.NU1559Branded.728;1;1;1;1;0;0:00:00
+Zeta;2021-08;mobile;SDPCrossix.NU1623Unbranded50.300;9;8;8;8;0;0:00:00
+Zeta;2021-08;mobile;SDPCrossix.NU1623Unbranded50.728;3;3;3;3;0;0:00:00
+Zeta;2021-08;mobile;SDPCrossix.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Zeta;2021-08;mobile;SDPCrossix.NU1624UnbrandedSymp.300;7;7;7;8;1762;0:29:22
+Zeta;2021-08;mobile;SDPCrossix.NU1624UnbrandedSymp.320;461;350;343;511;11526;3:12:06
+Zeta;2021-08;mobile;SDPCrossix.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1559Branded.160;4;4;4;4;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1559Branded.728;5;5;5;5;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1624UnbrandedSymp.300;4;4;4;4;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoop.NU1624UnbrandedSymp.320;192;174;172;209;3040;0:50:40
+Zeta;2021-08;mobile;SDPSwoop.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoopAV.NU1559Branded.160;4;4;4;4;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoopAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoopAV.NU1559Branded.728;4;4;4;4;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoopAV.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoopAV.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Zeta;2021-08;mobile;SDPSwoopAV.NU1624UnbrandedSymp.320;23;20;20;24;29;0:00:29
+Zeta;2021-08;mobile;SDPSwoopAV.NU1624UnbrandedSymp.728;3;3;3;3;0;0:00:00
+Zeta;2021-08;tablet;SDPCrossix.NU1559Branded.160;1;1;1;1;0;0:00:00
+Zeta;2021-08;tablet;SDPCrossix.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-08;tablet;SDPCrossix.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Zeta;2021-08;tablet;SDPCrossix.NU1624UnbrandedSymp.320;24;17;17;26;15;0:00:15
+Zeta;2021-08;tablet;SDPSwoop.NU1559Branded.160;2;2;2;2;0;0:00:00
+Zeta;2021-08;tablet;SDPSwoop.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Zeta;2021-08;tablet;SDPSwoop.NU1624UnbrandedSymp.320;6;5;5;8;62;0:01:02
+Zeta;2021-08;tablet;SDPSwoopAV.NU1559Branded.728;1;1;1;1;0;0:00:00
+Acuity;2021-09;tablet;AcuityCrossixTargeting.SD_1624_v3_Symptom.728;1;1;1;1;0;0:00:00
+Acuity;2021-09;tablet;AcuityCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+Aptus Health;2021-09;desktop;DistributionDTC.NU1546.1;3;3;3;4;139;0:02:19
+Aptus Health;2021-09;desktop;DistributionDTC.NU1623Unbranded50.300;11;10;10;11;0;0:00:00
+Aptus Health;2021-09;desktop;DistributionDTC.NU1624UnbrandedSymp.300;8;8;8;8;0;0:00:00
+Aptus Health;2021-09;desktop;DistributionDTC.NU1624UnbrandedSymp.320;76;67;65;76;0;0:00:00
+Aptus Health;2021-09;desktop;DistributionDTC.NU1715.1;40;38;37;44;1649;0:27:29
+Aptus Health;2021-09;mobile;AptusDermicoolDistributionDTP.NU1825.320x50;1;1;1;1;0;0:00:00
+Aptus Health;2021-09;mobile;AptusDermicoolLTCDTP.NU1545.320x50;2;2;1;2;0;0:00:00
+Aptus Health;2021-09;mobile;AptusDermicoolRetailDTP.NU1712.320x50;2;2;2;2;0;0:00:00
+Aptus Health;2021-09;mobile;AptusDermicoolRetailDTP.NU1714.300x250;9;3;0;9;0;0:00:00
+Aptus Health;2021-09;mobile;AptusDermicoolRetailDTP.NU1715.320x50;1;1;1;1;0;0:00:00
+Aptus Health;2021-09;mobile;AptusDermicoolRetailDTP.NU1716.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-09;mobile;DistributionDTC.NU1546.1;431;305;300;440;13011;3:36:51
+Aptus Health;2021-09;mobile;DistributionDTC.NU1623Unbranded50.300;395;291;280;396;9413;2:36:53
+Aptus Health;2021-09;mobile;DistributionDTC.NU1624UnbrandedSymp.300;356;296;280;410;11491;3:11:31
+Aptus Health;2021-09;mobile;DistributionDTC.NU1624UnbrandedSymp.320;4546;3620;3495;5134;112670;31:17:50
+Aptus Health;2021-09;mobile;DistributionDTC.NU1715.1;5565;4692;4547;6346;119028;33:03:48
+Aptus Health;2021-09;tablet;DistributionDTC.NU1546.1;12;7;6;14;24;0:00:24
+Aptus Health;2021-09;tablet;DistributionDTC.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Aptus Health;2021-09;tablet;DistributionDTC.NU1624UnbrandedSymp.320;30;22;21;35;306;0:05:06
+Aptus Health;2021-09;tablet;DistributionDTC.NU1715.1;17;17;17;19;20;0:00:20
+Emodo;2021-09;desktop;SDAPP.NU1559Branded.300;65;65;63;378;2647;0:44:07
+Emodo;2021-09;desktop;SDAPP.NU1559Branded.728;182;162;161;607;4864;1:21:04
+Emodo;2021-09;desktop;SDAPP.NU1623Unbranded50.728;206;179;169;220;2939;0:48:59
+Emodo;2021-09;desktop;SDAPP.NU1624UnbrandedSymp.320;73;72;72;74;6;0:00:06
+Emodo;2021-09;desktop;SDAPP.NU1624UnbrandedSymp.728;169;156;149;182;7312;2:01:52
+Emodo;2021-09;mobile;SDAPP.NU1559Branded.300;43;42;42;48;142;0:02:22
+Emodo;2021-09;mobile;SDAPP.NU1559Branded.728;41;39;39;46;699;0:11:39
+Emodo;2021-09;mobile;SDAPP.NU1623Unbranded50.728;84;70;67;91;1872;0:31:12
+Emodo;2021-09;mobile;SDAPP.NU1624UnbrandedSymp.320;1653;1387;1377;1963;45040;12:30:40
+Emodo;2021-09;mobile;SDAPP.NU1624UnbrandedSymp.728;95;84;83;113;9799;2:43:19
+Emodo;2021-09;tablet;SDAPP.NU1559Branded.300;6;6;6;8;3;0:00:03
+Emodo;2021-09;tablet;SDAPP.NU1559Branded.728;147;129;129;170;5744;1:35:44
+Emodo;2021-09;tablet;SDAPP.NU1623Unbranded50.728;146;122;113;154;2369;0:39:29
+Emodo;2021-09;tablet;SDAPP.NU1624UnbrandedSymp.320;39;28;28;43;194;0:03:14
+Emodo;2021-09;tablet;SDAPP.NU1624UnbrandedSymp.728;121;109;104;125;1379;0:22:59
+Facebook;2021-09;desktop;FBNU1770.FBNU1770.1;16;9;6;30;3229;0:53:49
+Facebook;2021-09;desktop;FBNU1795.FBNU1795.1;7;5;2;8;129;0:02:09
+Facebook;2021-09;desktop;FBNU1796.FBNU1796.1;30;6;2;102;6900;1:55:00
+Facebook;2021-09;mobile;FBNU1770.FBNU1770.1;10288;6514;6447;7355;137215;38:06:55
+Facebook;2021-09;mobile;FBNU1795.FBNU1795.1;155;150;143;166;1129;0:18:49
+Facebook;2021-09;mobile;FBNU1796.FBNU1796.1;161;113;110;158;7420;2:03:40
+Facebook;2021-09;tablet;FBNU1770.FBNU1770.1;1388;1285;1263;1411;11882;3:18:02
+Facebook;2021-09;tablet;FBNU1795.FBNU1795.1;65;63;59;65;391;0:06:31
+Facebook;2021-09;tablet;FBNU1796.FBNU1796.1;23;23;23;26;1190;0:19:50
+GoodRx;2021-09;desktop;BSDermicool.NU1559Branded.728;1;1;1;2;39;0:00:39
+GoodRx;2021-09;desktop;BSDermicoolParkinsonDisease.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-09;desktop;BSDermicoolQuetiapine.NU1559Branded.160;1;1;1;1;0;0:00:00
+GoodRx;2021-09;desktop;BSDermicoolQuetiapine.NU1559Branded.728;8;8;8;8;0;0:00:00
+GoodRx;2021-09;desktop;BSDermicoolSsias.NU1559Branded.160;1;1;1;1;38;0:00:38
+GoodRx;2021-09;desktop;BSDermicoolSsias.NU1559Branded.728;2;2;2;2;0;0:00:00
+GoodRx;2021-09;mobile;BSDermicoolSeroquel.NU1559Branded.300;1;1;1;1;0;0:00:00
+GoodRx;2021-09;tablet;BSDermicoolQuetiapine.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-09;tablet;BSDermicoolSsias.NU1559Branded.160;2;2;2;4;588;0:09:48
+Health Union;2021-09;desktop;ConditionCenter.NU1559Branded.160;2;1;1;2;0;0:00:00
+Health Union;2021-09;desktop;ConditionCenter.NU1559Branded.300;10;9;9;10;385;0:06:25
+Health Union;2021-09;desktop;ConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Health Union;2021-09;desktop;ConditionCenter.NU1624UnbrandedSymp.160;4;4;4;5;205;0:03:25
+Health Union;2021-09;desktop;ConditionCenter.NU1624UnbrandedSymp.300;5;5;5;8;1009;0:16:49
+Health Union;2021-09;desktop;SDDisplay.NU1559Branded.160;1;1;0;1;0;0:00:00
+Health Union;2021-09;desktop;SDDisplay.NU1624UnbrandedSymp.300;1;1;1;5;4413;1:13:33
+Health Union;2021-09;desktop;SDDisplayAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Health Union;2021-09;mobile;ConditionCenter.NU1559Branded.300;37;35;29;43;1166;0:19:26
+Health Union;2021-09;mobile;ConditionCenter.NU1624UnbrandedSymp.300;44;41;37;78;5001;1:23:21
+Health Union;2021-09;mobile;ConditionCenter.NU1624UnbrandedSymp.320;1;1;1;2;59;0:00:59
+Health Union;2021-09;mobile;HealthUnionPremiumDisplay.SD_1624_v3_Symptom.300;1;1;1;1;0;0:00:00
+Health Union;2021-09;mobile;SDDisplay.NU1559Branded.300;7;7;7;7;0;0:00:00
+Health Union;2021-09;mobile;SDDisplay.NU1624UnbrandedSymp.300;2;2;2;2;148;0:02:28
+Health Union;2021-09;mobile;SDDisplayAV.NU1559Branded.300;4;4;4;4;145;0:02:25
+Health Union;2021-09;mobile;SDDisplayAV.NU1624UnbrandedSymp.160;3;2;2;4;1;0:00:01
+Health Union;2021-09;mobile;SDDisplayAV.NU1624UnbrandedSymp.300;8;7;5;8;0;0:00:00
+Health Union;2021-09;mobile;SDDisplayAV.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Health Union;2021-09;tablet;ConditionCenter.NU1559Branded.160;1;1;1;1;0;0:00:00
+Health Union;2021-09;tablet;ConditionCenter.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Health Union;2021-09;tablet;ConditionCenter.NU1624UnbrandedSymp.300;4;4;3;4;0;0:00:00
+Health Union;2021-09;tablet;SDDisplay.NU1559Branded.300;1;1;1;1;0;0:00:00
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1559Branded.160;13;13;13;193;877;0:14:37
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1559Branded.300;21;21;21;239;1211;0:20:11
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1559Branded.728;14;14;14;166;760;0:12:40
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1623Unbranded50.160;4;4;3;4;0;0:00:00
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1623Unbranded50.300;14;13;13;15;1;0:00:01
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1623Unbranded50.728;13;13;13;15;0;0:00:00
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.160;9;9;9;9;0;0:00:00
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.320;30;30;30;30;0;0:00:00
+Media IQ;2021-09;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.728;12;12;12;13;106;0:01:46
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1559Branded.160;9;9;9;128;558;0:09:18
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1559Branded.300;20;19;18;166;2734;0:45:34
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1559Branded.728;31;27;27;104;341;0:05:41
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1623Unbranded50.160;9;9;9;9;0;0:00:00
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1623Unbranded50.300;16;16;16;18;4;0:00:04
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1623Unbranded50.728;22;22;22;24;913;0:15:13
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.160;7;7;7;7;0;0:00:00
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.300;11;11;11;12;30;0:00:30
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.320;37;37;37;37;0;0:00:00
+Media IQ;2021-09;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.728;25;25;25;25;0;0:00:00
+Media IQ;2021-09;mobile;MiQSDPCrossixSegment.NU1624UnbrandedSymp.320;3;1;0;3;0;0:00:00
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1559Branded.300;19;19;19;25;246;0:04:06
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1623Unbranded50.300;33;24;24;34;812;0:13:32
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.160;6;6;6;6;0;0:00:00
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.300;21;17;17;22;89;0:01:29
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.320;443;391;388;545;9910;2:45:10
+Media IQ;2021-09;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1559Branded.300;133;128;128;139;488;0:08:08
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1559Branded.728;9;9;9;9;0;0:00:00
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1623Unbranded50.300;82;82;82;85;820;0:13:40
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1623Unbranded50.728;6;5;5;6;0;0:00:00
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.300;102;100;100;105;33;0:00:33
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.320;522;464;457;594;12238;3:23:58
+Media IQ;2021-09;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.728;7;7;7;8;0;0:00:00
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1559Branded.160;2;2;2;2;0;0:00:00
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1559Branded.300;5;5;5;5;0;0:00:00
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1559Branded.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.300;9;6;6;9;0;0:00:00
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.320;31;28;28;35;31;0:00:31
+Media IQ;2021-09;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1559Branded.300;3;3;3;3;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1559Branded.728;35;31;31;37;8;0:00:08
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1623Unbranded50.300;4;4;4;4;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1623Unbranded50.728;10;10;10;10;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.300;7;7;7;9;31;0:00:31
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.320;27;15;15;31;1519;0:25:19
+Media IQ;2021-09;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.728;17;17;17;20;1457;0:24:17
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1559Branded.160;23;23;23;201;1533;0:25:33
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1559Branded.300;34;34;34;327;2629;0:43:49
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1559Branded.728;22;22;22;247;1328;0:22:08
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1623Unbranded50.160;19;19;19;19;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1623Unbranded50.300;18;18;18;20;43;0:00:43
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1623Unbranded50.728;14;14;14;14;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.160;18;18;17;19;8;0:00:08
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.300;21;21;21;24;70;0:01:10
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.320;13;13;13;13;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.728;14;14;14;15;56;0:00:56
+Medicx;2021-09;desktop;SDPCustomPatient.NU1559Branded.160;35;34;32;244;1860;0:31:00
+Medicx;2021-09;desktop;SDPCustomPatient.NU1559Branded.300;38;38;38;399;3099;0:51:39
+Medicx;2021-09;desktop;SDPCustomPatient.NU1559Branded.728;26;26;26;305;1672;0:27:52
+Medicx;2021-09;desktop;SDPCustomPatient.NU1623Unbranded50.160;28;28;28;33;135;0:02:15
+Medicx;2021-09;desktop;SDPCustomPatient.NU1623Unbranded50.300;16;16;16;16;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomPatient.NU1623Unbranded50.728;19;17;17;19;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomPatient.NU1624UnbrandedSymp.160;20;20;20;20;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomPatient.NU1624UnbrandedSymp.300;13;13;13;13;0;0:00:00
+Medicx;2021-09;desktop;SDPCustomPatient.NU1624UnbrandedSymp.728;20;19;19;21;27;0:00:27
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1559Branded.160;4;4;4;4;0;0:00:00
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1559Branded.300;26;26;26;28;2065;0:34:25
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1559Branded.728;13;12;12;13;0;0:00:00
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1623Unbranded50.300;35;26;25;35;133;0:02:13
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1623Unbranded50.728;7;7;7;10;13;0:00:13
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.300;19;19;19;20;2;0:00:02
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.320;96;93;92;106;1440;0:24:00
+Medicx;2021-09;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.728;11;10;10;11;0;0:00:00
+Medicx;2021-09;mobile;SDPCustomPatient.NU1559Branded.300;14;14;14;15;352;0:05:52
+Medicx;2021-09;mobile;SDPCustomPatient.NU1559Branded.728;6;6;6;7;81;0:01:21
+Medicx;2021-09;mobile;SDPCustomPatient.NU1623Unbranded50.160;3;1;1;1;1818;0:30:18
+Medicx;2021-09;mobile;SDPCustomPatient.NU1623Unbranded50.300;32;19;19;26;200;0:03:20
+Medicx;2021-09;mobile;SDPCustomPatient.NU1623Unbranded50.728;13;13;13;15;818;0:13:38
+Medicx;2021-09;mobile;SDPCustomPatient.NU1624UnbrandedSymp.300;10;8;8;11;1107;0:18:27
+Medicx;2021-09;mobile;SDPCustomPatient.NU1624UnbrandedSymp.320;46;44;43;50;177;0:02:57
+Medicx;2021-09;mobile;SDPCustomPatient.NU1624UnbrandedSymp.728;5;5;4;5;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomCaregiver.NU1559Branded.300;1;1;1;1;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomCaregiver.NU1623Unbranded50.160;6;5;5;5;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomCaregiver.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomCaregiver.NU1623Unbranded50.728;3;2;2;2;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomPatient.NU1559Branded.728;2;1;1;2;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomPatient.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomPatient.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomPatient.NU1623Unbranded50.728;6;6;6;6;0;0:00:00
+Medicx;2021-09;tablet;SDPCustomPatient.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Media IQ;2021-09;desktop;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;3;1;0;6;9;0:00:09
+Media IQ;2021-09;desktop;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;mobile;MiQCrossixTargeting.SD_1623_v3_50.728;4;2;0;4;0;0:00:00
+Media IQ;2021-09;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;4;1;1;5;289;0:04:49
+Media IQ;2021-09;tablet;MiQCrossixTargeting.SD_1623_v3_50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;tablet;MiQPredictTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+Media IQ;2021-09;tablet;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.728;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-09;desktop;PNT_ROS_Display.SD_1624_v3_Symptom.300;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-09;desktop;ROS.NU1559Branded.300;10;10;10;12;209;0:03:29
+ParkinsonsNewsToday;2021-09;desktop;ROS.NU1559Branded.728;31;30;28;36;1632;0:27:12
+ParkinsonsNewsToday;2021-09;desktop;ROS.NU1624UnbrandedSymp.300;4;3;3;6;891;0:14:51
+ParkinsonsNewsToday;2021-09;desktop;ROS.NU1624UnbrandedSymp.728;26;24;22;30;485;0:08:05
+ParkinsonsNewsToday;2021-09;mobile;ROS.NU1559Branded.300;148;138;135;178;1457;0:24:17
+ParkinsonsNewsToday;2021-09;mobile;ROS.NU1624UnbrandedSymp.300;139;133;131;165;8611;2:23:31
+ParkinsonsNewsToday;2021-09;mobile;ROS.NU1624UnbrandedSymp.728;3;3;2;4;6;0:00:06
+ParkinsonsNewsToday;2021-09;tablet;ROS.NU1559Branded.300;2;2;2;2;0;0:00:00
+ParkinsonsNewsToday;2021-09;tablet;ROS.NU1559Branded.728;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-09;tablet;ROS.NU1624UnbrandedSymp.300;8;8;7;9;27;0:00:27
+ParkinsonsNewsToday;2021-09;tablet;ROS.NU1624UnbrandedSymp.728;2;2;1;3;2;0:00:02
+PulsePoint;2021-09;tablet;PulsePointConditionPopulation.Dermicool_SDP_DTP_Unbranded_50Messaging.300;1;1;1;2;1;0:00:01
+Remedy Health;2021-09;desktop;SDPConditionCenter.NU1559Branded.300;2;2;2;2;141;0:02:21
+Remedy Health;2021-09;desktop;SDPConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-09;desktop;SDPConditionCenter.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-09;desktop;SDPConditionCenter.NU1624UnbrandedSymp.300;6;6;6;6;182;0:03:02
+Remedy Health;2021-09;desktop;SDPConditionCenter.NU1624UnbrandedSymp.728;2;2;1;4;1846;0:30:46
+Remedy Health;2021-09;desktop;SDSDisplayMedia.NU1559Branded.300;11;11;11;12;1537;0:25:37
+Remedy Health;2021-09;desktop;SDSDisplayMedia.NU1559Branded.728;4;4;4;5;200;0:03:20
+Remedy Health;2021-09;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.300;9;9;8;9;2;0:00:02
+Remedy Health;2021-09;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.728;2;2;2;2;665;0:11:05
+Remedy Health;2021-09;mobile;SDPConditionCenter.NU1559Branded.300;17;17;16;18;166;0:02:46
+Remedy Health;2021-09;mobile;SDPConditionCenter.NU1624UnbrandedSymp.300;24;23;21;28;1734;0:28:54
+Remedy Health;2021-09;mobile;SDSDisplayMedia.NU1559Branded.300;26;26;25;28;197;0:03:17
+Remedy Health;2021-09;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.300;33;30;27;41;945;0:15:45
+Remedy Health;2021-09;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.320;16;16;16;19;538;0:08:58
+Remedy Health;2021-09;tablet;SDPConditionCenter.NU1559Branded.300;4;4;4;4;54;0:00:54
+Remedy Health;2021-09;tablet;SDPConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-09;tablet;SDPConditionCenter.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-09;tablet;SDPConditionCenter.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Remedy Health;2021-09;tablet;SDSDisplayMedia.NU1559Branded.300;4;4;4;4;72;0:01:12
+Remedy Health;2021-09;tablet;SDSDisplayMedia.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-09;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Remedy Health;2021-09;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Sharecare;2021-09;desktop;SDPMR.NU1559Branded.160;2;2;2;24;172;0:02:52
+Sharecare;2021-09;desktop;SDPMR.NU1559Branded.300;6;6;6;66;559;0:09:19
+Sharecare;2021-09;desktop;SDPMR.NU1559Branded.728;16;16;16;16;0;0:00:00
+Sharecare;2021-09;desktop;SDPMR.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Sharecare;2021-09;desktop;SDPMR.NU1624UnbrandedSymp.300;6;6;6;6;0;0:00:00
+Sharecare;2021-09;desktop;SDPMR.NU1624UnbrandedSymp.320;12;12;12;12;0;0:00:00
+Sharecare;2021-09;desktop;SDPMR.NU1624UnbrandedSymp.728;16;15;15;17;1709;0:28:29
+Sharecare;2021-09;desktop;SDPPerformanceDisplay.NU1559Branded.1;155;136;132;165;3223;0:53:43
+Sharecare;2021-09;desktop;SDPPerformanceDisplay.NU1559Branded.300;15;15;14;22;315;0:05:15
+Sharecare;2021-09;mobile;SDPMR.NU1559Branded.160;2;2;2;2;0;0:00:00
+Sharecare;2021-09;mobile;SDPMR.NU1559Branded.300;1;1;1;2;0;0:00:00
+Sharecare;2021-09;mobile;SDPMR.NU1559Branded.728;4;4;4;4;0;0:00:00
+Sharecare;2021-09;mobile;SDPMR.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Sharecare;2021-09;mobile;SDPMR.NU1624UnbrandedSymp.300;2;2;2;3;0;0:00:00
+Sharecare;2021-09;mobile;SDPMR.NU1624UnbrandedSymp.320;19;19;18;19;0;0:00:00
+Sharecare;2021-09;mobile;SDPMR.NU1624UnbrandedSymp.728;2;2;2;3;78;0:01:18
+Sharecare;2021-09;mobile;SDPPerformanceDisplay.NU1559Branded.1;831;774;767;1081;48873;13:34:33
+Sharecare;2021-09;mobile;SDPPerformanceDisplay.NU1559Branded.300;44;41;41;73;3706;1:01:46
+Sharecare;2021-09;mobile;SharecarePerformanceDisplay.Dermicool_SDP_DTP_TalkToYourDoctor.1;1;1;0;1;0;0:00:00
+Sharecare;2021-09;tablet;SDPMR.NU1559Branded.728;8;6;6;9;1;0:00:01
+Sharecare;2021-09;tablet;SDPMR.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Sharecare;2021-09;tablet;SDPMR.NU1624UnbrandedSymp.728;7;6;6;8;175;0:02:55
+Sharecare;2021-09;tablet;SDPPerformanceDisplay.NU1559Branded.1;53;46;46;64;3073;0:51:13
+Sharecare;2021-09;tablet;SDPPerformanceDisplay.NU1559Branded.300;1;1;1;1;0;0:00:00
+Swoop;2021-09;desktop;SDAV.NU1559Branded.160;15;14;13;125;984;0:16:24
+Swoop;2021-09;desktop;SDAV.NU1559Branded.300;26;25;24;213;1743;0:29:03
+Swoop;2021-09;desktop;SDAV.NU1559Branded.728;43;40;39;299;3163;0:52:43
+Swoop;2021-09;desktop;SDAV.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Swoop;2021-09;desktop;SDAV.NU1623Unbranded50.300;10;10;10;10;0;0:00:00
+Swoop;2021-09;desktop;SDAV.NU1623Unbranded50.728;21;21;21;22;511;0:08:31
+Swoop;2021-09;desktop;SDAV.NU1624UnbrandedSymp.160;6;6;6;8;8;0:00:08
+Swoop;2021-09;desktop;SDAV.NU1624UnbrandedSymp.300;11;11;11;11;0;0:00:00
+Swoop;2021-09;desktop;SDAV.NU1624UnbrandedSymp.320;7;7;7;7;0;0:00:00
+Swoop;2021-09;desktop;SDAV.NU1624UnbrandedSymp.728;22;17;16;22;0;0:00:00
+Swoop;2021-09;desktop;SDPCustom.NU1559Branded.728;1;1;0;1;0;0:00:00
+Swoop;2021-09;desktop;SDPCustom.NU1623Unbranded50.728;5;1;0;5;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1559Branded.160;2;2;2;2;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1559Branded.300;7;7;7;8;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1559Branded.728;11;11;11;12;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1623Unbranded50.300;5;4;4;6;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1623Unbranded50.728;38;31;31;40;1026;0:17:06
+Swoop;2021-09;mobile;SDAV.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1624UnbrandedSymp.300;3;3;3;3;0;0:00:00
+Swoop;2021-09;mobile;SDAV.NU1624UnbrandedSymp.320;81;60;60;85;35;0:00:35
+Swoop;2021-09;mobile;SDAV.NU1624UnbrandedSymp.728;60;52;52;71;2760;0:46:00
+Swoop;2021-09;mobile;SDPCustom.NU1559Branded.300;9;5;1;9;0;0:00:00
+Swoop;2021-09;mobile;SDPCustom.NU1559Branded.728;1;1;0;1;0;0:00:00
+Swoop;2021-09;mobile;SDPCustom.NU1623Unbranded50.300;3;2;1;3;0;0:00:00
+Swoop;2021-09;mobile;SDPCustom.NU1623Unbranded50.728;5;2;1;6;1021;0:17:01
+Swoop;2021-09;mobile;SDPCustom.NU1624UnbrandedSymp.300;10;3;1;12;141;0:02:21
+Swoop;2021-09;mobile;SDPCustom.NU1624UnbrandedSymp.728;6;5;2;7;1;0:00:01
+Swoop;2021-09;mobile;SwoopSDPCustom.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Swoop;2021-09;tablet;SDAV.NU1559Branded.728;20;19;20;25;1519;0:25:19
+Swoop;2021-09;tablet;SDAV.NU1623Unbranded50.728;23;19;19;25;200;0:03:20
+Swoop;2021-09;tablet;SDAV.NU1624UnbrandedSymp.320;4;4;4;9;1389;0:23:09
+Swoop;2021-09;tablet;SDAV.NU1624UnbrandedSymp.728;29;27;27;31;21;0:00:21
+Swoop;2021-09;tablet;SDPCustom.NU1623Unbranded50.728;3;2;1;4;11;0:00:11
+Swoop;2021-09;tablet;SDPCustom.NU1624UnbrandedSymp.728;1;1;0;1;0;0:00:00
+WebMD;2021-09;desktop;AudienceSDOnly.NU1559Branded.160;1;1;1;2;716;0:11:56
+WebMD;2021-09;desktop;AudienceSDOnly.NU1559Branded.300;13;13;13;13;342;0:05:42
+WebMD;2021-09;desktop;AudienceSDOnly.NU1559Branded.728;17;14;14;25;2003;0:33:23
+WebMD;2021-09;desktop;AudienceSDOnly.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+WebMD;2021-09;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;6;6;5;8;651;0:10:51
+WebMD;2021-09;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;6;6;6;6;0;0:00:00
+WebMD;2021-09;desktop;NUMonographAV.NU1559Branded.728;1;1;0;2;36;0:00:36
+WebMD;2021-09;desktop;RotationalBannerSDConditionCenter.NU1559Branded.160;2;2;2;2;0;0:00:00
+WebMD;2021-09;desktop;RotationalBannerSDConditionCenter.NU1559Branded.300;14;14;13;14;44;0:00:44
+WebMD;2021-09;desktop;RotationalBannerSDConditionCenter.NU1559Branded.728;7;7;6;7;0;0:00:00
+WebMD;2021-09;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;2;1;1;44;124;0:02:04
+WebMD;2021-09;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;16;15;13;27;2131;0:35:31
+WebMD;2021-09;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;9;8;7;14;1923;0:32:03
+WebMD;2021-09;mobile;AudienceSDOnly.NU1559Branded.300;34;34;34;36;1619;0:26:59
+WebMD;2021-09;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;35;29;28;41;3727;1:02:07
+WebMD;2021-09;mobile;AudienceSDOnly.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+WebMD;2021-09;mobile;NUMonographAV.NU1559Branded.300;3;2;1;3;121;0:02:01
+WebMD;2021-09;mobile;NUMonographAV.NU1624UnbrandedSymp.300;5;2;1;4;584;0:09:44
+WebMD;2021-09;mobile;RotationalBannerSDConditionCenter.NU1559Branded.300;19;19;17;20;66;0:01:06
+WebMD;2021-09;mobile;RotationalBannerSDConditionCenter.NU1559Branded.728;1;1;0;5;624;0:10:24
+WebMD;2021-09;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;16;14;14;16;0;0:00:00
+WebMD;2021-09;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.320;20;19;19;21;371;0:06:11
+WebMD;2021-09;tablet;AudienceSDOnly.NU1559Branded.300;2;2;2;2;0;0:00:00
+WebMD;2021-09;tablet;AudienceSDOnly.NU1559Branded.728;3;3;3;3;0;0:00:00
+WebMD;2021-09;tablet;AudienceSDOnly.NU1624UnbrandedSymp.300;1;1;1;2;242;0:04:02
+WebMD;2021-09;tablet;AudienceSDOnly.NU1624UnbrandedSymp.728;5;5;4;7;32;0:00:32
+WebMD;2021-09;tablet;NUMonographAV.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+WebMD;2021-09;tablet;NUMonographAV.NU1624UnbrandedSymp.728;2;2;1;3;271;0:04:31
+WebMD;2021-09;tablet;RotationalBannerSDConditionCenter.NU1559Branded.300;3;2;2;3;0;0:00:00
+WebMD;2021-09;tablet;RotationalBannerSDConditionCenter.NU1559Branded.728;3;3;3;3;0;0:00:00
+WebMD;2021-09;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+WebMD;2021-09;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;3;2;1;3;0;0:00:00
+Zeta;2021-09;desktop;SDPCrossix.NU1559Branded.160;39;39;38;448;2181;0:36:21
+Zeta;2021-09;desktop;SDPCrossix.NU1559Branded.300;62;62;62;712;3149;0:52:29
+Zeta;2021-09;desktop;SDPCrossix.NU1559Branded.728;59;59;59;668;3105;0:51:45
+Zeta;2021-09;desktop;SDPCrossix.NU1623Unbranded50.160;35;35;34;41;139;0:02:19
+Zeta;2021-09;desktop;SDPCrossix.NU1623Unbranded50.300;38;38;38;46;176;0:02:56
+Zeta;2021-09;desktop;SDPCrossix.NU1623Unbranded50.728;29;29;29;34;94;0:01:34
+Zeta;2021-09;desktop;SDPCrossix.NU1624UnbrandedSymp.160;29;29;29;34;84;0:01:24
+Zeta;2021-09;desktop;SDPCrossix.NU1624UnbrandedSymp.300;38;38;38;43;122;0:02:02
+Zeta;2021-09;desktop;SDPCrossix.NU1624UnbrandedSymp.320;44;43;43;45;14;0:00:14
+Zeta;2021-09;desktop;SDPCrossix.NU1624UnbrandedSymp.728;34;33;33;37;82;0:01:22
+Zeta;2021-09;desktop;SDPSwoop.NU1624UnbrandedSymp.320;2;1;1;2;0;0:00:00
+Zeta;2021-09;mobile;SDPCrossix.NU1559Branded.160;4;4;4;4;0;0:00:00
+Zeta;2021-09;mobile;SDPCrossix.NU1559Branded.300;11;11;11;15;32;0:00:32
+Zeta;2021-09;mobile;SDPCrossix.NU1559Branded.728;5;5;5;5;0;0:00:00
+Zeta;2021-09;mobile;SDPCrossix.NU1623Unbranded50.160;5;5;5;6;0;0:00:00
+Zeta;2021-09;mobile;SDPCrossix.NU1623Unbranded50.300;35;17;17;25;233;0:03:53
+Zeta;2021-09;mobile;SDPCrossix.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Zeta;2021-09;mobile;SDPCrossix.NU1624UnbrandedSymp.160;4;4;4;4;0;0:00:00
+Zeta;2021-09;mobile;SDPCrossix.NU1624UnbrandedSymp.300;17;15;15;19;1528;0:25:28
+Zeta;2021-09;mobile;SDPCrossix.NU1624UnbrandedSymp.320;1038;831;821;1173;23180;6:26:20
+Zeta;2021-09;mobile;SDPCrossix.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-09;mobile;SDPSwoop.NU1624UnbrandedSymp.320;3;3;1;3;0;0:00:00
+Zeta;2021-09;tablet;SDPCrossix.NU1559Branded.160;1;1;1;1;0;0:00:00
+Zeta;2021-09;tablet;SDPCrossix.NU1559Branded.300;4;4;4;4;0;0:00:00
+Zeta;2021-09;tablet;SDPCrossix.NU1559Branded.728;2;2;2;2;0;0:00:00
+Zeta;2021-09;tablet;SDPCrossix.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Zeta;2021-09;tablet;SDPCrossix.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Zeta;2021-09;tablet;SDPCrossix.NU1624UnbrandedSymp.320;52;47;46;65;998;0:16:38
+Zeta;2021-09;tablet;SDPSwoop.NU1624UnbrandedSymp.320;1;1;0;2;1745;0:29:05
+Acuity;2021-10;desktop;AcuityCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+Adtheorent;2021-10;desktop;MTPSiteRT.NU1559Branded.160;19;19;18;124;1190;0:19:50
+Adtheorent;2021-10;desktop;MTPSiteRT.NU1559Branded.300;42;42;42;102;907;0:15:07
+Adtheorent;2021-10;desktop;MTPSiteRT.NU1559Branded.728;50;50;50;175;1262;0:21:02
+Adtheorent;2021-10;desktop;N.comSiteRT.NU1559Branded.160;18;18;17;126;1172;0:19:32
+Adtheorent;2021-10;desktop;N.comSiteRT.NU1559Branded.300;56;56;54;139;1072;0:17:52
+Adtheorent;2021-10;desktop;N.comSiteRT.NU1559Branded.728;46;46;44;165;1318;0:21:58
+Adtheorent;2021-10;mobile;MTPSiteRT.NU1559Branded.160;2;2;2;2;0;0:00:00
+Adtheorent;2021-10;mobile;MTPSiteRT.NU1559Branded.300;13;13;13;14;155;0:02:35
+Adtheorent;2021-10;mobile;MTPSiteRT.NU1559Branded.728;22;22;22;22;0;0:00:00
+Adtheorent;2021-10;mobile;N.comSiteRT.NU1559Branded.160;4;4;4;4;0;0:00:00
+Adtheorent;2021-10;mobile;N.comSiteRT.NU1559Branded.300;20;20;20;20;0;0:00:00
+Adtheorent;2021-10;mobile;N.comSiteRT.NU1559Branded.728;19;19;19;19;0;0:00:00
+Adtheorent;2021-10;tablet;MTPSiteRT.NU1559Branded.160;2;2;2;2;0;0:00:00
+Adtheorent;2021-10;tablet;MTPSiteRT.NU1559Branded.300;1;1;1;1;0;0:00:00
+Adtheorent;2021-10;tablet;MTPSiteRT.NU1559Branded.728;8;8;8;8;0;0:00:00
+Adtheorent;2021-10;tablet;N.comSiteRT.NU1559Branded.160;2;2;2;2;0;0:00:00
+Adtheorent;2021-10;tablet;N.comSiteRT.NU1559Branded.300;2;2;2;2;0;0:00:00
+Adtheorent;2021-10;tablet;N.comSiteRT.NU1559Branded.728;8;8;8;8;0;0:00:00
+Aptus Health;2021-10;desktop;DistributionDTC.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Aptus Health;2021-10;desktop;DistributionDTC.NU1715.1;1;1;1;1;0;0:00:00
+Aptus Health;2021-10;mobile;AptusDermicoolLTCDTP.NU1545.320x50;3;2;1;2;0;0:00:00
+Aptus Health;2021-10;mobile;AptusDermicoolLTCHCP.NU1831.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-10;mobile;AptusDermicoolRetailDTP.NU1712.320x50;1;1;0;1;0;0:00:00
+Aptus Health;2021-10;mobile;AptusDermicoolRetailDTP.NU1714.300x250;1;1;1;1;0;0:00:00
+Aptus Health;2021-10;mobile;AptusDermicoolRetailDTP.NU1715.320x50;1;1;1;1;0;0:00:00
+Aptus Health;2021-10;mobile;DistributionDTC.NU1546.1;17;16;8;17;8;0:00:08
+Aptus Health;2021-10;mobile;DistributionDTC.NU1623Unbranded50.300;14;7;2;6;0;0:00:00
+Aptus Health;2021-10;mobile;DistributionDTC.NU1624UnbrandedSymp.300;10;7;3;14;26;0:00:26
+Aptus Health;2021-10;mobile;DistributionDTC.NU1624UnbrandedSymp.320;130;74;41;138;1635;0:27:15
+Aptus Health;2021-10;mobile;DistributionDTC.NU1715.1;68;54;28;77;67;0:01:07
+Aptus Health;2021-10;tablet;DistributionDTC.NU1546.1;1;1;0;1;0;0:00:00
+Aptus Health;2021-10;tablet;DistributionDTC.NU1624UnbrandedSymp.320;3;2;1;3;0;0:00:00
+Aptus Health;2021-10;tablet;DistributionDTC.NU1715.1;2;2;0;2;0;0:00:00
+Emodo;2021-10;desktop;SDAPP.NU1559Branded.300;15;15;15;136;1079;0:17:59
+Emodo;2021-10;desktop;SDAPP.NU1559Branded.728;492;481;466;724;17549;4:52:29
+Emodo;2021-10;desktop;SDAPP.NU1623Unbranded50.300;2;2;2;3;27;0:00:27
+Emodo;2021-10;desktop;SDAPP.NU1623Unbranded50.728;589;565;533;645;15420;4:17:00
+Emodo;2021-10;desktop;SDAPP.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Emodo;2021-10;desktop;SDAPP.NU1624UnbrandedSymp.320;16;15;15;16;0;0:00:00
+Emodo;2021-10;desktop;SDAPP.NU1624UnbrandedSymp.728;562;528;493;602;9728;2:42:08
+Emodo;2021-10;desktop;SDAPP.NU2333SpeakUp.320;2;2;2;2;0;0:00:00
+Emodo;2021-10;mobile;SDAPP.NU1559Branded.300;31;29;29;32;1;0:00:01
+Emodo;2021-10;mobile;SDAPP.NU1559Branded.728;6;6;6;6;0;0:00:00
+Emodo;2021-10;mobile;SDAPP.NU1623Unbranded50.728;12;11;10;13;106;0:01:46
+Emodo;2021-10;mobile;SDAPP.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Emodo;2021-10;mobile;SDAPP.NU1624UnbrandedSymp.320;1693;1604;1584;1861;45675;12:41:15
+Emodo;2021-10;mobile;SDAPP.NU1624UnbrandedSymp.728;16;15;15;16;0;0:00:00
+Emodo;2021-10;mobile;SDAPP.NU2333SpeakUp.320;230;222;222;247;6568;1:49:28
+Emodo;2021-10;tablet;SDAPP.NU1559Branded.300;1;1;1;1;0;0:00:00
+Emodo;2021-10;tablet;SDAPP.NU1559Branded.728;258;250;242;293;11363;3:09:23
+Emodo;2021-10;tablet;SDAPP.NU1623Unbranded50.728;390;369;359;433;16494;4:34:54
+Emodo;2021-10;tablet;SDAPP.NU1624UnbrandedSymp.320;10;10;9;10;0;0:00:00
+Emodo;2021-10;tablet;SDAPP.NU1624UnbrandedSymp.728;310;294;279;341;7609;2:06:49
+Emodo;2021-10;tablet;SDAPP.NU2333SpeakUp.320;1;1;1;1;0;0:00:00
+Facebook;2021-10;desktop;FBNU1770.FBNU1770.1;6;4;3;8;1579;0:26:19
+Facebook;2021-10;desktop;FBNU1795.FBNU1795.1;3;3;0;4;14;0:00:14
+Facebook;2021-10;desktop;FBNU1796.FBNU1796.1;28;5;1;116;6898;1:54:58
+Facebook;2021-10;mobile;FBNU1770.FBNU1770.1;11516;7108;6959;8179;157060;43:37:40
+Facebook;2021-10;mobile;FBNU1795.FBNU1795.1;295;279;265;335;3120;0:52:00
+Facebook;2021-10;mobile;FBNU1796.FBNU1796.1;82;67;61;72;170;0:02:50
+Facebook;2021-10;tablet;FBNU1770.FBNU1770.1;1550;1408;1378;1601;9678;2:41:18
+Facebook;2021-10;tablet;FBNU1795.FBNU1795.1;103;100;93;108;612;0:10:12
+Facebook;2021-10;tablet;FBNU1796.FBNU1796.1;13;13;13;13;0;0:00:00
+GoodRx;2021-10;desktop;BSDermicool.NU1559Branded.728;6;6;5;13;523;0:08:43
+GoodRx;2021-10;desktop;BSDermicoolQuetiapine.NU1559Branded.160;4;4;4;4;31;0:00:31
+GoodRx;2021-10;desktop;BSDermicoolQuetiapine.NU1559Branded.728;9;9;8;9;0;0:00:00
+GoodRx;2021-10;desktop;BSDermicoolSeroquel.NU1559Branded.728;1;1;0;1;0;0:00:00
+GoodRx;2021-10;desktop;BSDermicoolSsias.NU1559Branded.160;2;2;2;2;0;0:00:00
+GoodRx;2021-10;tablet;BSDermicool.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-10;tablet;BSDermicoolQuetiapine.NU1559Branded.728;1;1;1;1;0;0:00:00
+GoodRx;2021-10;tablet;BSDermicoolSsias.NU1559Branded.728;1;1;1;1;0;0:00:00
+Healthline;2021-10;desktop;AudienceSDOnly.NU1559Branded.300;4;4;4;4;0;0:00:00
+Healthline;2021-10;desktop;AudienceSDOnly.NU1559Branded.728;2;2;1;2;0;0:00:00
+Healthline;2021-10;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Healthline;2021-10;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Healthline;2021-10;mobile;AudienceSDOnly.NU1559Branded.300;21;20;20;22;2181;0:36:21
+Healthline;2021-10;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;13;13;13;13;0;0:00:00
+Healthline;2021-10;mobile;AudienceSDOnly.NU1624UnbrandedSymp.320;11;11;11;11;2;0:00:02
+Healthline;2021-10;mobile;AudienceSDOnly.NU2333SpeakUp.320;8;8;8;8;0;0:00:00
+Healthline;2021-10;tablet;AudienceSDOnly.NU1559Branded.300;2;2;2;2;0;0:00:00
+Health Union;2021-10;desktop;ConditionCenter.NU1559Branded.160;5;5;4;5;0;0:00:00
+Health Union;2021-10;desktop;ConditionCenter.NU1559Branded.300;10;10;10;13;827;0:13:47
+Health Union;2021-10;desktop;ConditionCenter.NU1559Branded.728;7;7;6;13;520;0:08:40
+Health Union;2021-10;desktop;ConditionCenter.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Health Union;2021-10;desktop;ConditionCenter.NU1624UnbrandedSymp.300;11;11;11;11;180;0:03:00
+Health Union;2021-10;desktop;ConditionCenter.NU1624UnbrandedSymp.728;7;6;5;9;968;0:16:08
+Health Union;2021-10;desktop;SDDisplay.NU1624UnbrandedSymp.300;1;1;1;3;299;0:04:59
+Health Union;2021-10;desktop;SDDisplay.NU1624UnbrandedSymp.728;1;1;1;1;181;0:03:01
+Health Union;2021-10;desktop;SDDisplayAV.NU1559Branded.160;2;2;2;2;0;0:00:00
+Health Union;2021-10;desktop;SDDisplayAV.NU1624UnbrandedSymp.300;2;1;1;2;0;0:00:00
+Health Union;2021-10;desktop;SDDisplayAV.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Health Union;2021-10;mobile;ConditionCenter.NU1559Branded.160;1;1;1;2;123;0:02:03
+Health Union;2021-10;mobile;ConditionCenter.NU1559Branded.300;33;31;31;45;1074;0:17:54
+Health Union;2021-10;mobile;ConditionCenter.NU1624UnbrandedSymp.300;34;34;31;39;2139;0:35:39
+Health Union;2021-10;mobile;ConditionCenter.NU1624UnbrandedSymp.320;3;3;3;3;255;0:04:15
+Health Union;2021-10;mobile;SDDisplay.NU1559Branded.300;3;3;2;3;0;0:00:00
+Health Union;2021-10;mobile;SDDisplay.NU1624UnbrandedSymp.300;3;3;2;3;94;0:01:34
+Health Union;2021-10;mobile;SDDisplay.NU1624UnbrandedSymp.320;2;2;2;3;539;0:08:59
+Health Union;2021-10;mobile;SDDisplayAV.NU1559Branded.300;3;3;3;3;0;0:00:00
+Health Union;2021-10;mobile;SDDisplayAV.NU1624UnbrandedSymp.300;4;4;4;5;39;0:00:39
+Health Union;2021-10;mobile;SDDisplayAV.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Health Union;2021-10;tablet;ConditionCenter.NU1559Branded.160;2;2;2;2;0;0:00:00
+Health Union;2021-10;tablet;ConditionCenter.NU1559Branded.300;14;12;10;16;1086;0:18:06
+Health Union;2021-10;tablet;ConditionCenter.NU1559Branded.728;4;4;3;6;264;0:04:24
+Health Union;2021-10;tablet;ConditionCenter.NU1624UnbrandedSymp.300;7;7;7;8;10;0:00:10
+Health Union;2021-10;tablet;SDDisplay.NU1559Branded.300;3;2;1;3;0;0:00:00
+Health Union;2021-10;tablet;SDDisplayAV.NU1559Branded.160;1;1;1;1;0;0:00:00
+Health Union;2021-10;tablet;SDDisplayAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1559Branded.160;5;5;5;54;233;0:03:53
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1559Branded.300;18;18;18;215;1067;0:17:47
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1559Branded.728;17;17;17;137;638;0:10:38
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1623Unbranded50.160;6;6;6;6;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1623Unbranded50.300;28;28;28;28;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1623Unbranded50.728;13;13;13;15;193;0:03:13
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.160;8;8;8;8;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.300;16;16;16;16;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.320;48;47;47;48;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU1624UnbrandedSymp.728;11;11;11;11;0;0:00:00
+Media IQ;2021-10;desktop;SDPCrossixSegment.NU2333SpeakUp.320;1;1;1;1;0;0:00:00
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1559Branded.160;8;8;8;64;275;0:04:35
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1559Branded.300;14;13;12;117;577;0:09:37
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1559Branded.728;22;22;22;234;1009;0:16:49
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1623Unbranded50.160;10;10;10;10;0;0:00:00
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1623Unbranded50.300;14;14;14;14;0;0:00:00
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1623Unbranded50.728;36;34;32;41;491;0:08:11
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.160;10;10;10;10;0;0:00:00
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.300;22;22;22;26;154;0:02:34
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.320;41;40;40;42;220;0:03:40
+Media IQ;2021-10;desktop;SDPSwoopSegment.NU1624UnbrandedSymp.728;42;41;41;42;0;0:00:00
+Media IQ;2021-10;desktop;TVRT.NU1559Branded.160;33;33;32;279;1396;0:23:16
+Media IQ;2021-10;desktop;TVRT.NU1559Branded.300;399;397;396;705;1778;0:29:38
+Media IQ;2021-10;desktop;TVRT.NU1559Branded.728;102;96;95;315;1273;0:21:13
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1559Branded.160;2;2;2;2;0;0:00:00
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1559Branded.300;28;28;28;31;6;0:00:06
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1559Branded.728;1;1;1;1;0;0:00:00
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1623Unbranded50.300;50;48;48;51;1752;0:29:12
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1623Unbranded50.728;2;2;2;2;0;0:00:00
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.300;32;32;32;32;0;0:00:00
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU1624UnbrandedSymp.320;369;323;317;433;15028;4:10:28
+Media IQ;2021-10;mobile;SDPCrossixSegment.NU2333SpeakUp.320;2;2;2;2;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1559Branded.300;114;104;102;126;4458;1:14:18
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1559Branded.728;4;4;4;4;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1623Unbranded50.160;2;2;2;2;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1623Unbranded50.300;176;174;174;178;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1623Unbranded50.728;18;15;15;15;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.300;163;162;162;168;165;0:02:45
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.320;780;661;655;894;21374;5:56:14
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU1624UnbrandedSymp.728;18;15;15;21;35;0:00:35
+Media IQ;2021-10;mobile;SDPSwoopSegment.NU2333SpeakUp.320;27;25;25;29;46;0:00:46
+Media IQ;2021-10;mobile;TVRT.NU1559Branded.160;3;3;3;3;0;0:00:00
+Media IQ;2021-10;mobile;TVRT.NU1559Branded.300;436;428;427;552;2190;0:36:30
+Media IQ;2021-10;mobile;TVRT.NU1559Branded.728;65;65;65;120;210;0:03:30
+Media IQ;2021-10;tablet;SDPCrossixSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-10;tablet;SDPCrossixSegment.NU1559Branded.300;2;2;2;2;0;0:00:00
+Media IQ;2021-10;tablet;SDPCrossixSegment.NU1623Unbranded50.300;9;8;8;9;0;0:00:00
+Media IQ;2021-10;tablet;SDPCrossixSegment.NU1623Unbranded50.728;1;1;1;2;0;0:00:00
+Media IQ;2021-10;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.300;7;7;7;7;0;0:00:00
+Media IQ;2021-10;tablet;SDPCrossixSegment.NU1624UnbrandedSymp.320;42;40;39;53;2671;0:44:31
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1559Branded.300;3;3;3;3;0;0:00:00
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1559Branded.728;10;9;9;10;0;0:00:00
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1623Unbranded50.160;2;2;2;3;454;0:07:34
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1623Unbranded50.300;6;6;6;6;0;0:00:00
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1623Unbranded50.728;32;30;30;34;1220;0:20:20
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.160;4;4;4;4;0;0:00:00
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.300;5;5;5;5;0;0:00:00
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.320;25;23;22;25;29;0:00:29
+Media IQ;2021-10;tablet;SDPSwoopSegment.NU1624UnbrandedSymp.728;27;24;24;29;1595;0:26:35
+Media IQ;2021-10;tablet;TVRT.NU1559Branded.160;1;1;1;1;0;0:00:00
+Media IQ;2021-10;tablet;TVRT.NU1559Branded.300;33;32;32;53;56;0:00:56
+Media IQ;2021-10;tablet;TVRT.NU1559Branded.728;19;19;19;23;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1559Branded.160;30;30;29;294;2345;0:39:05
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1559Branded.300;28;28;28;241;1898;0:31:38
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1559Branded.728;29;29;29;383;2270;0:37:50
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1623Unbranded50.160;14;14;14;15;38;0:00:38
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1623Unbranded50.300;13;13;13;13;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1623Unbranded50.728;16;16;16;17;16;0:00:16
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.160;11;11;11;13;65;0:01:05
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.300;15;15;15;15;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.320;8;8;8;8;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomCaregiver.NU1624UnbrandedSymp.728;23;23;23;23;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomPatient.NU1559Branded.160;23;23;23;213;1952;0:32:32
+Medicx;2021-10;desktop;SDPCustomPatient.NU1559Branded.300;22;22;22;195;1564;0:26:04
+Medicx;2021-10;desktop;SDPCustomPatient.NU1559Branded.728;34;34;34;385;2188;0:36:28
+Medicx;2021-10;desktop;SDPCustomPatient.NU1623Unbranded50.160;19;19;19;20;27;0:00:27
+Medicx;2021-10;desktop;SDPCustomPatient.NU1623Unbranded50.300;22;22;22;23;28;0:00:28
+Medicx;2021-10;desktop;SDPCustomPatient.NU1623Unbranded50.728;19;19;19;19;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomPatient.NU1624UnbrandedSymp.160;18;18;18;19;27;0:00:27
+Medicx;2021-10;desktop;SDPCustomPatient.NU1624UnbrandedSymp.300;17;17;17;18;27;0:00:27
+Medicx;2021-10;desktop;SDPCustomPatient.NU1624UnbrandedSymp.320;6;6;6;6;0;0:00:00
+Medicx;2021-10;desktop;SDPCustomPatient.NU1624UnbrandedSymp.728;21;21;21;22;27;0:00:27
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1559Branded.300;69;67;67;73;892;0:14:52
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1559Branded.728;56;45;44;69;1519;0:25:19
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1623Unbranded50.300;76;63;62;73;14;0:00:14
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1623Unbranded50.728;48;41;39;58;1778;0:29:38
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.300;60;57;57;72;2252;0:37:32
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.320;33;31;31;36;145;0:02:25
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU1624UnbrandedSymp.728;40;38;36;44;497;0:08:17
+Medicx;2021-10;mobile;SDPCustomCaregiver.NU2333SpeakUp.320;5;5;4;5;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomPatient.NU1559Branded.160;2;2;2;2;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomPatient.NU1559Branded.300;13;13;13;13;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomPatient.NU1559Branded.728;10;10;10;11;34;0:00:34
+Medicx;2021-10;mobile;SDPCustomPatient.NU1623Unbranded50.300;24;22;22;25;1444;0:24:04
+Medicx;2021-10;mobile;SDPCustomPatient.NU1623Unbranded50.728;5;5;5;5;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomPatient.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomPatient.NU1624UnbrandedSymp.300;10;10;10;11;115;0:01:55
+Medicx;2021-10;mobile;SDPCustomPatient.NU1624UnbrandedSymp.320;35;34;34;39;69;0:01:09
+Medicx;2021-10;mobile;SDPCustomPatient.NU1624UnbrandedSymp.728;15;14;14;15;0;0:00:00
+Medicx;2021-10;mobile;SDPCustomPatient.NU2333SpeakUp.320;13;13;13;14;584;0:09:44
+Medicx;2021-10;tablet;SDPCustomCaregiver.NU1559Branded.160;1;1;1;1;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomCaregiver.NU1559Branded.728;2;2;2;2;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomCaregiver.NU1623Unbranded50.300;2;2;2;2;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomCaregiver.NU1623Unbranded50.728;4;4;4;7;1655;0:27:35
+Medicx;2021-10;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.320;2;2;2;2;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomCaregiver.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomPatient.NU1559Branded.728;1;1;1;1;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomPatient.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomPatient.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Medicx;2021-10;tablet;SDPCustomPatient.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Media IQ;2021-10;desktop;MiQCrossixTargeting.Dermicool_SDP_DTP_Unbranded_50Messaging.728;1;1;1;1;0;0:00:00
+Media IQ;2021-10;desktop;MiQPredictTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;1;1;1;1;0;0:00:00
+Media IQ;2021-10;mobile;MiQCrossixTargeting.SD_1623_v3_50.728;1;1;1;1;0;0:00:00
+Media IQ;2021-10;mobile;MiQCrossixTargeting.Dermicool_SDP_DTP_TalkToYourDoctor.728;2;2;1;2;0;0:00:00
+Media IQ;2021-10;mobile;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.728;4;1;1;4;0;0:00:00
+Media IQ;2021-10;tablet;MiQPredictTargeting.Dermicool_SDP_DTP_Unbranded_Symptom.728;10;1;1;12;200;0:03:20
+ParkinsonsNewsToday;2021-10;desktop;ROS.NU1559Branded.300;12;12;10;12;0;0:00:00
+ParkinsonsNewsToday;2021-10;desktop;ROS.NU1559Branded.728;19;19;19;19;893;0:14:53
+ParkinsonsNewsToday;2021-10;desktop;ROS.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-10;desktop;ROS.NU1624UnbrandedSymp.300;13;12;11;16;1571;0:26:11
+ParkinsonsNewsToday;2021-10;desktop;ROS.NU1624UnbrandedSymp.728;40;38;36;45;1394;0:23:14
+ParkinsonsNewsToday;2021-10;mobile;ROS.NU1559Branded.300;82;79;72;90;3537;0:58:57
+ParkinsonsNewsToday;2021-10;mobile;ROS.NU1623Unbranded50.300;2;1;1;1;0;0:00:00
+ParkinsonsNewsToday;2021-10;mobile;ROS.NU1624UnbrandedSymp.300;129;126;124;156;8054;2:14:14
+ParkinsonsNewsToday;2021-10;tablet;ROS.NU1559Branded.300;10;7;7;10;1131;0:18:51
+ParkinsonsNewsToday;2021-10;tablet;ROS.NU1559Branded.728;13;9;9;15;256;0:04:16
+ParkinsonsNewsToday;2021-10;tablet;ROS.NU1624UnbrandedSymp.300;14;11;11;20;1716;0:28:36
+ParkinsonsNewsToday;2021-10;tablet;ROS.NU1624UnbrandedSymp.728;11;10;10;11;0;0:00:00
+PulsePoint;2021-10;mobile;PulsePointConditionPopulation.Dermicool_SDP_DTP_TalkToYourDoctor.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-10;desktop;SDPConditionCenter.NU1559Branded.300;2;2;2;2;279;0:04:39
+Remedy Health;2021-10;desktop;SDPConditionCenter.NU1559Branded.728;1;1;1;1;0;0:00:00
+Remedy Health;2021-10;desktop;SDPConditionCenter.NU1624UnbrandedSymp.300;6;6;5;6;345;0:05:45
+Remedy Health;2021-10;desktop;SDSDisplayMedia.NU1559Branded.300;5;4;3;5;0;0:00:00
+Remedy Health;2021-10;desktop;SDSDisplayMedia.NU1559Branded.728;7;6;6;7;0;0:00:00
+Remedy Health;2021-10;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.300;4;4;4;9;1983;0:33:03
+Remedy Health;2021-10;desktop;SDSDisplayMedia.NU1624UnbrandedSymp.728;1;1;1;2;67;0:01:07
+Remedy Health;2021-10;mobile;SDPConditionCenter.NU1559Branded.300;8;8;8;11;207;0:03:27
+Remedy Health;2021-10;mobile;SDPConditionCenter.NU1624UnbrandedSymp.300;10;10;9;10;155;0:02:35
+Remedy Health;2021-10;mobile;SDPConditionCenter.NU1624UnbrandedSymp.320;1;1;1;1;0;0:00:00
+Remedy Health;2021-10;mobile;SDSDisplayMedia.NU1559Branded.300;11;11;11;12;13;0:00:13
+Remedy Health;2021-10;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.300;18;17;16;28;4116;1:08:36
+Remedy Health;2021-10;mobile;SDSDisplayMedia.NU1624UnbrandedSymp.320;10;8;7;12;31;0:00:31
+Remedy Health;2021-10;mobile;SDSDisplayMedia.NU2333SpeakUp.320;2;2;2;3;39;0:00:39
+Remedy Health;2021-10;tablet;SDPConditionCenter.NU1559Branded.300;6;5;5;7;682;0:11:22
+Remedy Health;2021-10;tablet;SDPConditionCenter.NU1559Branded.728;4;4;4;4;0;0:00:00
+Remedy Health;2021-10;tablet;SDPConditionCenter.NU1624UnbrandedSymp.300;2;2;2;2;0;0:00:00
+Remedy Health;2021-10;tablet;SDPConditionCenter.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Remedy Health;2021-10;tablet;SDSDisplayMedia.NU1559Branded.300;4;4;4;4;0;0:00:00
+Remedy Health;2021-10;tablet;SDSDisplayMedia.NU1559Branded.728;2;2;2;2;0;0:00:00
+Remedy Health;2021-10;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Remedy Health;2021-10;tablet;SDSDisplayMedia.NU1624UnbrandedSymp.728;3;2;2;6;572;0:09:32
+Sharecare;2021-10;desktop;SDPMR.NU1559Branded.160;5;5;5;27;177;0:02:57
+Sharecare;2021-10;desktop;SDPMR.NU1559Branded.300;6;6;6;56;433;0:07:13
+Sharecare;2021-10;desktop;SDPMR.NU1559Branded.728;12;12;12;41;168;0:02:48
+Sharecare;2021-10;desktop;SDPMR.NU1624UnbrandedSymp.160;3;3;3;3;0;0:00:00
+Sharecare;2021-10;desktop;SDPMR.NU1624UnbrandedSymp.300;5;5;5;5;0;0:00:00
+Sharecare;2021-10;desktop;SDPMR.NU1624UnbrandedSymp.320;14;13;13;14;0;0:00:00
+Sharecare;2021-10;desktop;SDPMR.NU1624UnbrandedSymp.728;10;10;10;13;435;0:07:15
+Sharecare;2021-10;desktop;SDPPerformanceDisplay.NU1559Branded.1;151;143;138;166;7723;2:08:43
+Sharecare;2021-10;desktop;SDPPerformanceDisplay.NU1559Branded.300;7;5;5;7;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU1559Branded.160;4;4;4;4;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU1559Branded.300;2;2;2;2;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU1559Branded.728;5;5;5;5;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU1624UnbrandedSymp.320;32;30;30;34;128;0:02:08
+Sharecare;2021-10;mobile;SDPMR.NU1624UnbrandedSymp.728;5;5;5;5;0;0:00:00
+Sharecare;2021-10;mobile;SDPMR.NU2333SpeakUp.320;5;5;5;5;0;0:00:00
+Sharecare;2021-10;mobile;SDPPerformanceDisplay.NU1559Branded.1;811;756;749;993;41095;11:24:55
+Sharecare;2021-10;mobile;SDPPerformanceDisplay.NU1559Branded.300;36;36;36;50;3779;1:02:59
+Sharecare;2021-10;tablet;SDPMR.NU1559Branded.300;1;1;1;1;0;0:00:00
+Sharecare;2021-10;tablet;SDPMR.NU1559Branded.728;13;12;12;22;4049;1:07:29
+Sharecare;2021-10;tablet;SDPMR.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+Sharecare;2021-10;tablet;SDPMR.NU1624UnbrandedSymp.320;17;16;16;19;317;0:05:17
+Sharecare;2021-10;tablet;SDPMR.NU1624UnbrandedSymp.728;13;13;13;18;27;0:00:27
+Sharecare;2021-10;tablet;SDPMR.NU2333SpeakUp.320;2;2;2;2;0;0:00:00
+Sharecare;2021-10;tablet;SDPPerformanceDisplay.NU1559Branded.1;45;36;36;52;4904;1:21:44
+Sharecare;2021-10;tablet;SDPPerformanceDisplay.NU1559Branded.300;1;1;1;2;13;0:00:13
+Swoop;2021-10;desktop;SDAV.NU1559Branded.160;5;5;5;41;358;0:05:58
+Swoop;2021-10;desktop;SDAV.NU1559Branded.300;3;3;3;33;300;0:05:00
+Swoop;2021-10;desktop;SDAV.NU1559Branded.728;16;15;13;72;378;0:06:18
+Swoop;2021-10;desktop;SDAV.NU1623Unbranded50.160;5;5;5;7;10;0:00:10
+Swoop;2021-10;desktop;SDAV.NU1623Unbranded50.300;9;9;9;9;0;0:00:00
+Swoop;2021-10;desktop;SDAV.NU1623Unbranded50.728;15;15;15;15;0;0:00:00
+Swoop;2021-10;desktop;SDAV.NU1624UnbrandedSymp.160;2;2;2;2;0;0:00:00
+Swoop;2021-10;desktop;SDAV.NU1624UnbrandedSymp.300;8;8;8;8;0;0:00:00
+Swoop;2021-10;desktop;SDAV.NU1624UnbrandedSymp.320;8;8;8;8;0;0:00:00
+Swoop;2021-10;desktop;SDAV.NU1624UnbrandedSymp.728;17;17;17;17;0;0:00:00
+Swoop;2021-10;desktop;SDPCustom.NU1623Unbranded50.728;1;1;0;1;0;0:00:00
+Swoop;2021-10;mobile;SDAV.NU1559Branded.728;1;1;1;1;0;0:00:00
+Swoop;2021-10;mobile;SDAV.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Swoop;2021-10;mobile;SDAV.NU1623Unbranded50.728;19;16;16;24;561;0:09:21
+Swoop;2021-10;mobile;SDAV.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Swoop;2021-10;mobile;SDAV.NU1624UnbrandedSymp.320;89;58;57;99;2337;0:38:57
+Swoop;2021-10;mobile;SDAV.NU1624UnbrandedSymp.728;17;14;11;21;1007;0:16:47
+Swoop;2021-10;mobile;SDPCustom.NU1559Branded.300;3;2;0;3;0;0:00:00
+Swoop;2021-10;mobile;SDPCustom.NU1623Unbranded50.728;3;2;1;3;0;0:00:00
+Swoop;2021-10;mobile;SDPCustom.NU1624UnbrandedSymp.320;1;1;0;1;0;0:00:00
+Swoop;2021-10;mobile;SDPCustom.NU1624UnbrandedSymp.728;5;3;3;5;0;0:00:00
+Swoop;2021-10;tablet;SDAV.NU1559Branded.160;1;1;1;1;0;0:00:00
+Swoop;2021-10;tablet;SDAV.NU1559Branded.300;1;1;1;1;0;0:00:00
+Swoop;2021-10;tablet;SDAV.NU1559Branded.728;18;12;12;19;1438;0:23:58
+Swoop;2021-10;tablet;SDAV.NU1623Unbranded50.728;8;8;8;10;10;0:00:10
+Swoop;2021-10;tablet;SDAV.NU1624UnbrandedSymp.320;3;2;2;5;36;0:00:36
+Swoop;2021-10;tablet;SDAV.NU1624UnbrandedSymp.728;5;4;3;5;0;0:00:00
+WebMD;2021-10;desktop;AudienceSDOnly.NU1559Branded.160;5;5;4;5;88;0:01:28
+WebMD;2021-10;desktop;AudienceSDOnly.NU1559Branded.300;5;5;5;5;301;0:05:01
+WebMD;2021-10;desktop;AudienceSDOnly.NU1559Branded.728;9;9;8;15;740;0:12:20
+WebMD;2021-10;desktop;AudienceSDOnly.NU1624UnbrandedSymp.160;4;4;4;4;0;0:00:00
+WebMD;2021-10;desktop;AudienceSDOnly.NU1624UnbrandedSymp.300;3;3;2;3;0;0:00:00
+WebMD;2021-10;desktop;AudienceSDOnly.NU1624UnbrandedSymp.728;10;9;9;11;83;0:01:23
+WebMD;2021-10;desktop;NUMonographAV.NU1559Branded.300;1;1;1;1;131;0:02:11
+WebMD;2021-10;desktop;NUMonographAV.NU1624UnbrandedSymp.300;1;1;0;1;0;0:00:00
+WebMD;2021-10;desktop;RotationalBannerSDConditionCenter.NU1559Branded.160;3;3;2;3;0;0:00:00
+WebMD;2021-10;desktop;RotationalBannerSDConditionCenter.NU1559Branded.300;15;14;11;16;148;0:02:28
+WebMD;2021-10;desktop;RotationalBannerSDConditionCenter.NU1559Branded.728;11;10;9;14;231;0:03:51
+WebMD;2021-10;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;4;2;2;4;951;0:15:51
+WebMD;2021-10;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;12;12;11;12;0;0:00:00
+WebMD;2021-10;desktop;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;9;9;8;12;252;0:04:12
+WebMD;2021-10;desktop;WebMDRotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;1;1;0;1;0;0:00:00
+WebMD;2021-10;mobile;AudienceSDOnly.NU1559Branded.300;55;53;52;68;1076;0:17:56
+WebMD;2021-10;mobile;AudienceSDOnly.NU1624UnbrandedSymp.300;39;39;38;43;452;0:07:32
+WebMD;2021-10;mobile;AudienceSDOnly.NU1624UnbrandedSymp.320;4;4;4;4;0;0:00:00
+WebMD;2021-10;mobile;AudienceSDOnly.NU1624UnbrandedSymp.728;1;1;0;1;0;0:00:00
+WebMD;2021-10;mobile;NUMonographAV.NU1624UnbrandedSymp.300;5;5;4;6;73;0:01:13
+WebMD;2021-10;mobile;RotationalBannerSDConditionCenter.NU1559Branded.300;39;37;37;45;1105;0:18:25
+WebMD;2021-10;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;19;17;17;20;7;0:00:07
+WebMD;2021-10;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.320;23;18;17;28;473;0:07:53
+WebMD;2021-10;mobile;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;1;1;0;2;34;0:00:34
+WebMD;2021-10;mobile;RotationalBannerSDConditionCenter.NU2333SpeakUp.320;12;11;10;13;4;0:00:04
+WebMD;2021-10;tablet;AudienceSDOnly.NU1559Branded.300;5;5;5;5;0;0:00:00
+WebMD;2021-10;tablet;AudienceSDOnly.NU1559Branded.728;6;5;5;6;0;0:00:00
+WebMD;2021-10;tablet;AudienceSDOnly.NU1623Unbranded50.300;1;1;1;1;0;0:00:00
+WebMD;2021-10;tablet;AudienceSDOnly.NU1624UnbrandedSymp.160;1;1;1;1;82;0:01:22
+WebMD;2021-10;tablet;AudienceSDOnly.NU1624UnbrandedSymp.300;3;3;2;3;34;0:00:34
+WebMD;2021-10;tablet;AudienceSDOnly.NU1624UnbrandedSymp.728;4;4;3;4;124;0:02:04
+WebMD;2021-10;tablet;NUMonographAV.NU1624UnbrandedSymp.300;1;1;1;1;0;0:00:00
+WebMD;2021-10;tablet;RotationalBannerSDConditionCenter.NU1559Branded.300;4;3;3;7;16;0:00:16
+WebMD;2021-10;tablet;RotationalBannerSDConditionCenter.NU1559Branded.728;2;2;2;5;80;0:01:20
+WebMD;2021-10;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.160;1;1;1;1;26;0:00:26
+WebMD;2021-10;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.300;3;3;3;4;151;0:02:31
+WebMD;2021-10;tablet;RotationalBannerSDConditionCenter.NU1624UnbrandedSymp.728;2;2;2;2;0;0:00:00
+Zeta;2021-10;desktop;SDPCrossix.NU1559Branded.160;34;34;34;395;1965;0:32:45
+Zeta;2021-10;desktop;SDPCrossix.NU1559Branded.300;52;52;52;650;3096;0:51:36
+Zeta;2021-10;desktop;SDPCrossix.NU1559Branded.728;49;49;49;351;1467;0:24:27
+Zeta;2021-10;desktop;SDPCrossix.NU1623Unbranded50.160;35;35;35;40;61;0:01:01
+Zeta;2021-10;desktop;SDPCrossix.NU1623Unbranded50.300;54;54;54;57;37;0:00:37
+Zeta;2021-10;desktop;SDPCrossix.NU1623Unbranded50.728;46;46;46;50;113;0:01:53
+Zeta;2021-10;desktop;SDPCrossix.NU1624UnbrandedSymp.160;32;32;32;38;379;0:06:19
+Zeta;2021-10;desktop;SDPCrossix.NU1624UnbrandedSymp.300;56;54;54;69;105;0:01:45
+Zeta;2021-10;desktop;SDPCrossix.NU1624UnbrandedSymp.320;68;67;67;73;375;0:06:15
+Zeta;2021-10;desktop;SDPCrossix.NU1624UnbrandedSymp.728;48;48;48;49;27;0:00:27
+Zeta;2021-10;desktop;SDPCrossix.NU2333SpeakUp.320;4;4;4;4;0;0:00:00
+Zeta;2021-10;desktop;SDPSwoop.NU1624UnbrandedSymp.320;3;2;2;3;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1559Branded.160;2;2;2;2;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1559Branded.300;18;16;16;19;323;0:05:23
+Zeta;2021-10;mobile;SDPCrossix.NU1559Branded.728;3;3;3;3;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1623Unbranded50.160;6;6;6;6;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1623Unbranded50.300;26;22;22;24;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1623Unbranded50.728;10;10;10;10;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1624UnbrandedSymp.160;6;6;6;6;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU1624UnbrandedSymp.300;25;25;25;25;50;0:00:50
+Zeta;2021-10;mobile;SDPCrossix.NU1624UnbrandedSymp.320;1534;1253;1222;1728;40150;11:09:10
+Zeta;2021-10;mobile;SDPCrossix.NU1624UnbrandedSymp.728;4;4;4;4;0;0:00:00
+Zeta;2021-10;mobile;SDPCrossix.NU2333SpeakUp.320;146;120;119;166;4026;1:07:06
+Zeta;2021-10;mobile;SDPSwoop.NU1624UnbrandedSymp.320;3;3;3;4;0;0:00:00
+Zeta;2021-10;mobile;ZetaSDPCrossix.NU1624UnbrandedSymp.320;3;1;1;3;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1559Branded.300;1;1;1;1;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1559Branded.728;5;5;5;5;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1623Unbranded50.160;1;1;1;1;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1623Unbranded50.300;6;5;5;6;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1623Unbranded50.728;1;1;1;1;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1624UnbrandedSymp.160;1;1;1;1;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU1624UnbrandedSymp.300;3;3;3;4;16;0:00:16
+Zeta;2021-10;tablet;SDPCrossix.NU1624UnbrandedSymp.320;106;77;74;125;4983;1:23:03
+Zeta;2021-10;tablet;SDPCrossix.NU1624UnbrandedSymp.728;1;1;1;1;0;0:00:00
+Zeta;2021-10;tablet;SDPCrossix.NU2333SpeakUp.320;14;14;14;19;19;0:00:19
+AdPrime;2021-10;desktop;PatientCaregiverLeadGen.LeadGen.1;1851;1743;1742;2037;75420;20:57:00
+AdPrime;2021-10;mobile;PatientCaregiverLeadGen.LeadGen.1;822;733;730;950;50185;13:56:25
+AdPrime;2021-10;tablet;PatientCaregiverLeadGen.LeadGen.1;98;91;91;104;7805;2:10:05
